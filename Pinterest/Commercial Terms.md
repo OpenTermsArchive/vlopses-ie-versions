@@ -1284,32 +1284,6 @@ If your ad is shown in Kazakhstan, we allow the following with restrictions:
     *   Ads can only target Pinners 18 years or older
     *   Must hold relevant authorization / licensing
 
-**Kyrgyzstan**
-
-If your ad is shown in Kyrgyzstan, we don't allow:
-
-*   Alcohol
-*   Baby formula, baby food, baby bottles and pacifiers
-*   Energy drinks
-*   Food supplements
-*   Financial services
-*   Over-the-counter (OTC) medicines
-*   Medical devices
-*   Condoms & lubricants
-*   Brick-and-mortar pharmacies
-*   Online pharmacies
-*   Telehealth
-*   Brick-and-mortar casinos
-*   Healthcare services such as hospitals, clinics, dentists/dental technicians or doctors.
-*   Services providing mediation between living and deceased people or spirits, such as shamanism
-
-If your ad is shown in Kyrgyzstan, we allow the following with restrictions:
-
-*   Ads must be in either Kyrgyz or Russian.
-*   Lingerie
-    *   ads can only target Pinners 18 years or older
-    *   Must be culturally appropriate
-
 **Kuwait**
 
 If your ad is shown in Kuwait, we don't allow:
