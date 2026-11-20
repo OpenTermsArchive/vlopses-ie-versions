@@ -5,7 +5,7 @@ These guidelines are for businesses promoting their presence on Pinterest, and p
   
 We’re happy to have you promote your Pinterest presence and content. Just make sure that your ads and marketing materials don’t suggest that Pinterest is sponsoring your promotions or formally affiliated in any way.
 
-**The basics**
+**The basics**
 
 
 ------------------
@@ -53,14 +53,14 @@ Language
     Trending Pins
     
 
-**Full guidelines**
+**Full guidelines**
 
 
 -----------------------
 
 ### 
 
-**Our logo**
+**Our logo**
 
 Our primary logo is a script white ‘P’ placed within a red circle. Use the EPS and high resolution PNGs provided below. The logo may also be black or white when colour usage is limited. Do not alter our logo with other elements such as filters or effects.
 
@@ -68,7 +68,7 @@ Our primary logo is a script white ‘P’ placed within a red circle. Use the E
 
 #### 
 
-**Logo examples**
+**Logo examples**
 
 Primary red logo
 
@@ -76,7 +76,7 @@ Secondary black or white
 
 #### 
 
-**Things to avoid when using our logo**
+**Things to avoid when using our logo**
 
 Do not outline our logo.
 
@@ -88,7 +88,7 @@ Do not alter the logo colour.
 
 ### 
 
-**Call-to-action lock-ups**
+**Call-to-action lock-ups**
 
 We offer templates for interactive call-to-action lock-ups that link to your Pinterest profile. You can also make your own, using the guidance below.
 
@@ -96,7 +96,7 @@ We offer templates for interactive call-to-action lock-ups that link to your Pin
 
 #### 
 
-**Interactive call-to-action lock-up guidance**
+**Interactive call-to-action lock-up guidance**
 
 No container
 
@@ -106,7 +106,7 @@ White container
 
 #### 
 
-**Static call-to-action lock-up guidance**
+**Static call-to-action lock-up guidance**
 
 Follow these guidelines for any static, non-interactive CTAs that link people to your Pinterest profile. If your audience is more familiar with Pinterest, you can simply use your Pinterest account handle. If your audience isn’t as familiar with Pinterest, you might want to write out your full account URL for clearer context. In all cases, you may use your own brand typeface.
 
@@ -136,7 +136,7 @@ A CTA and full account URL may appear without our badge. Note: The CTA should no
 
 ### 
 
-**Broadcasts and social media**
+**Broadcasts and social media**
 
 Broadcast and social lock-ups should always include clear links to your Pinterest profile. Use of our badge without a link to your own account incorrectly implies a partnership, sponsorship or endorsement.    
   
@@ -183,7 +183,7 @@ If you’re creating an app, website or other service designed to be used with P
 
 ### 
 
-**Product depictions**
+**Product depictions**
 
 When depicting Pinterest in your marketing, always make sure that the interface matches the device. For example, when depicting Pinterest within a photo of a phone, make sure that you’re using the mobile Pinterest interface. The same applies for tablet and desktop depictions. This applies to all elements of Pinterest, including Pins, boards, the grid view or any other element.    
   
@@ -191,7 +191,7 @@ Please note that you are responsible for obtaining all rights to any imagery rep
 
 ### 
 
-**Press assets**
+**Press assets**
 
 Please refer to the file packages below for press assets.
 
@@ -213,7 +213,7 @@ Leadership photos
 
 ### 
 
-**Press enquiries**
+**Press enquiries**
 
 Press requests
 
@@ -251,9 +251,7 @@ It’s our policy—in appropriate circumstances and at our discretion—to susp
 Submit a Trademark Infringement Report
 ======================================
 
-To submit a trademark infringement report, you can fill out our online form.
-
-Fill out trademark complaint form
+To submit a trademark infringement report, you can fill out [our online form](https://www.pinterest.com/about/trademark).
 
 If you'd prefer not to use this form, please send the following information to [trademark@pinterest.com](mailto:trademark@pinterest.com):
 
@@ -284,7 +282,7 @@ Anti-Counterfeiting on Pinterest
 
 Pinterest prohibits users from selling or promoting the sale of counterfeit goods on Pinterest. Counterfeit goods are goods that are promoted, sold, or distributed using a trademark that is identical to, or substantially indistinguishable from, another’s trademark, without authorization from the trademark owner.
 
-If you believe content on Pinterest is selling or promoting counterfeits,, you can submit a counterfeiting report using our easy-to-use and online form. You can also report alleged counterfeiting by emailing us at [trademark@pinterest.com](mailto:trademark@pinterest.com).
+If you believe content on Pinterest is selling or promoting counterfeits,, you can submit a counterfeiting report using our [easy-to-use and online form](https://www.pinterest.com/about/trademark). You can also report alleged counterfeiting by emailing us at [trademark@pinterest.com](mailto:trademark@pinterest.com).
 
 We'll review your submission and take appropriate action.
 
@@ -292,4 +290,9 @@ If your content is removed based on a counterfeit report, you can contest it by 
 
 It’s our policy—in appropriate circumstances and at our discretion—to suspend or terminate users found to engage in blatant or repeated counterfeiting. Users whose content is removed for violating our counterfeit policy may also have additional consequences, such as having access to certain services or programs revoked (e.g., advertising privileges, merchant and verified merchant programs).
 
-Fill out counterfeit reporting form
+Table of Contents
+-----------------
+
+*   [Submit a Trademark Infringement Report](https://policy.pinterest.com/en/trademark#section-submit-a-trademark-infringement-report)
+*   [Appeal a Trademark Infringement Report](https://policy.pinterest.com/en/trademark#section-appeal-a-trademark-infringement-report)
+*   [Anti-Counterfeiting on Pinterest](https://policy.pinterest.com/en/trademark#section-anti-counterfeiting-on-pinterest)
