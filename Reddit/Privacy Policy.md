@@ -295,4 +295,23 @@ For email inquiries, you may email us at [redditdatarequests@reddit.com](mailto:
 Users in the European Economic Area or Switzerland may contact us at:
 
 Reddit Netherlands B.V.  
-Euro Business Center
+Euro Business Center  
+Looiersgracht 43, 1016 VR Amsterdam  
+Netherlands  
+[dpo@reddit.com](mailto:dpo@reddit.com)
+
+United Kingdom users may contact us at:
+
+Reddit UK Limited  
+5 New Street Square  
+London, United Kingdom  
+EC4A 3TW  
+[ukrepresentative@reddit.com](mailto:ukrepresentative@reddit.com)
+
+Users in Brazil may contact us at:
+
+Reddit Rede de Comunidades do Brasil Ltda  
+Rua Barão de Itapetininga, 37  
+Edifício Barão III – Sala 104  
+República 01042-916 São Paulo  
+[dpo@reddit.com](mailto:dpo@reddit.com)
