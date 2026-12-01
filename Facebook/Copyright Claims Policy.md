@@ -14,6 +14,16 @@ Intellectual property
 
 Copy link
 
+What is Facebook copyright?
+
+What is Facebook trademark?
+
+How do I report copyright violations?
+
+How do I report trademark violations?
+
+I have a different question
+
 Facebook is committed to helping people and organisations protect their intellectual property rights. The Facebook [Terms of Service](https://www.facebook.com/legal/terms) do not allow posting content that violates someone else's intellectual property rights, including copyright and trademark.
 
 Copyright
@@ -785,6 +795,16 @@ Repeated intellectual property infringement on Facebook
 
 Copy link
 
+What happens if I repeatedly infringe?
+
+What is intellectual property?
+
+What happens to my Facebook account?
+
+What are Facebook feature limits?
+
+I have a different question
+
 By using Facebook, you agree to our [Terms of Service](https://www.facebook.com/terms). Our terms prohibit people from taking any action on Facebook that infringes or violates someone else's intellectual property rights or otherwise violates the law.
 
 Learn more about [intellectual property and what it protects](https://www.facebook.com/help/399224883474207?helpref=faq_content).
@@ -1442,23 +1462,19 @@ Related articles
 
 [Repeated intellectual property infringement on Facebook](https://www.facebook.com/help/350712395302528/?helpref=related_articles)
 
-[What to do before you report IP infringement on Facebook](https://www.facebook.com/help/1703586166530507/?helpref=related_articles)
-
 [Report an advertisement for intellectual property infringement on Facebook](https://www.facebook.com/help/258317347704209/?helpref=related_articles)
 
 [Report content on Facebook](https://www.facebook.com/help/1380418588640631/?helpref=related_articles)
 
-[About reports for infringement for someone else's IP on Facebook](https://www.facebook.com/help/401678573192627/?helpref=related_articles)
+[What happens when you submit a copyright report to Meta](https://www.facebook.com/help/364993690187480/?helpref=related_articles)
+
+[What happens when I submit a trademark report to Meta?](https://www.facebook.com/help/493458120789098/?helpref=related_articles)
 
 Related articles
 
 [Repeated intellectual property infringement on Facebook
 
 * * *](https://www.facebook.com/help/350712395302528/?helpref=related_articles)
-
-[What to do before you report IP infringement on Facebook
-
-* * *](https://www.facebook.com/help/1703586166530507/?helpref=related_articles)
 
 [Report an advertisement for intellectual property infringement on Facebook
 
@@ -1468,7 +1484,11 @@ Related articles
 
 * * *](https://www.facebook.com/help/1380418588640631/?helpref=related_articles)
 
-[About reports for infringement for someone else's IP on Facebook](https://www.facebook.com/help/401678573192627/?helpref=related_articles)
+[What happens when you submit a copyright report to Meta
+
+* * *](https://www.facebook.com/help/364993690187480/?helpref=related_articles)
+
+[What happens when I submit a trademark report to Meta?](https://www.facebook.com/help/493458120789098/?helpref=related_articles)
 
 Other ways to get help
 ----------------------
@@ -2334,6 +2354,14 @@ Facebook Lite App Help
 
 More
 
+What happens to removed content?
+
+How do I appeal content removal?
+
+What is intellectual property infringement?
+
+I have a different question
+
 When we receive a report from a rights owner claiming that content you posted on Facebook infringes their intellectual property rights, we may need to promptly remove that content from Facebook without contacting you first.
 
 Who is notified when Facebook removes content after an intellectual property report
@@ -2541,16 +2569,6 @@ How do I contact Meta's Digital Millennium Copyright Act (DMCA) designated agent
 
 Copy link
 
-How do I contact Meta DMCA?
-
-How do I send a DMCA claim?
-
-What is Meta's DMCA agent address?
-
-How do I submit a complete copyright claim?
-
-I have a different question
-
 The fastest and easiest way to send a DMCA report of copyright infringement to our designated agent is to [contact Meta](https://www.facebook.com/help/325058084212425?helpref=faq_content).
 
 If you wish to contact out designated agent via other (and slower) methods, you can contact:
@@ -2596,13 +2614,6 @@ Related articles
 * * *](https://www.facebook.com/help/1269666141338507/?helpref=related_articles)
 
 [Telecommunications Business Act (TBA)](https://www.facebook.com/help/390717618710100/?helpref=related_articles)
-
-Other ways to get help
-----------------------
-
-Chat with Meta AI support assistant
-
-Resolve issues, make changes and get support in real time
 
 - - -
 
