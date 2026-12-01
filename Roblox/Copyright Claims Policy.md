@@ -134,7 +134,7 @@ This section provides information on how Roblox handles copyright notices genera
 
 Copyright owners or an agent of a copyright owner may report any content on Roblox that they believe infringes their copyright by submitting a copyright notice to our Copyright Agent:
 
-*   Email: [copyright\_agent@roblox.com](https://create.roblox.com/docs/en-us/mailto%3Acopyright_agent%40roblox.com)
+*   Email: [copyright\_agent@roblox.com](mailto:copyright_agent@roblox.com)
     
 *   Physical mail: Legal, Roblox Corporation, 3150 S. Delaware St., San Mateo, CA 94403
     
@@ -182,7 +182,7 @@ If you believe that the content was removed or disabled because of a mistake or 
 
 You may submit a counter notice to our Copyright Agent:
 
-*   Email: [copyright\_agent@roblox.com](https://create.roblox.com/docs/en-us/mailto%3Acopyright_agent%40roblox.com)
+*   Email: [copyright\_agent@roblox.com](mailto:copyright_agent@roblox.com)
     
 *   Physical mail: Legal, Roblox Corporation, 3150 S. Delaware St., San Mateo, CA 94403
     
@@ -251,7 +251,7 @@ This section provides information on how Roblox handles trademark notices genera
 
 Trademark owners or an agent of a trademark owner may report any content on Roblox that they believe infringes their trademark(s) by submitting a trademark notice to us:
 
-*   Email: [trademark\_agent@roblox.com](https://create.roblox.com/docs/en-us/mailto%3Atrademark_agent%40roblox.com)
+*   Email: [trademark\_agent@roblox.com](mailto:trademark_agent@roblox.com)
     
 *   Physical mail: Legal, Roblox Corporation, 3150 S. Delaware St., San Mateo, CA 94403
     
@@ -289,6 +289,6 @@ If your content is removed due to a trademark notice, Roblox will notify you thr
 
 #### What you can do
 
-If you believe that the content was removed or disabled because of a mistake or misidentification, you may submit an appeal by emailing [trademark\_agent@roblox.com](https://create.roblox.com/docs/en-us/mailto%3Atrademark_agent%40roblox.com). Alternatively, you may consider reaching out to the other party directly to resolve the issue, including requesting that they withdraw the trademark notice.
+If you believe that the content was removed or disabled because of a mistake or misidentification, you may submit an appeal by emailing [trademark\_agent@roblox.com](mailto:trademark_agent@roblox.com). Alternatively, you may consider reaching out to the other party directly to resolve the issue, including requesting that they withdraw the trademark notice.
 
 Upon receiving your appeal, we will review your case. If we determine that your appeal is valid (and that the removal was erroneous), then we will restore the content.
