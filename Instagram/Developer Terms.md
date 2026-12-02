@@ -663,25 +663,26 @@ If you use these features, follow these additional policies:
 [10\. Ads](#ads)  
 [11\. Pages API](#pageAPI)  
 [12\. Social Plugins](#socialplugins)  
-[13\. Payments](#payments)
+[13\. Payments](#payments)  
+[14\. Instant Experiences](#instantexperiences)  
+[15\. WhatsApp Business Platform](#whatsappbusinessplatform)  
+[16\. Meta Business Agents](#metabusinessagents)
 
-_Last updated February 3, 2026._
+_Last updated December 1, 2026._
 
 Developer Policies
 ==================
 
 The Meta for Developers Platform (“Platform”) is the set of APIs, SDKs, tools, plugins, code, technology, content and services that enables others, including App developers and website operators, to develop functionality, retrieve data from Meta and any other [Meta Products](https://www.facebook.com/help/1561485474074139?ref=tos), or provide data to Meta.
 
-To use Platform, you agree to and must comply with these Developer Policies and all other Developer Docs, which are all a part of and are hereby incorporated by reference into the [Platform Terms](https://developers.facebook.com/terms). Capitalized terms not otherwise defined herein have the meaning given in the [Platform Terms](https://developers.facebook.com/terms). For clarity, you agree that your access to and use of Platform is subject to the [Platform Terms](https://developers.facebook.com/terms) and all other applicable terms and policies.
+By using Platform, you must comply with these Developer Policies below and all other Developer Docs. Capitalized terms not otherwise defined herein have the meaning given in the [Platform Terms](https://developers.facebook.com/terms). For clarity, you agree that your access to and use of Platform is subject to the [Platform Terms](https://developers.facebook.com/terms) and all other applicable terms and policies incorporated therein.
 
 1\. Build a trustworthy product
 -------------------------------
 
-The following policies apply to all use of Platform:
-
 1.  Develop and manage your App with an [authentic account](https://l.facebook.com/l.php?u=https%3A%2F%2Ftransparency.meta.com%2Fpolicies%2Fcommunity-standards%2Faccount-integrity).
     
-2.  Ensure that your App’s content including ads and user-generated content meets our [Community Standards](https://www.facebook.com/communitystandards/).
+2.  Ensure that your App’s content including ads and user-generated content meets our [Community Standards](https://www.facebook.com/communitystandards/). For WhatsApp, follow the WhatsApp Business Messaging Policy, including all terms and policies incorporated or referenced therein.
     
 3.  Follow our [Meta Advertising Standards](https://www.facebook.com/policies/ads/) for your App name, icons, and description.
     
@@ -703,27 +704,25 @@ The following policies apply to all use of Platform:
 2\. Encourage proper use
 ------------------------
 
-The following policies apply to all use of Platform:
-
 1.  You are responsible for restricting access to your content in accordance with all applicable laws and regulations, including geo-filtering or age-gating access where required, or when the content is unsuitable for Meta’s general user base.
     
 2.  Respect the way Meta Products look and function, and the limits we've placed on product functionality.
     
 3.  Verify that you have integrated Login correctly. Your App shouldn't crash or freeze during the testing process.
     
-4.  If you want to use our logos or brand, follow the guidelines in the [Meta Brand Resource and Permissions Center](https://about.meta.com/brand/resources/) and the [Logos and Trademarks](https://developers.facebook.com/docs/app-review/resources/logos) requirements.
+4.  If you want to use our logos or brand, follow the guidelines in [Meta's Brand Resource Center](https://www.meta.com/brand/resources/) and the [Logos and Trademarks](https://developers.facebook.com/docs/app-review/resources/logos) requirements.
     
-5.  Be honest about your relationship with Meta when talking to the press or users.
+5.  Be honest about your relationship with Meta when talking to any third parties, including the press, users, and prospective or existing business clients.
     
 6.  Sharing to Stories on Facebook and Instagram:
     
     a. Stories must not include any logos, watermarks, calls-to-action, or other promotional content.
     
-    b. Additional policies for Stories with Attribution: (1) Stories must not be generic (i.e., only enable people to share unique and personal content). (2) If a person clicks on your Story, ensure you direct them to an experience that enhances the Story and/or enables them to create their own Story.
+    b. Additional policies for Stories with Attribution: (1) Stories must not be generic (i.e., only enable people to share unique and personal content), and (2) If a person clicks on your Story, ensure you direct them to an experience that enhances the Story and/or enables them to create their own Story.
     
 7.  Don't participate in any program that promotes or facilitates the purchase, sale, or exchange of “Likes”, “Shares”, “Followers”, “Comments”, “Accounts”, “Pages”, “Profiles”, “Groups”, or any of our products, features, or functionalities.
     
-8.  If you want to facilitate or promote online gambling, online real money games of skill, or online lotteries, get our written permission before using any of our Meta Products.
+8.  Apps that use Meta Payments are prohibited from facilitating or promoting online gambling, online real money games of skill, or online lotteries. Apps that do not use Meta Payments may facilitate or promote such activities only (a) with Meta's prior documented approval, which may be granted at Meta's sole discretion, and (b) if you and your App comply with the RMG Apps Addendum.
     
 
 3\. Things you should know
@@ -731,11 +730,11 @@ The following policies apply to all use of Platform:
 
 1.  We may share your contact info with people who want to contact you.
     
-2.  We communicate with developers through Developer Alerts and email from the meta.com, fb.com or facebookmail.com domains. Ensure that the email address associated with your Facebook account and the email address registered to the App are current and that you don’t filter out these messages.
+2.  We communicate with developers through Developer Alerts and email from the meta.com, fb.com, facebookmail.com, or whatsapp.com domains. Ensure that the email address associated with your Facebook account and the email address registered to the App are current and that you don’t filter out these messages.
     
 3.  iOS and Android apps must be published on a [supported app store](#).
     
-4.  If applicable, ensure that your Business Manager account is up to date and accurate.
+4.  If applicable, ensure that your [business portfolio](https://business.facebook.com/business/help/486932075688253) is up to date and accurate.
     
 5.  If we determine that your App is creating a negative experience, we may require you to comply with one or more [App Development Guidelines](https://developers.facebook.com/docs/development/terms-and-policies/app-dev-guidelines/), and we may take enforcement action against you or your App(s) for failing to do so.
     
@@ -745,9 +744,7 @@ The following policies apply to all use of Platform:
 4\. Games
 ---------
 
-1.  Facebook Gaming Policies:
-    
-    The following Facebook Gaming Policies apply to all [Facebook Gaming Products](https://developers.facebook.com/products/games/) and [Unconnected Games](https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.fbunconnectedgame.com%2F)
+1.  The following Facebook Gaming Policies apply to all [Facebook Gaming Products](https://developers.facebook.com/products/games/) and [Unconnected Games](https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.fbunconnectedgame.com%2F):
     
     a. Use only Meta-owned APIs as described in our [Developer Docs](https://developers.facebook.com/docs/) to process all in-game purchases regardless of which end payment solution is used.
     
@@ -761,15 +758,13 @@ The following policies apply to all use of Platform:
     
     f. Don't include promotional content in your Game’s icon (e.g. don't overlay your icon image with "new", "sale", "update" or any type of notification jewel).
     
-2.  Instant Games
-    
-    In addition to the Facebook Gaming Policies, the following policies apply to Instant Games:
+2.  In addition to the Facebook Gaming Policies, the following policies apply to Instant Games:
     
     a. Don’t request or collect personal or other sensitive data from users in your Instant Game. For example, don’t request or collect email, phone number, physical address, gender, birth date, sexual orientation, ethnicity, family or other demographic information.
     
     b. Don't build, append to, edit, influence, or augment user profiles, including profiles associated with any mobile device identifier or other unique identifier that identifies any particular user, browser, computer or device.
     
-    c. Ensure your games adhere to our [Games Quality Guidelines](https://developers.facebook.com/docs/games/instant-games/quality-guidelines).
+    c. Ensure your games adhere to our [Games Quality Guidelines](https://developers.facebook.com/documentation/games/launch/reviews/quality-guidelines).
     
     d. If you want to include ads within your game, only use the Games Ads API. Don’t use a third party ad provider or include any other links to content off your game.
     
@@ -779,9 +774,7 @@ The following policies apply to all use of Platform:
     
     g. We may require you to load your Game in a network-restricted environment that will limit the Game’s access to specific APIs and block in-game features that require callbacks to your servers.
     
-3.  Web Games on Facebook.com
-    
-    In addition to the Facebook Gaming Policies, the following policies apply to Web Games on Facebook.com:
+3.  In addition to the Facebook Gaming Policies, the following policies apply to Web Games on [Facebook.com](https://facebook.com/):
     
     a. Don’t share the same App ID with a desktop web game off of Facebook.com.
     
@@ -790,8 +783,6 @@ The following policies apply to all use of Platform:
 
 5\. Messenger Platform and Instagram Messaging APIs
 ---------------------------------------------------
-
-The following policies apply to messaging and calling APIs available on Facebook and Instagram, including Messenger Platform and Instagram Messaging APIs.
 
 1.  Ensure your App's integration with Messenger and/or Instagram is stable and functions properly. Don't return confusing or nonsensical messages to users or send generic error messages.
     
@@ -827,7 +818,7 @@ The following policies apply to messaging and calling APIs available on Facebook
         
         b. Sending spam as defined in the [Community Standards](https://www.facebook.com/communitystandards/spam) is not allowed. This includes behavior creating bots either manually or automatically, at very high frequencies; buying or selling feature privileges; facilitating or encouraging inauthentic behavior; failing to deliver promised experiences; directing users off Facebook or Instagram via deceptive or malicious URLs; and other substantially similar behavior designed to deceive or mislead users.
         
-        c. Do not use [Message Tags](https://developers.facebook.com/documentation/business-messaging/messenger-platform/send-messages#message-tags) or [utility messages](https://developers.facebook.com/documentation/business-messaging/messenger-platform/send-messages/utility-messages) to send promotional content or other advertising, marketing, or solicitations including but not limited to the promotion of goods or services; to upsell; communicate new product announcements; request donations; send daily deals, coupons, discounts or sale announcements; to send polls or user questionnaires. Use the [Marketing Messages API](https://developers.facebook.com/documentation/business-messaging/messenger-platform/marketing-messages-on-messenger), if you want to send marketing or promotional content.
+        c. Do not use [Message Tags](https://developers.facebook.com/documentation/business-messaging/messenger-platform/send-messages#message-tags) or [utility messages](https://developers.facebook.com/documentation/business-messaging/messenger-platform/send-messages/utility-messages) to send promotional content or other advertising, marketing, or solicitations including but not limited to the promotion of goods or services; to upsell; communicate new product announcements; request donations; send daily deals, coupons, discounts or sale announcements; to send polls or user questionnaires. Use the [Marketing Messages API for Messenger](https://developers.facebook.com/documentation/business-messaging/messenger-platform/marketing-messages-on-messenger) if you want to send marketing or promotional content.
         
         d. Don't prefill any content in messages unless (a) it was created by the person using your App or (b) it was created by a business whose employees use your App to administer the business's presence on Meta Products.
         
@@ -849,13 +840,7 @@ The following policies apply to messaging and calling APIs available on Facebook
         
         c. Don't use Messenger and/or Instagram Messaging features, including messaging and calling, to sell [digital goods](https://www.facebook.com/policies_center/commerce/subscriptions_and_digital_products).
         
-7.  Calling
-    
-    VoIP-VoIP Calling Only: You will not use public switched telephone networks (“PSTN”) on any leg of a call between you (or your clients) and a user. Only VoIP-VoIP calling is permitted. You acknowledge and understand that any use of PSTN by you on any leg of a call between you (or your clients) and a user could result in regulatory inquiry, enforcement actions, fines and/or other penalties.
-    
-8.  Additional policies on Instagram Messaging:
-    
-    a. Prior to linking an Instagram account to a Facebook Page, you will ensure the owner of such Instagram account acknowledges and agrees that all users with a Page role of moderator or higher will have the ability to view and respond to messages sent via Instagram Messaging.
+7.  Prior to linking an Instagram account to a Facebook Page, you will ensure the owner of that Instagram account acknowledges and agrees that all users with a Page role of moderator or higher will have the ability to view and respond to messages sent via Instagram Messaging.
     
 
 6\. Instagram Platform
@@ -875,7 +860,7 @@ The following policies apply to messaging and calling APIs available on Facebook
     
 3.  You will use commercially reasonable efforts to obtain conversion data requested by us for leads driven from your use of Marketplace Platform (Ex: Whether such leads result in a scheduled appointment or sale, lease or rental), and will provide any such data that you obtain to us on a daily basis. You hereby grant, and agree you have the right to grant, us and our affiliates a perpetual non-exclusive right to use and exploit such data for any purpose, without any right to compensation from us.
     
-4.  Marketplace Lead Data: Don't use or transfer to a third party (except to your merchant providing the listing) any data you access via the Marketplace Platform lead form features or Lead Generation API or Business Manager (or any successor APIs or technology) except to contact the applicable user about the specific listing for which the data was provided. If you transfer the data to your merchant customer for the purpose above, you do so solely at your own risk and must ensure that such merchant complies with these terms and all applicable laws and regulations.
+4.  Don't use or transfer to a third party (except to your merchant providing the listing) any data you access via the Marketplace Platform lead form features or Lead Generation API or Meta Business Suite (or any successor APIs or technology) except to contact the applicable user about the specific listing for which the data was provided. If you transfer the data to your merchant customer for the purpose above, you do so solely at your own risk and must ensure that such merchant complies with these terms and all applicable laws and regulations.
     
 
 8\. Commerce Platform
@@ -889,11 +874,13 @@ The following policies apply to messaging and calling APIs available on Facebook
 9\. Live API
 ------------
 
-1.  Ensure any pre-recorded content is clearly distinguishable from live content, and includes appropriate disclosures about being pre-recorded in the description or through graphics. Also ensure you comply with the additional requirements we include for Facebook Live [here](https://www.facebook.com/policies/live).
+1.  Ensure any pre-recorded content is clearly distinguishable from live content, and includes appropriate disclosures about being pre-recorded in the description or through graphics.
     
-2.  Don't use the API to publish looping videos; static, animated, or looping images; or to live-stream polls associated with unmoving or ambient broadcasts. Also ensure you comply with the additional requirements we include for Facebook Live [here](https://www.facebook.com/policies/live).
+2.  Don't use the API to publish looping videos; static, animated, or looping images; or to live-stream polls associated with unmoving or ambient broadcasts.
     
 3.  If you enable people to publish Live Video to Facebook, remind them of their obligation to not include third party ads in their video content and to comply with these policies and all other applicable terms and policies.
+    
+4.  Ensure you comply with the [additional requirements](https://www.facebook.com/policies/live) we include for Facebook Live.
     
 
 10\. Ads
@@ -913,7 +900,7 @@ The following policies apply to messaging and calling APIs available on Facebook
     
 6.  #### Transparency (Effective February 3, 2027)
     
-    a. If requested by an end advertiser, you must disclose to such end advertiser (i) the amount that you spent on Meta advertising on behalf of such end advertiser, separate from your fees, and the associated fee structure you charge, and (ii) the campaign configuration, campaign settings, and/or post-campaign reporting for the end advertiser’s Meta ad campaign, using Meta terminology. Unless required by law, we do not disclose this information proactively; however, if we identify or suspect a violation of this policy, we may, upon the end-advertiser's request, provide the disclosures in (i)–(ii). We may, but are not obligated to, notify you if such a disclosure occurs.
+    a. If requested by an end advertiser, you must disclose to such end advertiser (i) the amount that you spent on Meta advertising on behalf of such end advertiser, separate from your fees, and the associated fee structure you charge, and (ii) the campaign configuration, campaign settings, and/or post-campaign reporting for the end advertiser’s Meta ad campaign, using Meta terminology. Unless required by law, we do not disclose this information proactively; however, if we identify or suspect a violation of this policy, we may, upon the end-advertiser's request, provide the disclosures in (i) and (ii). We may, but are not obligated to, notify you if such a disclosure occurs.
     
     b. Display Meta ad campaign reporting separately from other publishers.
     
@@ -933,7 +920,7 @@ The following policies apply to messaging and calling APIs available on Facebook
     
     f. Only allow the end advertiser or people acting on their behalf to access Meta’s Platform data.
     
-    g. Keep Meta’s data that you maintain on behalf of one advertiser separately from that of other advertisers.
+    g. Keep Meta’s data that you maintain on behalf of one advertiser separate from that of other advertisers.
     
 8.  Ensure that your clients agree to Meta’s [Terms of Service](https://www.facebook.com/terms.php), including the [Meta Advertising Standards Policies](https://l.facebook.com/l.php?u=https%3A%2F%2Ftransparency.meta.com%2Fen-gb%2Fpolicies%2Fad-standards%2F%3Fsource%3Dhttps%253A%252F%252Fwww.facebook.com%252Fpolicies_center%252Fads), the [Commercial Terms of Service](https://www.facebook.com/legal/commercial_terms) and the [Self-Serve Ads Terms](https://www.facebook.com/legal/self_service_ads_terms). If you are using a Meta Product in relation to your ad-buying solution that has supplemental terms (such as, without limitation, the [Customer List Custom Audiences Terms](https://www.facebook.com/legal/terms/customaudience) or the [Business Tools Terms](https://www.facebook.com/legal/technology_terms)), then you must ensure that your client agrees to those supplemental terms.
     
@@ -947,7 +934,7 @@ The following policies apply to messaging and calling APIs available on Facebook
     
 3.  Before enabling people to create a Page, first provide a means for them to claim an existing Place to prevent Page duplication.
     
-4.  Ensure that your clients agree to Meta’s [Terms of Service](https://www.facebook.com/terms.php), including the [Meta Advertising Standards](https://www.facebook.com/policies/ads/) .
+4.  Ensure that your clients agree to Meta’s [Terms of Service](https://www.facebook.com/terms.php), including the [Meta Advertising Standards](https://www.facebook.com/policies/ads/).
     
 5.  Don't create or claim a Page on behalf of people without their consent.
     
@@ -984,3 +971,41 @@ The following policies apply to messaging and calling APIs available on Facebook
 1.  If you are offering or completing sales of goods or services with an Instant Experience, comply with the [Seller Agreement](https://www.facebook.com/legal/commerce_product_merchant_agreement). If you are enabling another entity to offer or complete sales of goods or services with an Instant Experience, you must ensure that the entity agrees to the [Seller Agreement](https://www.facebook.com/legal/commerce_product_merchant_agreement); and Facebook’s [Terms of Service](https://www.facebook.com/terms.php); and if applicable the [Instagram Terms of Use](https://l.facebook.com/l.php?u=https%3A%2F%2Fhelp.instagram.com%2F478745558852511%3Ffbclid%3DIwAR0R3cP0HsyzKtB4C1QK-GGII2eEkwXeqBB41kaH7juqER0BKLjPweZnJQE%22%3Ehttps%3A%2F%2Fhelp.instagram.com%2F478745558852511%3Ffbclid%3DIwAR0R3cP0HsyzKtB4C1QK-GGII2eEkwXeqBB41kaH7juqER0BKLjPweZnJQE).
     
 2.  If you are using Instant Experience payment features (ex: PaymentRequest API): (a) ensure that the payment amount requested accurately reflects the total price presented to the customer for the goods or services requested by the customer, (b) you must comply with the payments section of the [Seller Agreement](https://www.facebook.com/legal/commerce_product_merchant_agreement); and (c) you may only use payment features in countries outside of the United States with our approval.
+    
+
+15\. WhatsApp Business Platform
+-------------------------------
+
+1.  To use the [WhatsApp Business Platform](https://developers.facebook.com/documentation/business-messaging/whatsapp/overview), you must agree to the [Meta Terms for WhatsApp Business Platform](https://www.facebook.com/legal/Meta-Terms-for-WhatsApp-Business-Platform), including all terms and policies incorporated or referenced therein, and adhere to all applicable Developer Docs (including those found [here](https://developers.facebook.com/documentation/business-messaging/whatsapp/overview)). If content or actions violate our terms or policies, we may limit or remove your access to WhatsApp.
+    
+2.  If you are a Tech Provider enabling your customers to access and use the [WhatsApp Business Platform](https://developers.facebook.com/documentation/business-messaging/whatsapp/overview):
+    
+    a. You must ensure that your customers agree to (for example, via embedded signup) and comply with the [Meta Terms for WhatsApp Business Platform](https://www.facebook.com/legal/Meta-Terms-for-WhatsApp-Business-Platform) and adhere to all applicable Developer Docs (including those found [here](https://developers.facebook.com/documentation/business-messaging/whatsapp/overview)). If you do not ensure that a customer agrees to the [Meta Terms for WhatsApp Business Platform](https://www.facebook.com/legal/Meta-Terms-for-WhatsApp-Business-Platform), then: (a) you represent and warrant that you accept the [Meta Terms for WhatsApp Business Platform](https://www.facebook.com/legal/Meta-Terms-for-WhatsApp-Business-Platform) on behalf of such customer and that you are authorized by such customer to do so, (b) you are responsible for such customer’s use of the WhatsApp Business Platform, including any breach, act, or omission, as if it was your own, and (c) you and such customer are jointly and severally liable for all acts and omissions in connection with the WhatsApp Business Platform.
+    
+    b. You may not create a WhatsApp Business Account or Messaging Account for any customer or third party.
+    
+3.  Section 10 of the [Platform Terms](https://developers.facebook.com/terms/dfc_platform_terms/) (including variations thereof, such as Sections 10A, 10B, 10C, etc.) shall not apply with respect to any personal data for which Meta acts as a processor under the [Meta Terms for WhatsApp Business Platform](https://www.facebook.com/legal/Meta-Terms-for-WhatsApp-Business-Platform) (including, without limitation, Company Personal Data as defined in the [WhatsApp Business Platform Cloud API Terms](https://www.facebook.com/legal/WhatsApp-Business-Platform-Cloud-API)).
+    
+4.  To the extent that your App solely processes Platform Data obtained through the WhatsApp Business Platform (and no other Platform Data), neither Meta nor Third-Party Auditors may conduct an Audit under Section 7(c) of the [Platform Terms](https://developers.facebook.com/terms/dfc_platform_terms/) (Auditing Rights) unless there is a Necessary Condition.
+    
+5.  For clarity, Section 5.b of the [Platform Terms](https://developers.facebook.com/terms/dfc_platform_terms/) (Tech Providers) applies to Company Personal Data (as defined in the [WhatsApp Business Platform Cloud API Terms](https://www.facebook.com/legal/WhatsApp-Business-Platform-Cloud-API)) and MM API for WA Data (as defined in the [Marketing Messages API for WhatsApp Terms](https://www.facebook.com/legal/marketing-messages-API-for-WhatsApp)).
+    
+6.  You are solely responsible for providing (i) all customer support regarding your App, and (ii) front-line customer support regarding the WhatsApp Business Platform and escalating to Meta any secondary issues that you cannot reasonably address.
+    
+7.  Section 2.b.i of the [Platform Terms](https://developers.facebook.com/terms/dfc_platform_terms/) (Your Content) shall not apply to Company Content (as defined in the [WhatsApp Business Platform Cloud API Terms](https://www.facebook.com/legal/WhatsApp-Business-Platform-Cloud-API) and the [Marketing Messages API for WhatsApp Terms](https://www.facebook.com/legal/marketing-messages-API-for-WhatsApp), as applicable).
+    
+8.  To the extent of any conflict among the provisions of this section (under the heading WhatsApp Business Platform), the [Meta Terms for WhatsApp Business Platform](https://www.facebook.com/legal/Meta-Terms-for-WhatsApp-Business-Platform), and the [Platform Terms](https://developers.facebook.com/terms/dfc_platform_terms/), the provisions of this section, followed by the [Meta Terms for WhatsApp Business Platform](https://www.facebook.com/legal/Meta-Terms-for-WhatsApp-Business-Platform), shall control with respect to Meta’s provision and your use of the WhatsApp Business Platform.
+    
+
+16\. Meta Business Agents
+-------------------------
+
+1.  If you are a Tech Provider using Business Agents (as defined in the Business Agents Terms) to enable your customers to access and use Business Agents, you must ensure that your customers agree to and comply with the [Meta Business Agents and Platform Terms of Service](https://www.facebook.com/legal/meta-business-ai-terms) (the “Business Agents Terms”). If you do not ensure that a customer agrees to the Business Agents Terms, then: (a) you represent and warrant that you accept the Business Agents Terms on behalf of such customer and that you are authorized by such customer to do so, (b) you are responsible for such customer’s use of Business Agents, including any breach, act, or omission, as if it was your own, and (c) you and such customer are jointly and severally liable for all acts and omissions in connection with Business Agents.
+    
+2.  For any use of Business Agents other than as a Tech Provider, you must also agree to the Business Agents Terms.
+    
+3.  Meta or you may develop integrations (“Connectors”) which enable Business Agents to (i) access customer data that is available to you, pursuant to the Business Agents Terms, (ii) take actions on behalf of your customers within WhatsApp (e.g., create orders, update inventory, process returns), and/or (iii) take actions on behalf of your customers with third-party platforms and services (e.g., courier services, payment providers, sales channels) to the extent your customers have authorized you to integrate with such services. You shall design Connectors you develop to integrate with Business Agents and Platform in accordance with applicable Developer Docs made available to you by Meta. You may access and use Platform Data in connection with the development, operation, or maintenance of Connectors solely as permitted under your applicable terms and conditions with your customers, subject to you obtaining all necessary rights, consents, and authorizations from each customer, and in accordance with applicable laws and regulations. Connectors are deemed your Apps under the [Platform Terms](https://developers.facebook.com/terms/dfc_platform_terms/).
+    
+4.  In connection with Connectors, Meta may access and use any of your developer tools (e.g., APIs, webhooks, SDKs) made available by you (collectively, “Enabling Technology”), and any data received via such Enabling Technology, at the direction of each customer and under applicable terms between Meta and such customer, which may include accessing such Enabling Technology through customer credentials or delegated authorization mechanisms (e.g., OAuth) on behalf of the customer. You will provide Meta with technical support, documentation, and other assistance in connection with the Enabling Technology as reasonably requested by Meta. Any integration by Meta with the Enabling Technology is deemed your App under the [Platform Terms](https://developers.facebook.com/terms/dfc_platform_terms/). You acknowledge that any standard, posted, or online terms (including browse-wrap, click-wrap, or shrink-wrap terms of use, API terms, or license agreements) that you post, publish, or otherwise make available in connection with your Enabling Technology do not apply to Meta's access or use of such Enabling Technology, whether or not clicked through or accepted by Meta. In connection with Business Agents, you will not use, or permit your Enabling Technology to be used to, provide, generate, or transmit any content or instructions that are illegal, deceptive, discriminatory, harmful to minors, or that violate applicable Meta policies (including the Business Agents Terms and applicable content policies), and you are responsible for any such content transmitted to or through Business Agents via your Enabling Technology.
+    
+5.  You may only make Business Agents available to customers in territories where Meta makes Business Agents generally available to businesses.
