@@ -13,8 +13,7 @@ Table of contents
 *   [Safety](#safety)
 *   [Enforcement and Appeals](#enforcement-and-appeals)
 
-Safety
-------
+##### Safety
 
 **Child Safety:** We have zero tolerance for any forms of child sexual exploitation and remove certain media depicting physical child abuse to prevent the normalization of violence against children. [Learn more](https://help.x.com/en/rules-and-policies/child-safety).
 
@@ -50,8 +49,7 @@ Safety
 
 **Third-party advertising in video content:** You may not submit, post, or display any video content on or through our services that includes third-party advertising, such as pre-roll video ads or sponsorship graphics, without our prior consent.
 
-Enforcement and Appeals
------------------------
+##### Enforcement and Appeals
 
 Learn more about [our approach to enforcement](https://help.x.com/en/rules-and-policies/enforcement-philosophy.html), including potential consequences for violating these rules or attempting to circumvent enforcement, as well as how to appeal.
 
@@ -68,8 +66,7 @@ Theme
 
 English
 
-\>x< Platform
--------------
+###### \>x< Platform
 
 *   [\>x<.com](https://x.com/)
 *   [Status](https://docs.x.com/status)
@@ -80,8 +77,7 @@ English
 *   [Download the \>x< app](https://x.com/download)
 *   [Try Grok.com](https://grok.com/)
 
-\>x< Corp
----------
+###### \>x< Corp
 
 *   [About the company](https://about.x.com/)
 *   [Company news](https://blog.x.com/)
@@ -89,8 +85,7 @@ English
 *   [Jobs and internships](https://careers.x.com/)
 *   [Investors](https://investor.x.com/)
 
-Help
-----
+###### Help
 
 *   [Help Center](https://help.x.com/en/business-and-advertising)
 *   [Using \>x<](https://help.x.com/using-x)
@@ -98,8 +93,7 @@ Help
 *   [Rules and policies](https://help.x.com/rules-and-policies)
 *   [Contact us](https://help.x.com/forms)
 
-Developer resources
--------------------
+###### Developer resources
 
 *   [Developer home](https://developer.x.com/)
 *   [Documentation](https://docs.x.com/)
@@ -108,16 +102,14 @@ Developer resources
 *   [Engineering blog](https://blog.x.com/engineering)
 *   [Developer terms](https://developer.x.com/en/developer-terms)
 
-Business resources
-------------------
+###### Business resources
 
 *   [Advertise](https://ads.x.com/)
 *   [\>x< for business](https://business.x.com/)
 *   [Resources and guides](https://business.x.com/resources)
 *   [1-833-GET-XADS](tel:+18334389237)
 
-Legal
------
+###### Legal
 
 *   [Cookies](https://help.x.com/rules-and-policies/twitter-cookies)
 *   [Privacy](https://x.com/privacy)
@@ -149,8 +141,7 @@ Table of contents
 *   [How to report](#how-to-report)
 *   [Appeals](#appeals)
 
-Violent Content
----------------
+##### Violent Content
 
 **February 2025**
 
@@ -158,14 +149,13 @@ You may share graphic media if it is properly labeled, not prominently displayed
 
 \>x< is a place where people can express themselves, show and learn about what’s happening, and debate global issues, often sharing images and videos as part of the conversation. However, healthy conversations can’t thrive when Violent Speech is used to deliver a message, and not every participant wishes to be exposed to Violent Media. As a result, we may remove or reduce the visibility of Violent Content to ensure the safety of our users and prevent the normalization or glorification of violent actions. We also do not allow sharing Violent Content in highly visible places such as profile photos, banners or bio.
 
-How we define Violent Content
------------------------------
+##### How we define Violent Content
 
 Violent Content is any content containing Violent Speech or Violent Media, as defined below:
 
 **Violent Speech:** Content that threatens, incites, glorifies, or expresses desire for violence or harm.
 
-### Not Allowed
+###### Not Allowed
 
 We prohibit Violent Speech that we consider high in severity and likelihood of harm. Such content must be removed and subsequent violations may result in the account being placed in read-only mode or suspended. Examples include explicit statements that are:
 
@@ -176,7 +166,7 @@ We prohibit Violent Speech that we consider high in severity and likelihood of h
 
 We also prohibit Violent Speech within areas that are highly visible on \>x<, such as in live video, profile, header, bio, list banner images, or community cover photos.
 
-### Restricted Reach
+###### Restricted Reach
 
 We ensure we take proportionate action based on the severity and likelihood of harm. Therefore, in certain cases, we may make the violative content less visible by restricting its reach on \>x<. This includes when we assessed:
 
@@ -186,7 +176,7 @@ We ensure we take proportionate action based on the severity and likelihood of h
 *   the target is unclear; or
 *   usage of coded language (often referred to as "dog whistles") to indirectly incite violence.
 
-### Allowed
+###### Allowed
 
 We seek to evaluate and understand contextual nuances behind the conversation before taking action, and we allow expressions of Violent Speech when there is no clear abusive or violent context, such as:
 
@@ -196,7 +186,7 @@ We seek to evaluate and understand contextual nuances behind the conversation be
 
 **Violent Media**: Visual material depicting graphic, violent or excessively gory content including sexual violence.
 
-### Not Allowed
+###### Not Allowed
 
 We prohibit Violent Media that we consider high in severity and likelihood of harm. Such content must be removed and subsequent violations may result in the account being placed in read-only mode or suspended. This includes:
 
@@ -207,7 +197,7 @@ We prohibit Violent Media that we consider high in severity and likelihood of ha
 
 We also prohibit Violent Media within areas that are highly visible on \>x<, such as in live video, profile, header, list banner images, or community cover photos or targeting someone nonconsensually with unwanted Violent Media.
 
-### Restricted Reach
+###### Restricted Reach
 
 You’re allowed to post the following Violent Media provided it’s properly labeled with a content warning so users who do not wish to see it can avoid it. This also helps ensure children below the age of 18 are not exposed to it. Examples include depictions of Graphic Media, such as:
 
@@ -221,7 +211,7 @@ You’re allowed to post the following Violent Media provided it’s properly la
 
 \>x< takes public interest factors into account when reviewing reports related to images and videos that depict deceased individuals. In limited circumstances, we might not remove this media and/or limit its exposure, even on receipt of a valid report.
 
-### Allowed
+###### Allowed
 
 We seek to evaluate and understand contextual nuances surrounding the content before taking action, therefore, we allow some types of media without removal or restriction, such as when there is:
 
@@ -233,8 +223,7 @@ We seek to evaluate and understand contextual nuances surrounding the content be
 *   historical content including media from history books, or museum stills;
 *   explosions, altercations, destruction of property, surveillance media or shootings with no prohibited Violent Media present.
 
-How to mark your content
-------------------------
+##### How to mark your content
 
 If you regularly post Graphic Media on \>x<, we ask that you [adjust](https://help.x.com/rules-and-policies/media-settings) your media settings. Doing so places all your images and videos behind a content warning that needs to be acknowledged before your media can be viewed. You can also add a one-time content warning on individual posts. If you continue to fail marking your posts, we will adjust your account settings for you.
 
@@ -242,15 +231,13 @@ Users under 18 or viewers who do not include a birth date on their profile canno
 
 You may begin to see new media content warnings on posts that \>x< has designated as containing Graphic Media (instead of a generic sensitive media label). When these new content warnings are available for you to use, please be sure to continue marking your media accordingly.
 
-How to report
--------------
+##### How to report
 
 *   Immediate family members or legal representatives can report Moment of Death content for review via our [Moment of Death report form](https://help.x.com/forms/report-moment-of-death).
 *   If you want to request the deactivation of a deceased person’s account, immediate family members and those authorized to act on behalf of the estate can do so via our [Deactivation report form](https://help.x.com/forms/account-access/deactivate-or-close-account/deactivate-account-for-deceased).
 *   All other Violent Speech violations and unmarked or prohibited Violent Media reports can be submitted using our dedicated in-app reporting flow.
 
-Appeals
--------
+##### Appeals
 
 If you believe we made a mistake, you can [submit an appeal](https://help.x.com/forms/account-access/appeals.html).
 
@@ -276,8 +263,7 @@ Theme
 
 English
 
-\>x< Platform
--------------
+###### \>x< Platform
 
 *   [\>x<.com](https://x.com/)
 *   [Status](https://docs.x.com/status)
@@ -288,8 +274,7 @@ English
 *   [Download the \>x< app](https://x.com/download)
 *   [Try Grok.com](https://grok.com/)
 
-\>x< Corp
----------
+###### \>x< Corp
 
 *   [About the company](https://about.x.com/)
 *   [Company news](https://blog.x.com/)
@@ -297,8 +282,7 @@ English
 *   [Jobs and internships](https://careers.x.com/)
 *   [Investors](https://investor.x.com/)
 
-Help
-----
+###### Help
 
 *   [Help Center](https://help.x.com/en/business-and-advertising)
 *   [Using \>x<](https://help.x.com/using-x)
@@ -306,8 +290,7 @@ Help
 *   [Rules and policies](https://help.x.com/rules-and-policies)
 *   [Contact us](https://help.x.com/forms)
 
-Developer resources
--------------------
+###### Developer resources
 
 *   [Developer home](https://developer.x.com/)
 *   [Documentation](https://docs.x.com/)
@@ -316,16 +299,14 @@ Developer resources
 *   [Engineering blog](https://blog.x.com/engineering)
 *   [Developer terms](https://developer.x.com/en/developer-terms)
 
-Business resources
-------------------
+###### Business resources
 
 *   [Advertise](https://ads.x.com/)
 *   [\>x< for business](https://business.x.com/)
 *   [Resources and guides](https://business.x.com/resources)
 *   [1-833-GET-XADS](tel:+18334389237)
 
-Legal
------
+###### Legal
 
 *   [Cookies](https://help.x.com/rules-and-policies/twitter-cookies)
 *   [Privacy](https://x.com/privacy)
@@ -357,8 +338,7 @@ Table of contents
 *   [What happens if you violate this policy?](#what-happens-if-you-violate-this-policy)
 *   [Additional resources](#additional-resources)
 
-Overview
---------
+##### Overview
 
 **April 2023**
 
@@ -370,16 +350,14 @@ Violent entities are those that deliberately target humans or essential infrastr
 
 Hateful entities are those that have systematically and intentionally promoted, supported and/or advocated for [hateful conduct](https://help.x.com/rules-and-policies/hateful-conduct-policy), which includes promoting violence or engaging in targeted harassment towards a protected category.
 
-What is in violation of this policy?
-------------------------------------
+##### What is in violation of this policy?
 
 Under this policy, you can’t affiliate with or promote the activities of violent and hateful entities. Examples of the types of content that violate this policy include, but are not limited to, doing the following on behalf of, indirectly, or directly for a violent or hateful entity:
 
 *   Engaging in or promoting violent acts
 *   Recruiting, or providing or distributing services (such as media/propaganda) to further stated goals
 
-What is not a violation of this policy?
----------------------------------------
+##### What is not a violation of this policy?
 
 We may make limited exceptions for violent and hateful entities if we can determine the following:
 
@@ -389,15 +367,13 @@ We may make limited exceptions for violent and hateful entities if we can determ
 
 Additionally, any discussions of violent and hateful entities for clearly educational, documentary, and/or newsworthy purposes is not a violation of this policy.
 
-Who can report violations of this policy?
------------------------------------------
+##### Who can report violations of this policy?
 
 Anyone can report potential violations of this policy, whether they have an \>x< account or not.
 
-How can I report violations of this policy?
--------------------------------------------
+##### How can I report violations of this policy?
 
-### In-app
+###### In-app
 
 You can report this content for review in-app on iOS as follows:
 
@@ -408,7 +384,7 @@ You can report this content for review in-app on iOS as follows:
 3.  Submit your report.
     
 
-### Desktop
+###### Desktop
 
 You can report this content for review via desktop as follows:
 
@@ -419,13 +395,11 @@ You can report this content for review via desktop as follows:
 3.  Submit your report.
     
 
-What happens if you violate this policy?
-----------------------------------------
+##### What happens if you violate this policy?
 
 We will **immediately and permanently suspend any account that we determine to be in violation of this policy**. If you believe that your account was suspended in error, [you can submit an appeal](https://help.x.com/forms/general?subtopic=suspended).
 
-Additional resources
---------------------
+##### Additional resources
 
 Learn more about [our range of enforcement options](https://help.x.com/rules-and-policies/enforcement-options) and our approach to [policy development and enforcement](https://help.x.com/rules-and-policies/enforcement-philosophy).
 
@@ -453,8 +427,7 @@ Theme
 
 English
 
-\>x< Platform
--------------
+###### \>x< Platform
 
 *   [\>x<.com](https://x.com/)
 *   [Status](https://docs.x.com/status)
@@ -465,8 +438,7 @@ English
 *   [Download the \>x< app](https://x.com/download)
 *   [Try Grok.com](https://grok.com/)
 
-\>x< Corp
----------
+###### \>x< Corp
 
 *   [About the company](https://about.x.com/)
 *   [Company news](https://blog.x.com/)
@@ -474,8 +446,7 @@ English
 *   [Jobs and internships](https://careers.x.com/)
 *   [Investors](https://investor.x.com/)
 
-Help
-----
+###### Help
 
 *   [Help Center](https://help.x.com/en/business-and-advertising)
 *   [Using \>x<](https://help.x.com/using-x)
@@ -483,8 +454,7 @@ Help
 *   [Rules and policies](https://help.x.com/rules-and-policies)
 *   [Contact us](https://help.x.com/forms)
 
-Developer resources
--------------------
+###### Developer resources
 
 *   [Developer home](https://developer.x.com/)
 *   [Documentation](https://docs.x.com/)
@@ -493,16 +463,14 @@ Developer resources
 *   [Engineering blog](https://blog.x.com/engineering)
 *   [Developer terms](https://developer.x.com/en/developer-terms)
 
-Business resources
-------------------
+###### Business resources
 
 *   [Advertise](https://ads.x.com/)
 *   [\>x< for business](https://business.x.com/)
 *   [Resources and guides](https://business.x.com/resources)
 *   [1-833-GET-XADS](tel:+18334389237)
 
-Legal
------
+###### Legal
 
 *   [Cookies](https://help.x.com/rules-and-policies/twitter-cookies)
 *   [Privacy](https://x.com/privacy)
@@ -531,8 +499,7 @@ Table of contents
 
 Child safety
 
-**May 2024**
-------------
+##### **May 2024**
 
 **We have zero tolerance for any forms of child sexual exploitation and remove certain media depicting physical child abuse to prevent the normalization of violence against children.**
 
@@ -542,11 +509,11 @@ We encourage our users to come to \>x< to share stories, raise awareness, and sp
 
 We use the terms children and minors interchangeably in any of our policies and define them as any person under the age of 18.
 
-### Child Sexual Exploitation
+###### Child Sexual Exploitation
 
 \>x< has zero tolerance towards any material that features or promotes child sexual exploitation. This may include real media, text, illustrated, or computer-generated media - including generative AI media. Regardless of the intent, anyone viewing, sharing, linking, or engaging with any kind of child sexual exploitation material contributes to the re-victimization of the depicted children and puts children at an extreme risk of being harmed. This also applies to content that may further contribute to victimization of children through the promotion or glorification of child sexual exploitation.
 
-#### Not allowed
+###### Not allowed
 
 Any content that depicts or promotes child sexual exploitation is strictly prohibited on \>x<. This includes, but is not limited to, directly or indirectly sharing, requesting, linking to, engaging with (such as liking or reposting, or following accounts that distribute), expressing a desire for, or describing:
 
@@ -564,7 +531,7 @@ Additionally, we prohibit any of the following:
 *   recruiting, advertising or expressing an interest in a commercial sex act involving a child, or in harboring and/or transporting a child for sexual purposes; and
 *   threatening to share, or requesting that others share sexual media of minors, including self-generated sexual media of minors, particularly when engaging in blackmail or bounty tactics.
 
-#### Allowed
+###### Allowed
 
 We will make very limited exceptions to content related to child sexual exploitation only where there is a low risk of direct harm to the minor(s):
 
@@ -573,13 +540,13 @@ We will make very limited exceptions to content related to child sexual exploita
 *   conversations about help-seeking behavior of individuals who may struggle with an attraction to minors; and
 *   advocacy against illegal or harmful activity involving minors, provided there is no sharing of, or linking to any material featuring child sexual exploitation.
 
-#### For violations of our Child Sexual Exploitation policy:
+###### For violations of our Child Sexual Exploitation policy:
 
 *   in the majority of cases, users will be immediately and permanently suspended;
 *   additionally, when we’re made aware of content depicting or promoting child sexual exploitation, including links to third party sites where this content can be accessed, the accounts sharing this content will be reported to the National Center for Missing & Exploited Children (NCMEC); and
 *   for certain violations, we may instead require post removal. For example, we may ask someone to remove the violating content. Subsequent violations may lead to account suspension.
 
-### Physical Child Abuse Media
+###### Physical Child Abuse Media
 
 To prevent the revictimization or normalization of violence against children, we will remove most instances of media depicting physical child abuse, even if shared to raise awareness or express outrage.
 
@@ -589,7 +556,7 @@ When assessing the best course of action to take, we consider:
 *   the severity of harm the child is experiencing; and
 *   whether the media was shared with abusive, non-abusive, or newsworthy context.
 
-#### Not allowed
+###### Not allowed
 
 With the above criteria in mind, we are more likely to remove any media:
 
@@ -597,7 +564,7 @@ With the above criteria in mind, we are more likely to remove any media:
 *   shared with abusive context; and
 *   where the child is experiencing moderate or major harm.
 
-#### Restricted reach
+###### Restricted reach
 
 We will make limited exceptions to media depicting physical child abuse in certain circumstances, such as:
 
@@ -606,7 +573,7 @@ We will make limited exceptions to media depicting physical child abuse in certa
 
 If we decide to allow this media on the platform, we will require it to be placed behind our Graphic Content warning.
 
-#### For violations of our Physical Child Abuse Media policy, we may:
+###### For violations of our Physical Child Abuse Media policy, we may:
 
 Make the content less visible on \>x< by:
 
@@ -615,7 +582,7 @@ Make the content less visible on \>x< by:
 
 Suspend accounts whose sole purpose appears to be to engage in the types of behavior prohibited above.
 
-### Media of Minors in Physical Altercation
+###### Media of Minors in Physical Altercation
 
 We aim to protect the wellbeing of minors involved in physical altercation, regardless of their status (i.e victim or aggressor), while balancing the need to raise awareness of these issues. When assessing the best course of action to take, we may consider whether:
 
@@ -623,31 +590,31 @@ We aim to protect the wellbeing of minors involved in physical altercation, rega
 *   we have received a report from the minor or an authorized representative; and
 *   the content is excessively graphic.
 
-#### Restricted reach
+###### Restricted reach
 
 We will make limited exceptions to media depicting children in physical altercation in certain circumstances, such as when the media is being shared by news organizations. If we decide to allow this media on the platform, we may require it to be placed behind a content warning.
 
-#### For violations of our Media of Minors is Physical Altercation policy:
+###### For violations of our Media of Minors is Physical Altercation policy:
 
 *   We may require post removal upon receiving a report from the minor or an authorized representative. For example, we may ask someone to remove the violating content and serve a period of time in read-only mode before they can post again. Subsequent violations may lead to account suspension;
 *   when sharing content that is abusive towards the victim Abusive Behavior policies may apply; and
 *   when sharing content that is Graphic or includes Gratuitous Gore, our Sensitive Media policies may apply.
 
-### How to Report
+###### How to Report
 
 Anyone can report violations of this policy using our dedicated in-app reporting flow or via our [Help Center](https://help.x.com/en/forms/safety-and-sensitive-content/cse). An \>x< account is not needed to report potential violations.
 
 If you believe a child is at immediate risk of harm or death, please reach out to your local law enforcement. Additionally, after reporting potential violations of our Child Sexual Exploitation policy to us, you can also notify the National Center for Missing & Exploited Children (NCMEC) by using their [CyberTipline](https://report.cybertip.org/) portal or calling 1-800-843-5678.
 
-Note
+###### Note
 
 **Note**: it can be illegal to engage with content that violates our Child Sexual Exploitation policy. Please be sure to report the content right away and do not like, reply to, quote-post, screenshot, follow accounts who distribute, or otherwise engage with the content; We do not require you to provide evidence of the potential violation in your report.
 
-### Appeals
+###### Appeals
 
 If you believe we made a mistake, you can [submit an appeal](https://help.x.com/en/forms/account-access/appeals.html).
 
-*   #### More Information
+*   ###### More Information
     
     We are constantly seeking feedback and input from trusted organizations that are aligned in the mission to combat online child sexual exploitation. To learn more about our partnerships [read the update on our work to tackle Child Sexual Exploitation on \>x<](https://blog.x.com/en_us/topics/company/2023/an-update-on-our-work-to-tackle-child-sexual-exploitation-on-x).
     
@@ -669,8 +636,7 @@ Theme
 
 English
 
-\>x< Platform
--------------
+###### \>x< Platform
 
 *   [\>x<.com](https://x.com/)
 *   [Status](https://docs.x.com/status)
@@ -681,8 +647,7 @@ English
 *   [Download the \>x< app](https://x.com/download)
 *   [Try Grok.com](https://grok.com/)
 
-\>x< Corp
----------
+###### \>x< Corp
 
 *   [About the company](https://about.x.com/)
 *   [Company news](https://blog.x.com/)
@@ -690,8 +655,7 @@ English
 *   [Jobs and internships](https://careers.x.com/)
 *   [Investors](https://investor.x.com/)
 
-Help
-----
+###### Help
 
 *   [Help Center](https://help.x.com/en/business-and-advertising)
 *   [Using \>x<](https://help.x.com/using-x)
@@ -699,8 +663,7 @@ Help
 *   [Rules and policies](https://help.x.com/rules-and-policies)
 *   [Contact us](https://help.x.com/forms)
 
-Developer resources
--------------------
+###### Developer resources
 
 *   [Developer home](https://developer.x.com/)
 *   [Documentation](https://docs.x.com/)
@@ -709,16 +672,14 @@ Developer resources
 *   [Engineering blog](https://blog.x.com/engineering)
 *   [Developer terms](https://developer.x.com/en/developer-terms)
 
-Business resources
-------------------
+###### Business resources
 
 *   [Advertise](https://ads.x.com/)
 *   [\>x< for business](https://business.x.com/)
 *   [Resources and guides](https://business.x.com/resources)
 *   [1-833-GET-XADS](tel:+18334389237)
 
-Legal
------
+###### Legal
 
 *   [Cookies](https://help.x.com/rules-and-policies/twitter-cookies)
 *   [Privacy](https://x.com/privacy)
@@ -751,10 +712,9 @@ Table of contents
 *   [Who can report violations of this policy?](#who-can-report-violations-of-this-policy)
 *   [What happens if you violate this policy?](#what-happens-if-you-violate-this-policy)
 
-Overview
---------
+##### Overview
 
-### March 2024
+###### March 2024
 
 **You may not target others with abuse or harassment, or encourage other people to do so.**
 
@@ -762,27 +722,26 @@ Overview
 
 We recognize that if anyone, regardless of background, experiences harassment on \>x<, it can jeopardize their ability to express themselves and cause harm. To facilitate healthy dialogue on the platform, and empower individuals to express diverse opinions and beliefs, we prohibit behavior and content that harasses, shames, or degrades others. In addition to posing risks to people’s safety, these types of behavior may also lead to physical and emotional hardship for those affected.
 
-What is in violation of this policy?
-------------------------------------
+##### What is in violation of this policy?
 
 We prohibit behavior and content that harasses, shames, or degrades others, as defined below. Please note that, in order to help our teams understand the context, we sometimes need to hear directly from the person being targeted to ensure that we have the necessary information prior to taking appropriate and proportionate enforcement action.
 
-### Targeted Harassment
+###### Targeted Harassment
 
 We prohibit the malicious, unreciprocated targeting (such as mentioning or tagging) of individual(s), particularly when shared to humiliate or degrade someone. This can mean:
 
 *   Sharing multiple Posts, over a short period of time, or continuously posting replies with malicious content, to target an individual. This includes accounts dedicated to harassing an individual or multiple individuals.
 *   Mentioning or tagging users with malicious content.
 
-### Violent Event Denial
+###### Violent Event Denial
 
 We prohibit content that denies that mass murder or other mass casualty events took place, where we can verify that the event occurred, and when the content is shared with abusive context. This may include references to such an event as a “hoax” or claims that victims or survivors are fake or “actors.” It includes, but is not limited to, events like the Holocaust, school shootings, terrorist attacks, and natural disasters.
 
-### Incitement of Harassment
+###### Incitement of Harassment
 
 We prohibit behavior that encourages others to harass or target specific individuals or groups of people with abuse. This includes, but is not limited to: calls to target people with abuse or harassment online and behavior that urges offline action, such as physical harassment.
 
-### Unwanted Sexual Content & Graphic Objectification
+###### Unwanted Sexual Content & Graphic Objectification
 
 While some [consensual nudity and adult content is permitted](https://help.x.com/en/rules-and-policies/adult-content) on \>x<, we prohibit unwanted sexual conduct and graphic objectification that sexually objectifies an individual without their consent. This includes, but is not limited to:
 
@@ -791,28 +750,25 @@ While some [consensual nudity and adult content is permitted](https://help.x.com
 *   solicitation of sexual acts
 *   any other content that otherwise sexualizes an individual without their consent.
 
-### Insults
+###### Insults
 
 We take action against the use of insults or profanity to target others. However, while some individuals may find certain terms to be offensive, we will not take action against every instance where insulting terms are used.
 
-### Use of Prior Names and Pronouns
+###### Use of Prior Names and Pronouns
 
 Where required by local laws, we will reduce the visibility of posts that purposefully use different pronouns to address someone other than what that person uses for themselves, or that use a previous name that someone no longer goes by as part of their transition. Given the complexity of determining whether such a violation has occurred, we must always hear from the target to determine if a violation has occurred.
 
-What is not in violation of this policy?
-----------------------------------------
+##### What is not in violation of this policy?
 
 Some posts may appear to be harmful when viewed in isolation, but may not be when viewed in the context of a larger conversation. For example, friends may consensually use certain terms or phrases to engage with each other that could appear abusive without this context. We also recognise that our platform can be used to call attention to, condemn, or highlight others for harmful behaviors. In such cases, we do not take action where the context is clearly non-abusive and intended to counter these kinds of rhetoric.
 
 We also believe that criticism of institutions, practices and ideas is a fundamental part of the freedom of expression and thus we will not take action on such critical commentary.
 
-Who can report violations of this policy?
------------------------------------------
+##### Who can report violations of this policy?
 
 Anyone can report violations of this policy using our dedicated reporting flow. However, we sometimes need to hear directly from the person being targeted to ensure that we have the information needed prior to taking any enforcement action.
 
-What happens if you violate this policy?
-----------------------------------------
+##### What happens if you violate this policy?
 
 When determining the penalty for violating this policy, we consider a number of factors including, but not limited to the severity of the violation, whether someone has been targeted (such as being mentioned, referred to by full name, referenced with a photo, etc), and an individual’s previous record of rule violations. The following is a list of potential enforcement options for content that violates this policy:
 
@@ -852,8 +808,7 @@ Theme
 
 English
 
-\>x< Platform
--------------
+###### \>x< Platform
 
 *   [\>x<.com](https://x.com/)
 *   [Status](https://docs.x.com/status)
@@ -864,8 +819,7 @@ English
 *   [Download the \>x< app](https://x.com/download)
 *   [Try Grok.com](https://grok.com/)
 
-\>x< Corp
----------
+###### \>x< Corp
 
 *   [About the company](https://about.x.com/)
 *   [Company news](https://blog.x.com/)
@@ -873,8 +827,7 @@ English
 *   [Jobs and internships](https://careers.x.com/)
 *   [Investors](https://investor.x.com/)
 
-Help
-----
+###### Help
 
 *   [Help Center](https://help.x.com/en/business-and-advertising)
 *   [Using \>x<](https://help.x.com/using-x)
@@ -882,8 +835,7 @@ Help
 *   [Rules and policies](https://help.x.com/rules-and-policies)
 *   [Contact us](https://help.x.com/forms)
 
-Developer resources
--------------------
+###### Developer resources
 
 *   [Developer home](https://developer.x.com/)
 *   [Documentation](https://docs.x.com/)
@@ -892,16 +844,14 @@ Developer resources
 *   [Engineering blog](https://blog.x.com/engineering)
 *   [Developer terms](https://developer.x.com/en/developer-terms)
 
-Business resources
-------------------
+###### Business resources
 
 *   [Advertise](https://ads.x.com/)
 *   [\>x< for business](https://business.x.com/)
 *   [Resources and guides](https://business.x.com/resources)
 *   [1-833-GET-XADS](tel:+18334389237)
 
-Legal
------
+###### Legal
 
 *   [Cookies](https://help.x.com/rules-and-policies/twitter-cookies)
 *   [Privacy](https://x.com/privacy)
@@ -932,8 +882,7 @@ Table of contents
 *   [Do I need to be the target of this content for it to be a violation of the \>x< Rules?](#do-i-need-to-be-the-target-of-this-content-for-it-to-be-a-violation-of-the-x-rules)
 *   [What happens if you violate this policy?](#what-happens-if-you-violate-this-policy)
 
-Overview
---------
+##### Overview
 
 **April 2023**
 
@@ -947,19 +896,18 @@ We are committed to combating abuse motivated by hatred, prejudice or intoleranc
 
 If you see something on \>x< that you believe violates this policy, please [report it to us](https://help.x.com/en/forms/safety-and-sensitive-content/abuse.html).
 
-What is in violation of this policy?
-------------------------------------
+##### What is in violation of this policy?
 
 We will review and take action against reports of accounts targeting an individual or group of people with any of the following behavior, whether within Posts or Direct Messages.
 
-### Hateful references
+###### Hateful references
 
 We prohibit targeting individuals or groups with content that references forms of violence or violent events where a protected category was the primary target or victims, where the intent is to harass. This includes, but is not limited to media or text that refers to or depicts:
 
 *   genocides, (e.g., the Holocaust);
 *   lynchings.
 
-### Incitement
+###### Incitement
 
 We prohibit inciting behavior that targets individuals or groups of people belonging to protected categories. This includes:
 
@@ -967,19 +915,19 @@ We prohibit inciting behavior that targets individuals or groups of people belon
 *   inciting others to harass members of a protected category on or off platform, e.g., “I’m sick of these \[religious group\] thinking they are better than us, if any of you see someone wearing a \[religious symbol of the religious group\], grab it off them and post pics!“
 *   inciting others to discriminate in the form of denial of support to the economic enterprise of an individual or group because of their perceived membership in a protected category, e.g., “If you go to a \[religious group\] store, you are supporting those \[slur\], let’s stop giving our money to these \[religious slur\].” This may not include content intended as political in nature, such as political commentary or content relating to boycotts or protests.
 
-Note
+###### Note
 
 content intended to incite violence against a protected category is prohibited under [Violent Speech](https://help.x.com/en/rules-and-policies/violent-content).
 
-### Slurs and Tropes
+###### Slurs and Tropes
 
 We prohibit targeting others with repeated slurs, tropes or other content that intends to degrade or reinforce negative or harmful stereotypes about a protected category. In some cases, such as (but not limited to) severe, repetitive usage of slurs, or racist/sexist tropes where the context is to harass or intimidate others, we may require Post removal. In other cases, such as (but not limited to) moderate, isolated usage where the context is to harass or intimidate others, we may limit Post visibility as further described below.
 
-### Dehumanization
+###### Dehumanization
 
 We prohibit the dehumanization of a group of people based on their religion, caste, age, disability, serious disease, national origin, race, ethnicity, gender, gender identity, or sexual orientation.
 
-### Hateful Imagery
+###### Hateful Imagery
 
 We consider hateful imagery to be logos, symbols, or images whose purpose is to promote hostility and malice against others based on their race, religion, disability, sexual orientation, gender identity or ethnicity/national origin. Some examples of hateful imagery include, but are not limited to:
 
@@ -989,23 +937,21 @@ We consider hateful imagery to be logos, symbols, or images whose purpose is to 
 
 Media depicting hateful imagery is not permitted within live video, account bio, profile or header images. All other instances must be marked as sensitive media. Additionally, sending an individual unsolicited hateful imagery is a violation of this policy.
 
-### Hateful Profile
+###### Hateful Profile
 
 You may not use hateful images or symbols in your profile image or profile header. You also may not use your username, display name, or profile bio to engage in abusive behavior, such as targeted harassment or expressing hate towards a person, group, or protected category.
 
-Do I need to be the target of this content for it to be a violation of the \>x< Rules?
---------------------------------------------------------------------------------------
+##### Do I need to be the target of this content for it to be a violation of the \>x< Rules?
 
 Some Posts may appear to be hateful when viewed in isolation, but may not be when viewed in the context of a larger conversation. For example, members of a protected category may refer to each other using terms that are typically considered as slurs. When used consensually, the context behind these terms is not abusive, but a means to reclaim terms that were historically used to demean individuals.
 
 When we review this type of content, it may not be clear whether the context is to abuse an individual on the basis of their protected status, or if it is part of a consensual conversation. To help our teams understand the context, we sometimes need to hear directly from the person being targeted to ensure that we have the information needed prior to taking any enforcement action.
 
-Note
+###### Note
 
 individuals do not need to be a member of a specific protected category for us to take action. We will never ask people to prove or disprove membership in any protected category and we will not investigate this information.
 
-What happens if you violate this policy?
-----------------------------------------
+##### What happens if you violate this policy?
 
 Under this policy, we take action against behavior that targets individuals or an entire protected category with hateful conduct, as described above. Targeting can happen in a number of ways, for example, mentions, including a photo of an individual, referring to someone by their full name, etc.
 
@@ -1047,8 +993,7 @@ Theme
 
 English
 
-\>x< Platform
--------------
+###### \>x< Platform
 
 *   [\>x<.com](https://x.com/)
 *   [Status](https://docs.x.com/status)
@@ -1059,8 +1004,7 @@ English
 *   [Download the \>x< app](https://x.com/download)
 *   [Try Grok.com](https://grok.com/)
 
-\>x< Corp
----------
+###### \>x< Corp
 
 *   [About the company](https://about.x.com/)
 *   [Company news](https://blog.x.com/)
@@ -1068,8 +1012,7 @@ English
 *   [Jobs and internships](https://careers.x.com/)
 *   [Investors](https://investor.x.com/)
 
-Help
-----
+###### Help
 
 *   [Help Center](https://help.x.com/en/business-and-advertising)
 *   [Using \>x<](https://help.x.com/using-x)
@@ -1077,8 +1020,7 @@ Help
 *   [Rules and policies](https://help.x.com/rules-and-policies)
 *   [Contact us](https://help.x.com/forms)
 
-Developer resources
--------------------
+###### Developer resources
 
 *   [Developer home](https://developer.x.com/)
 *   [Documentation](https://docs.x.com/)
@@ -1087,16 +1029,14 @@ Developer resources
 *   [Engineering blog](https://blog.x.com/engineering)
 *   [Developer terms](https://developer.x.com/en/developer-terms)
 
-Business resources
-------------------
+###### Business resources
 
 *   [Advertise](https://ads.x.com/)
 *   [\>x< for business](https://business.x.com/)
 *   [Resources and guides](https://business.x.com/resources)
 *   [1-833-GET-XADS](tel:+18334389237)
 
-Legal
------
+###### Legal
 
 *   [Cookies](https://help.x.com/rules-and-policies/twitter-cookies)
 *   [Privacy](https://x.com/privacy)
@@ -1127,8 +1067,7 @@ Table of contents
 *   [What happens if I violate this policy?](#what-happens-if-i-violate-this-policy)
 *   [Additional resources](#additional-resources)
 
-Overview
---------
+##### Overview
 
 **February 2023**
 
@@ -1144,24 +1083,21 @@ We believe the hateful and discriminatory views promoted in content produced by 
 *   Share hateful slogans, symbols, memes, and/or hateful conspiracy theories;
 *   Outline the perpetrator’s ideology, tactical choices, and/or plan of attack.
 
-What is a manifesto?
---------------------
+##### What is a manifesto?
 
 We define a manifesto as a statement by a perpetrator outlining their motivation, views, or intent to engage in a violent attack. A manifesto can be in the form of a written document, social media post, audio recording, video, external link, or letter or other forms of content. It may be shared in the aftermath, or at any period before a violent attack. A manifesto can be linked to the event through a statement of warning or intent.
 
-### Who are the individual perpetrators of terrorist, violent extremist, and mass violent attacks?
+###### Who are the individual perpetrators of terrorist, violent extremist, and mass violent attacks?
 
 Violent attacks claimed by a violent organization or by a member of such organizations are covered under our [Violent and Hateful Entitites policy](https://help.x.com/en/rules-and-policies/violent-entities.html). We do not require that a person have been confirmed as members of terrorist organizations or other violent and hateful entities, nor that they have any official affiliation with any group, organization, or ideology, for us to enforce on content under this aspect of our policies.
 
-What is in violation of this policy?
-------------------------------------
+##### What is in violation of this policy?
 
 Under this policy, we will permanently suspend accounts belonging to apparent individual perpetrators of terrorist, violent extremist, and mass violent attacks, as well as accounts dedicated to the sharing of harmful and violent content associated with the perpetrators or the violent attack.
 
 Additionally, you may not Post any of the following:
 
-Manifestos and other content created by perpetrators
-----------------------------------------------------
+##### Manifestos and other content created by perpetrators
 
 We may remove content containing manifestos and other content created by individual perpetrators or their accomplices. Violations can occur via Posts, Spaces, images, and videos, including live video. Examples of content that we may action under this policy include, but are not limited to:
 
@@ -1178,8 +1114,7 @@ We may remove content containing manifestos and other content created by individ
 *   Other perpetrator-generated content that is not associated with the violent attack but that is specific to the promotion or support of violence.
 *   Bystander-generated content of the attack as the attack is taking place, such as content that displays a moment of the assault or death, dead bodies, content that identifies victims, or content that depicts the perpetrator(s) conducting the attack.
 
-Multimedia content, URLs, and hashtags
---------------------------------------
+##### Multimedia content, URLs, and hashtags
 
 We may put a sensitive media interstitial over some media. The interstitial places images and videos behind a warning message that needs to be acknowledged before the media can be viewed. Using this feature means that people who don’t want to see sensitive media can avoid it, or make an informed decision before they choose to view it. The types of media we may interstitial include, but are not limited to:
 
@@ -1190,8 +1125,7 @@ We may label URLs linking directly to documents believed to be a manifesto to pr
 
 We may denylist hashtags identifying perpetrators on trends to reduce the visibility of perpetrators’ identities, as well as all hashtags that are used uniquely to surface manifestos.
 
-What is not a violation of this policy?
----------------------------------------
+##### What is not a violation of this policy?
 
 *   Accounts that belong to
     *   Bystanders who happened to be close to the violent attack and/or managed to stop the attack, for example someone who shot the perpetrator(s)
@@ -1206,20 +1140,17 @@ What is not a violation of this policy?
     *   Cases of vandalism and attacks resulting in damage to essential infrastructure
     *   Sharing a few sentences from the manifesto(s), either in a newsworthy context or to bring more awareness to the rise of hate or violence towards a specific group. For example: “the shooter said he wants to eradicate x group” is not actionable under this policy.
 
-Who can report violations of this policy?
------------------------------------------
+##### Who can report violations of this policy?
 
 Anyone can report potential violations of this policy, whether they have an \>x< account or not.
 
-What happens if I violate this policy?
---------------------------------------
+##### What happens if I violate this policy?
 
 The consequences for violating our violent events policy depends on the severity of the violation. Accounts maintained by perpetrators of terrorist, violent extremist, or mass violent attacks will be permanently suspended. As described above, we may also remove content containing manifestos and other content created by perpetrators or their accomplices.
 
 In addition, we will also remove content that violates our policies regarding [Violent Speech](https://help.x.com/en/rules-and-policies/violent-content) or [other parts of Our Rules](https://help.x.com/en/rules-and-policies.html#general-policies.html).
 
-Additional resources
---------------------
+##### Additional resources
 
 Learn more about our [range of enforcement options](https://help.x.com/en/rules-and-policies/enforcement-options.html) and our approach to [policy development and enforcement](https://help.x.com/en/rules-and-policies/enforcement-philosophy.html).
 
@@ -1244,8 +1175,7 @@ Theme
 
 English
 
-\>x< Platform
--------------
+###### \>x< Platform
 
 *   [\>x<.com](https://x.com/)
 *   [Status](https://docs.x.com/status)
@@ -1256,8 +1186,7 @@ English
 *   [Download the \>x< app](https://x.com/download)
 *   [Try Grok.com](https://grok.com/)
 
-\>x< Corp
----------
+###### \>x< Corp
 
 *   [About the company](https://about.x.com/)
 *   [Company news](https://blog.x.com/)
@@ -1265,8 +1194,7 @@ English
 *   [Jobs and internships](https://careers.x.com/)
 *   [Investors](https://investor.x.com/)
 
-Help
-----
+###### Help
 
 *   [Help Center](https://help.x.com/en/business-and-advertising)
 *   [Using \>x<](https://help.x.com/using-x)
@@ -1274,8 +1202,7 @@ Help
 *   [Rules and policies](https://help.x.com/rules-and-policies)
 *   [Contact us](https://help.x.com/forms)
 
-Developer resources
--------------------
+###### Developer resources
 
 *   [Developer home](https://developer.x.com/)
 *   [Documentation](https://docs.x.com/)
@@ -1284,16 +1211,14 @@ Developer resources
 *   [Engineering blog](https://blog.x.com/engineering)
 *   [Developer terms](https://developer.x.com/en/developer-terms)
 
-Business resources
-------------------
+###### Business resources
 
 *   [Advertise](https://ads.x.com/)
 *   [\>x< for business](https://business.x.com/)
 *   [Resources and guides](https://business.x.com/resources)
 *   [1-833-GET-XADS](tel:+18334389237)
 
-Legal
------
+###### Legal
 
 *   [Cookies](https://help.x.com/rules-and-policies/twitter-cookies)
 *   [Privacy](https://x.com/privacy)
@@ -1326,8 +1251,7 @@ You may share content that seeks support, discusses recovery, raises awareness, 
 
 At \>x<, we believe in fostering open conversations about mental health, recovery, and support. We also recognize the need to protect people from the potential harm caused by exposure to content that could promote or encourage self-harm. That’s why our policy prohibits content that promotes or encourages self-harming behaviors and provides support to those undergoing experiences with self-harm or suicidal thoughts.
 
-How we define Self-harm
------------------------
+##### How we define Self-harm
 
 Self-harm is any material depicting, encouraging/promoting, actively engaging in or expressing desire or intent to engage in Self-harm Behaviors.
 
@@ -1339,8 +1263,7 @@ We define Self-harm Behaviors as any self-inflicted act that may result in harm,
 *   Dangerous challenges or stunts
 *   Harmful drug use or substance abuse
 
-What's Not Allowed
-------------------
+##### What's Not Allowed
 
 We will remove promoting, encouraging, depicting or actively engaging in Self-harm Behaviors.
 
@@ -1358,8 +1281,7 @@ Content or accounts exhibiting predatory behavior targeting children (especially
 
 Violations of this policy can occur via posts, images or videos. You also can’t include this content within areas that are highly visible on \>x<, including in live video, profile pictures, headers, List banners, or Community cover photos. Such content must be removed and subsequent violations may result in the account being placed in read-only mode or suspended.
 
-Allowed (No Action, With Support)
----------------------------------
+##### Allowed (No Action, With Support)
 
 We support discussions that help users process experiences or seek help to foster support and awareness, provided it does not promote, encourage, or glorify harm. We respond by offering resources (e.g., access to locally available hotlines) and encouraging professional help, without removing the post unless it violates other rules. This includes:
 
@@ -1368,25 +1290,22 @@ We support discussions that help users process experiences or seek help to foste
 *   Sharing coping mechanisms and resources for addressing self-harm or suicidal thoughts
 *   Discussions that are focused on research, advocacy, and education related to self-harm or suicide prevention
 
-Note
+###### Note
 
 people can share their personal experiences, but should avoid sharing detailed information about specific strategies or methods related to self-harm, as this could inadvertently encourage this behavior.
 
-Crisis Support and Law Enforcement
-----------------------------------
+##### Crisis Support and Law Enforcement
 
 If we receive a report that someone has expressed an intention to engage in self-harm or suicide, we will contact them directly, encourage them to seek support, and provide information about dedicated online and hotline resources.
 
 We may also work with law enforcement officials where appropriate, for example, if we receive a valid emergency disclosure request as defined in our Law Enforcement Guidelines.
 
-How to Report
--------------
+##### How to Report
 
 *   Anyone can report content that may encourage or promote suicide or self-harm via our in-app reporting or our [specialized reporting form](https://help.x.com/forms/safety-and-sensitive-content/self-harm). These reports are routed to a dedicated team who evaluate each case individually.
 *   [Learn more](https://help.x.com/safety-and-security/self-harm-and-suicide) about how you can support someone experiencing thoughts of self-harm or suicide.
 
-Appeals
--------
+##### Appeals
 
 If you believe we made a mistake, you can [submit an appeal](https://help.x.com/en/forms/account-access/appeals).
 
@@ -1407,8 +1326,7 @@ Theme
 
 English
 
-\>x< Platform
--------------
+###### \>x< Platform
 
 *   [\>x<.com](https://x.com/)
 *   [Status](https://docs.x.com/status)
@@ -1419,8 +1337,7 @@ English
 *   [Download the \>x< app](https://x.com/download)
 *   [Try Grok.com](https://grok.com/)
 
-\>x< Corp
----------
+###### \>x< Corp
 
 *   [About the company](https://about.x.com/)
 *   [Company news](https://blog.x.com/)
@@ -1428,8 +1345,7 @@ English
 *   [Jobs and internships](https://careers.x.com/)
 *   [Investors](https://investor.x.com/)
 
-Help
-----
+###### Help
 
 *   [Help Center](https://help.x.com/en/business-and-advertising)
 *   [Using \>x<](https://help.x.com/using-x)
@@ -1437,8 +1353,7 @@ Help
 *   [Rules and policies](https://help.x.com/rules-and-policies)
 *   [Contact us](https://help.x.com/forms)
 
-Developer resources
--------------------
+###### Developer resources
 
 *   [Developer home](https://developer.x.com/)
 *   [Documentation](https://docs.x.com/)
@@ -1447,16 +1362,14 @@ Developer resources
 *   [Engineering blog](https://blog.x.com/engineering)
 *   [Developer terms](https://developer.x.com/en/developer-terms)
 
-Business resources
-------------------
+###### Business resources
 
 *   [Advertise](https://ads.x.com/)
 *   [\>x< for business](https://business.x.com/)
 *   [Resources and guides](https://business.x.com/resources)
 *   [1-833-GET-XADS](tel:+18334389237)
 
-Legal
------
+###### Legal
 
 *   [Cookies](https://help.x.com/rules-and-policies/twitter-cookies)
 *   [Privacy](https://x.com/privacy)
@@ -1494,33 +1407,30 @@ You may share consensually produced and distributed adult nudity or sexual behav
 
 We believe that users should be able to create, distribute, and consume material related to sexual themes as long as it is consensually produced and distributed. Sexual expression, whether visual or written, can be a legitimate form of artistic expression. We believe in the autonomy of adults to engage with and create content that reflects their own beliefs, desires, and experiences, including those related to sexuality. We balance this freedom by restricting exposure to Adult Content for children or adult users who choose not to see it. We also prohibit content promoting exploitation, nonconsent, objectification, sexualization or harm to minors, and obscene behaviors. We also do not allow sharing Adult Content in highly visible places such as profile photos or banners.
 
-How we define Adult Content
----------------------------
+##### How we define Adult Content
 
 Adult Content is any consensually produced and distributed material depicting adult nudity or sexual behavior that is pornographic or intended to cause sexual arousal. This also applies to AI-generated, photographic or animated content such as cartoons, hentai, or anime. Examples include depictions of:
 
 *   full or partial nudity, including close-ups of genitals, buttocks, or breasts;
 *   explicit or implied sexual behavior or simulated acts such as sexual intercourse and other sexual acts.
 
-Restricted Reach
-----------------
+##### Restricted Reach
 
 You’re allowed to post Adult Content provided it’s properly labeled with a content warning so users who do not wish to see it can avoid it. This also means children below the age of 18 are not exposed to it. If you post content that includes any of the following categories, you need to label your content.
 
-### Adult Nudity
+###### Adult Nudity
 
 *   visible genitals or anus exposed or focused on or when prominently featured;
 *   visible female nipples;
 *   fully nude butts.
 
-### Sexual Behavior
+###### Sexual Behavior
 
 *   explicit sexual activity including vaginal, oral or anal sex, usage of sex toys or any form of sexual penetration;
 *   implied sexual activity including clothed sexual simulation, states of sexual arousal such as erection or sexual activity that is pixelated, blurred, or strategically covered;
 *   bodily fluids used in sexual context.
 
-Allowed
--------
+##### Allowed
 
 The following content is not considered Adult Content and does not need a content warning:
 
@@ -1532,8 +1442,7 @@ The following content is not considered Adult Content and does not need a conten
 *   parody or satire to convey a political idea, or lobby criticism, such as caricatures or cartoons;
 *   humor about certain phenomena or theme with no intent to cause sexual arousal such as memes.
 
-Not Allowed
------------
+##### Not Allowed
 
 You can’t include Adult Content within areas that are highly visible on \>x<, including in live video, profile pictures, headers, List banners, or Community cover photos. Such content must be removed and subsequent violations may result in the account being placed in read-only mode or suspended.
 
@@ -1546,8 +1455,7 @@ Adult Content must also comply with all \>x< rules that result in content remova
 *   Unwanted sexual content & graphic objectification
 *   Bestiality and necrophilia
 
-How to mark your content
-------------------------
+##### How to mark your content
 
 If you regularly post adult content on \>x<, we ask that you please [adjust](https://help.x.com/en/rules-and-policies/media-settings) your media settings. Doing so places all your images and videos behind a content warning that needs to be acknowledged before your media can be viewed. You can also add a one-time content warning on individual posts. If you continue to fail marking your posts, we will adjust your account settings for you.
 
@@ -1555,13 +1463,11 @@ Users under 18 or viewers who do not include a birth date on their profile canno
 
 You may begin to see new media content warnings on posts that \>x< has designated as containing Adult Content (instead of a generic sensitive media label). When these new content warnings are available for you to use, please be sure to continue marking your media accordingly.
 
-How to report
--------------
+##### How to report
 
 Anyone can report unmarked content or other violations using our dedicated in-app reporting flow.
 
-Appeals
--------
+##### Appeals
 
 If you believe we made a mistake, you can [submit an appeal](https://help.x.com/en/forms/account-access/appeals.html).
 
@@ -1585,8 +1491,7 @@ Theme
 
 English
 
-\>x< Platform
--------------
+###### \>x< Platform
 
 *   [\>x<.com](https://x.com/)
 *   [Status](https://docs.x.com/status)
@@ -1597,8 +1502,7 @@ English
 *   [Download the \>x< app](https://x.com/download)
 *   [Try Grok.com](https://grok.com/)
 
-\>x< Corp
----------
+###### \>x< Corp
 
 *   [About the company](https://about.x.com/)
 *   [Company news](https://blog.x.com/)
@@ -1606,8 +1510,7 @@ English
 *   [Jobs and internships](https://careers.x.com/)
 *   [Investors](https://investor.x.com/)
 
-Help
-----
+###### Help
 
 *   [Help Center](https://help.x.com/en/business-and-advertising)
 *   [Using \>x<](https://help.x.com/using-x)
@@ -1615,8 +1518,7 @@ Help
 *   [Rules and policies](https://help.x.com/rules-and-policies)
 *   [Contact us](https://help.x.com/forms)
 
-Developer resources
--------------------
+###### Developer resources
 
 *   [Developer home](https://developer.x.com/)
 *   [Documentation](https://docs.x.com/)
@@ -1625,16 +1527,14 @@ Developer resources
 *   [Engineering blog](https://blog.x.com/engineering)
 *   [Developer terms](https://developer.x.com/en/developer-terms)
 
-Business resources
-------------------
+###### Business resources
 
 *   [Advertise](https://ads.x.com/)
 *   [\>x< for business](https://business.x.com/)
 *   [Resources and guides](https://business.x.com/resources)
 *   [1-833-GET-XADS](tel:+18334389237)
 
-Legal
------
+###### Legal
 
 *   [Cookies](https://help.x.com/rules-and-policies/twitter-cookies)
 *   [Privacy](https://x.com/privacy)
@@ -1684,12 +1584,11 @@ _\>x<’s Shopping products are currently available to select merchants and mana
     *   [Prohibited Merchandise Categories](#prohibited-merchandise-categories)
 *   [Enforcement Philosophy](#enforcement-philosophy)
 
-Merchant Eligibility Criteria
------------------------------
+##### Merchant Eligibility Criteria
 
 Eligibility requirements to utilize \>x<’s Shopping features are defined below.
 
-### Merchant Business Qualifications
+###### Merchant Business Qualifications
 
 Your business meets the following requirements:
 
@@ -1697,7 +1596,7 @@ Your business meets the following requirements:
 *   You do not exclusively sell merchandise that falls within our Prohibited Merchandise Categories.
 *   You are 18 years of age or older.
 
-### Account and Website Requirements
+###### Account and Website Requirements
 
 Your \>x< account meets the following requirements:
 
@@ -1711,8 +1610,7 @@ Your website meets the following requirements:
 *   Your website displays a clear shipping policy that includes expected shipping time.
 *   Your website uses a secure checkout process. This can include payment transactions over a secure processing server (SSL-protected, with a valid SSL certificate).
 
-Merchant Conduct Standards
---------------------------
+##### Merchant Conduct Standards
 
 Merchants participating in \>x<’s Shopping products are prohibited from engaging in the following activity:
 
@@ -1725,12 +1623,11 @@ Merchants participating in \>x<’s Shopping products are prohibited from engagi
 *   Engaging in potentially deceptive, misleading or harmful business propositions. Examples include posting misleading content like deceptive ‘before and after’ text or images, deceptive pricing practices, omitting vital information on pricing or payment terms the customer will incur, and impersonating another person or organization.
 *   Engage in or imply any form of discrimination or preference based on personal characteristics, such as race, ethnicity, origin, religion, sexual orientation, gender identity, financial situation or genetic condition.
 
-Merchandise Standards
----------------------
+##### Merchandise Standards
 
 All merchandise and descriptors listed in your Product Catalog must meet the following standards:
 
-### Technical Requirements
+###### Technical Requirements
 
 You are required to comply with the following technical requirements for merchandise listed in your Product Catalog:
 
@@ -1740,7 +1637,7 @@ You are required to comply with the following technical requirements for merchan
 *   Direct customers to the correct product page for that exact item on your website.
 *   Ensure that merchandise listed in your Product Catalog is up to date and available for shoppers to purchase.
 
-### Quality Standards
+###### Quality Standards
 
 To ensure that Shoppers have a positive experience on \>x<, you must adhere to the following editorial guidelines:
 
@@ -1748,7 +1645,7 @@ To ensure that Shoppers have a positive experience on \>x<, you must adhere to t
 *   Do not use excessive capitalization, punctuation, and symbols in merchandise descriptors.
 *   Do not provide indecipherable, inaccurate or deceptive merchandise information. Examples include clickbait and misleading calls to action.
 
-### Prohibited Merchandise Categories
+###### Prohibited Merchandise Categories
 
 Your merchandise and its descriptors must not include the following:
 
@@ -1767,15 +1664,14 @@ Your merchandise and its descriptors must not include the following:
 *   _Unsafe or Harmful Products_. Examples include hazardous materials, explosives, recalled items, asbestos, chemical pesticides, and highly flammable substances like propane and fireworks.
 *   _Weapons and Weapon Accessories_. Examples include knives, guns, ammunition, explosives, and instructions on assembling weapons.
 
-*   #### Country Specific Policies
+*   ###### Country Specific Policies
     
-    #### United States
+    ###### United States
     
     Gambling: Online gambling, sports betting, lotto scratchers, fantasy sports, and bingo games may be permitted with restrictions. Please contact your \>x< Sales representative.
     
 
-Enforcement Philosophy
-----------------------
+##### Enforcement Philosophy
 
 All merchants who list their merchandise through \>x< Shopping must comply with the requirements described and referenced on this page. If you violate any of these requirements, act in a manner directly counter to \>x<’s purpose or principles, or otherwise act in a way potentially harmful to \>x< or its customers, we may take some or all of the enforcement actions outlined below — depending on the context, severity, and history of violative behavior:
 
@@ -1804,8 +1700,7 @@ Theme
 
 English
 
-\>x< Platform
--------------
+###### \>x< Platform
 
 *   [\>x<.com](https://x.com/)
 *   [Status](https://docs.x.com/status)
@@ -1816,8 +1711,7 @@ English
 *   [Download the \>x< app](https://x.com/download)
 *   [Try Grok.com](https://grok.com/)
 
-\>x< Corp
----------
+###### \>x< Corp
 
 *   [About the company](https://about.x.com/)
 *   [Company news](https://blog.x.com/)
@@ -1825,8 +1719,7 @@ English
 *   [Jobs and internships](https://careers.x.com/)
 *   [Investors](https://investor.x.com/)
 
-Help
-----
+###### Help
 
 *   [Help Center](https://help.x.com/en/business-and-advertising)
 *   [Using \>x<](https://help.x.com/using-x)
@@ -1834,8 +1727,7 @@ Help
 *   [Rules and policies](https://help.x.com/rules-and-policies)
 *   [Contact us](https://help.x.com/forms)
 
-Developer resources
--------------------
+###### Developer resources
 
 *   [Developer home](https://developer.x.com/)
 *   [Documentation](https://docs.x.com/)
@@ -1844,16 +1736,14 @@ Developer resources
 *   [Engineering blog](https://blog.x.com/engineering)
 *   [Developer terms](https://developer.x.com/en/developer-terms)
 
-Business resources
-------------------
+###### Business resources
 
 *   [Advertise](https://ads.x.com/)
 *   [\>x< for business](https://business.x.com/)
 *   [Resources and guides](https://business.x.com/resources)
 *   [1-833-GET-XADS](tel:+18334389237)
 
-Legal
------
+###### Legal
 
 *   [Cookies](https://help.x.com/rules-and-policies/twitter-cookies)
 *   [Privacy](https://x.com/privacy)
@@ -1887,12 +1777,11 @@ Table of contents
 *   [Right to Privacy](#right-to-privacy-3)
 *   [What happens if you violate this policy?](#what-happens-if-you-violate-this-policy)
 
-Private Content
----------------
+##### Private Content
 
-### Overview
+###### Overview
 
-### March 2024
+###### March 2024
 
 You may not threaten to expose, incentivize others to expose, or publish or post other people's private information without their express authorization and permission, or share private media of individuals without their consent.
 
@@ -1907,9 +1796,9 @@ When reviewing reports under our Private Content policies, we consider a number 
 *   **Is the information available elsewhere online?** If the reported information was shared somewhere else before it was shared on \>x<, such as someone sharing their personal phone number on their own publicly accessible website, we may not consider this information to be private, as the owner has made it publicly available elsewhere. However, we may take action against home addresses being shared, even if they are publicly available, due to the potential for physical harm.
 *   **Why is the information being shared?** The intent of the person sharing the information is also important to assess before taking action. For example, if we believe that someone is sharing information with abusive intent, or to harass another person, we will take action. On the other hand, if someone is sharing information in an effort to help someone involved in a crisis situation, we may not take action.
 
-### What is in violation of this policy?
+###### What is in violation of this policy?
 
-### Posting Private Information
+###### Posting Private Information
 
 You cannot share the following types of private information without the permission of the person it belongs to:
 
@@ -1927,13 +1816,13 @@ The following behaviors are also not permitted:
 *   asking for or offering a bounty or financial reward in exchange for posting someone’s private information
 *   asking for a bounty or financial reward in exchange for not posting someone’s private information, sometimes referred to as blackmail.
 
-### Right to Privacy
+###### Right to Privacy
 
 You cannot share media (photos/videos) of private individuals without the permission of the person(s) depicted.
 
-### What is not a violation of this policy?
+###### What is not a violation of this policy?
 
-### Posting Private Information
+###### Posting Private Information
 
 The following are not in violation of this policy:
 
@@ -1949,7 +1838,7 @@ The following are not in violation of this policy:
     *   gossip, rumors, accusations, and allegations
     *   screenshots of text messages or messages from other platforms (unless they contain private information, such as someone’s phone number).
 
-### Right to Privacy
+###### Right to Privacy
 
 The following are not in violation of this policy:
 
@@ -1958,13 +1847,13 @@ The following are not in violation of this policy:
 *   the media contains eyewitness accounts or on the ground reports from developing events
 *   the subject of the media is a public figure.
 
-### Who can report violations of this policy?
+###### Who can report violations of this policy?
 
-### Posting Private Information
+###### Posting Private Information
 
 Anyone can report violations of this policy using our dedicated reporting flow when the private information has been shared in a clearly abusive way. When this isn’t the case, we may need to hear directly from the owner of the private information (or an authorized representative, such as a lawyer) before taking action.
 
-### Right to Privacy
+###### Right to Privacy
 
 When reporting private media, we need a first person report in order to make the determination that the image or video has been shared without their permission. We accept reports from:
 
@@ -1974,7 +1863,7 @@ When reporting private media, we need a first person report in order to make the
     *   lawyers
     *   legal representatives.
 
-### What happens if you violate this policy?
+###### What happens if you violate this policy?
 
 When determining the penalty for violating this policy, we consider a number of factors including, but not limited to the severity of the violation and an individual’s previous record of rule violations. The following is a list of potential enforcement options for content that violates this policy:
 
@@ -2008,8 +1897,7 @@ Theme
 
 English
 
-\>x< Platform
--------------
+###### \>x< Platform
 
 *   [\>x<.com](https://x.com/)
 *   [Status](https://docs.x.com/status)
@@ -2020,8 +1908,7 @@ English
 *   [Download the \>x< app](https://x.com/download)
 *   [Try Grok.com](https://grok.com/)
 
-\>x< Corp
----------
+###### \>x< Corp
 
 *   [About the company](https://about.x.com/)
 *   [Company news](https://blog.x.com/)
@@ -2029,8 +1916,7 @@ English
 *   [Jobs and internships](https://careers.x.com/)
 *   [Investors](https://investor.x.com/)
 
-Help
-----
+###### Help
 
 *   [Help Center](https://help.x.com/en/business-and-advertising)
 *   [Using \>x<](https://help.x.com/using-x)
@@ -2038,8 +1924,7 @@ Help
 *   [Rules and policies](https://help.x.com/rules-and-policies)
 *   [Contact us](https://help.x.com/forms)
 
-Developer resources
--------------------
+###### Developer resources
 
 *   [Developer home](https://developer.x.com/)
 *   [Documentation](https://docs.x.com/)
@@ -2048,16 +1933,14 @@ Developer resources
 *   [Engineering blog](https://blog.x.com/engineering)
 *   [Developer terms](https://developer.x.com/en/developer-terms)
 
-Business resources
-------------------
+###### Business resources
 
 *   [Advertise](https://ads.x.com/)
 *   [\>x< for business](https://business.x.com/)
 *   [Resources and guides](https://business.x.com/resources)
 *   [1-833-GET-XADS](tel:+18334389237)
 
-Legal
------
+###### Legal
 
 *   [Cookies](https://help.x.com/rules-and-policies/twitter-cookies)
 *   [Privacy](https://x.com/privacy)
@@ -2094,8 +1977,7 @@ Table of contents
 
 Sharing explicit sexual images or videos of someone online without their consent is a severe violation of their privacy and the [\>x< Rules](https://help.x.com/en/rules-and-policies/x-rules). Sometimes referred to as revenge porn, this content poses serious safety and security risks for people affected and can lead to physical, emotional, and financial hardship.
 
-**How we define Non-Consensual Intimate Content**
--------------------------------------------------
+##### **How we define Non-Consensual Intimate Content**
 
 Any content that sexualizes or exposes an identifiable, real adult without their explicit consent. This includes both clearly explicit intimate imagery and sexually suggestive or manipulated content when shared without consent or in a harmful context. It covers:
 
@@ -2115,7 +1997,7 @@ Any content that sexualizes or exposes an identifiable, real adult without their
 *   Intimate or private-setting media (bedroom, bathroom, dressing room) not intended for public distribution
 *   Prompting, attempting to generate, generating or sharing non-consensual intimate content of real people using AI or other tools (even if unsuccessful)
 
-### Not Allowed
+###### Not Allowed
 
 When determining the penalty for violating this policy, we consider a number of factors including, but not limited to the severity of the violation and an individual’s previous record of rule violations.
 
@@ -2127,7 +2009,7 @@ In other cases, we may not suspend an account immediately. This is because some 
 
 Any depiction, generation, or sexualization of a minor (any person under the age of 18) is always treated as the highest-severity violation and is routed to our dedicated Child Safety team for appropriate enforcement.
 
-### Restricted Reach
+###### Restricted Reach
 
 Because X allows consensually produced and distributed adult content, we need to evaluate context to assess if reported content has been created or shared without the consent of those involved.
 
@@ -2137,20 +2019,19 @@ In those cases, we will limit visibility of the content until we hear from the v
 
 If there are clear signals of explicit consent from the individual(s) featured, content is allowed provided it’s properly [marked](https://help.x.com/en/rules-and-policies/media-settings) with a content warning so users who do not wish to see it can avoid it. This also means children below the age of 18 are not exposed to it.
 
-### Allowed
+###### Allowed
 
 *   Images or videos taken in public or commercial settings, streams, conventions, events, performances, or voluntary on-camera appearances (including paparazzi or fan clips of celebrities/streamers in revealing attire)
 *   Widely circulated public or media-published photos of public figures/celebrities
 *   Political satire, memes, humor or non-sexual edits critical of public figures
 
-How to report
--------------
+##### How to report
 
 We recognize that it can be difficult for those impacted to report this type of content for review. To reduce the burden on those affected, anyone can report this type of content.
 
 If you see content that may violate this policy, report it directly from the post using the “Report” option and select ‘Private or Non-Consensual Content’, then ‘Threatening to share or sharing a sexual, nude, or intimate photo/video of me or someone without permission’.
 
-### In-app
+###### In-app
 
 You can report this content for review in-app as follows:
 
@@ -2163,7 +2044,7 @@ You can report this content for review in-app as follows:
 4.  Submit your report.
     
 
-### Desktop
+###### Desktop
 
 You can report this content for review via desktop as follows:
 
@@ -2174,8 +2055,7 @@ You can report this content for review via desktop as follows:
 3.  Submit your report.
     
 
-**Appeals**
------------
+##### **Appeals**
 
 If you believe we made a mistake, you can [submit an appeal](https://help.x.com/en/forms/account-access/appeals.html).
 
@@ -2200,8 +2080,7 @@ Theme
 
 English
 
-\>x< Platform
--------------
+###### \>x< Platform
 
 *   [\>x<.com](https://x.com/)
 *   [Status](https://docs.x.com/status)
@@ -2212,8 +2091,7 @@ English
 *   [Download the \>x< app](https://x.com/download)
 *   [Try Grok.com](https://grok.com/)
 
-\>x< Corp
----------
+###### \>x< Corp
 
 *   [About the company](https://about.x.com/)
 *   [Company news](https://blog.x.com/)
@@ -2221,8 +2099,7 @@ English
 *   [Jobs and internships](https://careers.x.com/)
 *   [Investors](https://investor.x.com/)
 
-Help
-----
+###### Help
 
 *   [Help Center](https://help.x.com/en/business-and-advertising)
 *   [Using \>x<](https://help.x.com/using-x)
@@ -2230,8 +2107,7 @@ Help
 *   [Rules and policies](https://help.x.com/rules-and-policies)
 *   [Contact us](https://help.x.com/forms)
 
-Developer resources
--------------------
+###### Developer resources
 
 *   [Developer home](https://developer.x.com/)
 *   [Documentation](https://docs.x.com/)
@@ -2240,16 +2116,14 @@ Developer resources
 *   [Engineering blog](https://blog.x.com/engineering)
 *   [Developer terms](https://developer.x.com/en/developer-terms)
 
-Business resources
-------------------
+###### Business resources
 
 *   [Advertise](https://ads.x.com/)
 *   [\>x< for business](https://business.x.com/)
 *   [Resources and guides](https://business.x.com/resources)
 *   [1-833-GET-XADS](tel:+18334389237)
 
-Legal
------
+###### Legal
 
 *   [Cookies](https://help.x.com/rules-and-policies/twitter-cookies)
 *   [Privacy](https://x.com/privacy)
@@ -2287,15 +2161,13 @@ Table of contents
 *   [How to report](#how-to-report)
 *   [Appeals](#appeals)
 
-April 2025
-----------
+##### April 2025
 
 You may not engage in inauthentic activity that undermines the integrity of \>x<.
 
 We want \>x< to be a place where people have authentic experiences. To make that possible, we do not allow any activity that attempts to manipulate our platform or disrupt our services through inauthentic accounts, behaviorsorcontent.
 
-Inauthentic Accounts
---------------------
+##### Inauthentic Accounts
 
 Accounts on \>x< must be authentic. Under this policy, you may not create, operate, or mass-register accounts that are not legitimate, genuine and transparent as to their source, identity, and popularity. This includes:
 
@@ -2316,7 +2188,7 @@ Learn more about how to add a PCF label [here](https://help.x.com/en/rules-and-p
 
 **Multiple Accounts and Coordination:** We prohibit coordinated inauthentic activity that artificially influences conversations or disrupts \>x<.
 
-### Not Allowed
+###### Not Allowed
 
 Operating multiple accounts that interact with the same or substantially similar content or in order to inflate or manipulate the prominence of content and/or accounts by, for example, creating multiple accounts to:
 
@@ -2332,7 +2204,7 @@ Operating multiple accounts that post substantially similar or identical content
 
 Employing workarounds to exceed the technical limits of account creation (e.g., account phone number limits). \>x< allows users to create and/or operate up to ten (10) accounts for different, non-duplicative purposes.
 
-### Allowed
+###### Allowed
 
 Operating multiple accounts with distinct identities, purposes, or use cases that comply with our technical limits of account creation (e.g. account phone number limits), such as:
 
@@ -2348,7 +2220,7 @@ Authentically coordinating with others to express ideas, viewpoints, support, or
 
 **Ban Evasion:** You may not circumvent \>x< enforcement actions.
 
-### Not Allowed
+###### Not Allowed
 
 Attempting to evade \>x< enforcement actions by, for example:
 
@@ -2372,14 +2244,13 @@ If unauthorized updates appear in your account, it could signify a potential com
 
 If you suspect that your account has been compromised, you can find a guide on how to troubleshoot the issue here. In the event that the troubleshooting doesn't work, please submit a report here.
 
-Inauthentic Behaviors
----------------------
+##### Inauthentic Behaviors
 
 You may not engage in behaviors that manipulate \>x< or artificially impact how content is discovered and amplified. This includes:
 
 **Content Spam:** You may not share or post content in a bulk, duplicative, irrelevant or unsolicited manner that disrupts people's experience.
 
-### Not Allowed
+###### Not Allowed
 
 *   Sending bulk, aggressive, high-volume unsolicited replies, mentions, or direct messages;
 *   using trending or popular hashtags with an intent to subvert or manipulate a conversation or to drive traffic or attention to accounts, websites, products, services, or initiatives;
@@ -2393,7 +2264,7 @@ You may not engage in behaviors that manipulate \>x< or artificially impact how 
 
 **Engagement Spam:** We prohibit inauthentic use of \>x< engagement features to artificially impact traffic or disrupt people’s experience.
 
-### Not Allowed
+###### Not Allowed
 
 *   Trading, buying, selling (either through monetary or virtual compensation) or soliciting access of \>x< accounts, including the temporary or permanent transfer or sales of accounts, username or \>x< (e.g. “pay for affiliation” schemes) products;
 *   coordinating to exchange engagement in any \>x< features, such as Likes, Polls, Replies, Reposts, Lists, Views, or Follows;
@@ -2407,7 +2278,7 @@ You may not engage in behaviors that manipulate \>x< or artificially impact how 
 *   engaging with \>x< report features or forms, whether manually or through the use of automation, in order to submit duplicate or false reports in large numbers, including repeatedly reporting the same post(s) or accounts; and
 *   coordinating and/or encouraging others to misuse \>x< reporting features to harass others under false pretenses or hope to cause their account(s) or post(s) to be restricted or removed.
 
-### Allowed
+###### Allowed
 
 *   Obtaining prior consent from \>x< if you are a Law Enforcement Organizations (“LEO”) or Non-Governmental Organizations (“NGO”) to use automation to submit reports, provided you identify as such organizations, either by submitting reports through their official email domain or in the application through a verified account representing their affiliated entity.
 *   manually submitting reports in good faith that you believe may violate our policies; and
@@ -2415,7 +2286,7 @@ You may not engage in behaviors that manipulate \>x< or artificially impact how 
 
 **Scams:** You may not use \>x< to engage in scam tactics to obtain money, property, or private information.
 
-### Not Allowed
+###### Not Allowed
 
 Some examples of deceptive tactics that are prohibited under this policy include:
 
@@ -2424,7 +2295,7 @@ Some examples of deceptive tactics that are prohibited under this policy include
 *   fraudulent discounts; and
 *   phishing scams.
 
-### Allowed
+###### Allowed
 
 \>x< does not intervene in financial disputes between individuals who use \>x<, such as:
 
@@ -2432,14 +2303,13 @@ Some examples of deceptive tactics that are prohibited under this policy include
 *   disputed refunds from individuals or brands; and
 *   complaints of poor quality goods received.
 
-Inauthentic Content
--------------------
+##### Inauthentic Content
 
 You may not share inauthentic content on \>x< that may deceive people or lead to harm. This includes:
 
 **Synthetic and Manipulated Media:** You may not share inauthentic media, including, manipulated, or out-of-context media that may result in widespread confusion on public issues, impact public safety, or cause serious harm (“misleading media”). We may use our own technology or receive reports through partnerships with third parties in order to determine if media have been manipulated or presented out of context. In situations where we are unable to reliably determine if it is misleading media, we may not take action.
 
-### Not Allowed
+###### Not Allowed
 
 Manipulated: Media that is shared as authentic but is significantly and deceptively altered, manipulated, or fabricated in a way that fundamentally changes its meaning and can result in widespread confusion on public issues, impact public safety, or cause serious harm, such as:
 
@@ -2454,14 +2324,13 @@ Out-of-context: Media that is not manipulated, but is shared in a deceptive mann
 *   media presented with false or misleading context surrounding the identity of the individuals or entities visually depicted in the media; and
 *   media presented with misstatements or misquotations of what is being said or presented with fabricated claims of fact of what is being depicted.
 
-### Allowed
+###### Allowed
 
 *   Sharing manipulated or out-of-context media in non-deceptive ways.
 
 **Malicious URLs:** You may not post malicious, harmful, or deceptive links on \>x< that may cause harm. This includes posting links that may damage or disrupt another person’s browser (malware), compromise a person’s privacy (phishing), and deceptive links that redirect people to unexpected destinations or mislead people about the website’s content.
 
-How we enforce
---------------
+##### How we enforce
 
 The consequences for violating this policy depend on the severity of the violation as well as any previous history of violations.
 
@@ -2474,13 +2343,11 @@ The following is a list of potential enforcement options for content that violat
 *   **Profile Modifications:** If your account is potentially confusing in terms of its affiliation, including as a non-compliant parody, commentary or fan account, we may require you to edit the content on your profile. If you violate this policy again after your first warning, your account may be suspended.
 *   **Suspension:** For severe violations, accounts will be permanently suspended at first detection. If the offense is an isolated incident or first offense, we may take a number of actions ranging from requiring deletion of one or more posts to temporarily locking account(s). In the case of a violation centering around the use of multiple accounts, you may be asked to choose one account to keep. The remaining accounts will be suspended.
 
-How to report
--------------
+##### How to report
 
 You can report inauthentic accounts, behaviors and content using our dedicated in-app reporting flow.
 
-Appeals
--------
+##### Appeals
 
 If you believe we made a mistake, you can [submit an appeal](https://help.x.com/en/forms/account-access/appeals.html).
 
@@ -2512,8 +2379,7 @@ Theme
 
 English
 
-\>x< Platform
--------------
+###### \>x< Platform
 
 *   [\>x<.com](https://x.com/)
 *   [Status](https://docs.x.com/status)
@@ -2524,8 +2390,7 @@ English
 *   [Download the \>x< app](https://x.com/download)
 *   [Try Grok.com](https://grok.com/)
 
-\>x< Corp
----------
+###### \>x< Corp
 
 *   [About the company](https://about.x.com/)
 *   [Company news](https://blog.x.com/)
@@ -2533,8 +2398,7 @@ English
 *   [Jobs and internships](https://careers.x.com/)
 *   [Investors](https://investor.x.com/)
 
-Help
-----
+###### Help
 
 *   [Help Center](https://help.x.com/en/business-and-advertising)
 *   [Using \>x<](https://help.x.com/using-x)
@@ -2542,8 +2406,7 @@ Help
 *   [Rules and policies](https://help.x.com/rules-and-policies)
 *   [Contact us](https://help.x.com/forms)
 
-Developer resources
--------------------
+###### Developer resources
 
 *   [Developer home](https://developer.x.com/)
 *   [Documentation](https://docs.x.com/)
@@ -2552,16 +2415,14 @@ Developer resources
 *   [Engineering blog](https://blog.x.com/engineering)
 *   [Developer terms](https://developer.x.com/en/developer-terms)
 
-Business resources
-------------------
+###### Business resources
 
 *   [Advertise](https://ads.x.com/)
 *   [\>x< for business](https://business.x.com/)
 *   [Resources and guides](https://business.x.com/resources)
 *   [1-833-GET-XADS](tel:+18334389237)
 
-Legal
------
+###### Legal
 
 *   [Cookies](https://help.x.com/rules-and-policies/twitter-cookies)
 *   [Privacy](https://x.com/privacy)
@@ -2588,15 +2449,13 @@ Table of contents
 
 Civic Integrity
 
-November 2025
--------------
+##### November 2025
 
 We believe civic participation starts with access to accurate information, and we’re empowering the community to keep election conversations open and informed.
 
 The Civic Integrity policy addresses misleading content that could affect participation in elections or other civic processes. This includes content that may confuse people about how, when, or where to participate, or that aims to discourage participation.
 
-How we define Civic Processes
------------------------------
+##### How we define Civic Processes
 
 \>x< defines civic processes as events or procedures mandated, organized, and conducted by the governing and/or electoral body of a country, state, region, district, or municipality to address a matter of common concern through public participation. Some examples of civic processes may include:
 
@@ -2633,7 +2492,7 @@ This includes, but is not limited to:
 *   promoting the brandishing of firearms near polling locations to intimidate voters and election workers; and
 *   threats regarding voting locations or other key places or events (note that our Violent Speech policy may also be relevant for threats not covered by this policy).Violent Speech policy may also be relevant for threats not covered by this policy).
 
-### How we Support Civic Participation
+###### How we Support Civic Participation
 
 To support civic participation and transparency, \>x< relies on a combination of community-driven participation and platform moderation to promote accurate information and reduce the spread of misleading content:
 
@@ -2649,8 +2508,7 @@ To support civic participation and transparency, \>x< relies on a combination of
 
 Posts that qualify for enforcement under this policy will display a label informing both the author and viewers that visibility has been restricted. Authors can appeal the label if they believe their post was restricted in error. Learn more about our [range of enforcement options](https://help.x.com/en/rules-and-policies/enforcement-options.html).
 
-How to Report
--------------
+##### How to Report
 
 Users can report content using our in-app reporting flow. When you select “Civic Integrity” in the reporting flow, we will route your submission to request a [Community Note](https://communitynotes.x.com/guide/en/about/introduction), a collaborative way to add helpful context to posts and keep people better informed.
 
@@ -2669,8 +2527,7 @@ Theme
 
 English
 
-\>x< Platform
--------------
+###### \>x< Platform
 
 *   [\>x<.com](https://x.com/)
 *   [Status](https://docs.x.com/status)
@@ -2681,8 +2538,7 @@ English
 *   [Download the \>x< app](https://x.com/download)
 *   [Try Grok.com](https://grok.com/)
 
-\>x< Corp
----------
+###### \>x< Corp
 
 *   [About the company](https://about.x.com/)
 *   [Company news](https://blog.x.com/)
@@ -2690,8 +2546,7 @@ English
 *   [Jobs and internships](https://careers.x.com/)
 *   [Investors](https://investor.x.com/)
 
-Help
-----
+###### Help
 
 *   [Help Center](https://help.x.com/en/business-and-advertising)
 *   [Using \>x<](https://help.x.com/using-x)
@@ -2699,8 +2554,7 @@ Help
 *   [Rules and policies](https://help.x.com/rules-and-policies)
 *   [Contact us](https://help.x.com/forms)
 
-Developer resources
--------------------
+###### Developer resources
 
 *   [Developer home](https://developer.x.com/)
 *   [Documentation](https://docs.x.com/)
@@ -2709,16 +2563,14 @@ Developer resources
 *   [Engineering blog](https://blog.x.com/engineering)
 *   [Developer terms](https://developer.x.com/en/developer-terms)
 
-Business resources
-------------------
+###### Business resources
 
 *   [Advertise](https://ads.x.com/)
 *   [\>x< for business](https://business.x.com/)
 *   [Resources and guides](https://business.x.com/resources)
 *   [1-833-GET-XADS](tel:+18334389237)
 
-Legal
------
+###### Legal
 
 *   [Cookies](https://help.x.com/rules-and-policies/twitter-cookies)
 *   [Privacy](https://x.com/privacy)
@@ -2756,15 +2608,13 @@ Table of contents
 *   [How to report](#how-to-report)
 *   [Appeals](#appeals)
 
-April 2025
-----------
+##### April 2025
 
 You may not engage in inauthentic activity that undermines the integrity of \>x<.
 
 We want \>x< to be a place where people have authentic experiences. To make that possible, we do not allow any activity that attempts to manipulate our platform or disrupt our services through inauthentic accounts, behaviorsorcontent.
 
-Inauthentic Accounts
---------------------
+##### Inauthentic Accounts
 
 Accounts on \>x< must be authentic. Under this policy, you may not create, operate, or mass-register accounts that are not legitimate, genuine and transparent as to their source, identity, and popularity. This includes:
 
@@ -2785,7 +2635,7 @@ Learn more about how to add a PCF label [here](https://help.x.com/en/rules-and-p
 
 **Multiple Accounts and Coordination:** We prohibit coordinated inauthentic activity that artificially influences conversations or disrupts \>x<.
 
-### Not Allowed
+###### Not Allowed
 
 Operating multiple accounts that interact with the same or substantially similar content or in order to inflate or manipulate the prominence of content and/or accounts by, for example, creating multiple accounts to:
 
@@ -2801,7 +2651,7 @@ Operating multiple accounts that post substantially similar or identical content
 
 Employing workarounds to exceed the technical limits of account creation (e.g., account phone number limits). \>x< allows users to create and/or operate up to ten (10) accounts for different, non-duplicative purposes.
 
-### Allowed
+###### Allowed
 
 Operating multiple accounts with distinct identities, purposes, or use cases that comply with our technical limits of account creation (e.g. account phone number limits), such as:
 
@@ -2817,7 +2667,7 @@ Authentically coordinating with others to express ideas, viewpoints, support, or
 
 **Ban Evasion:** You may not circumvent \>x< enforcement actions.
 
-### Not Allowed
+###### Not Allowed
 
 Attempting to evade \>x< enforcement actions by, for example:
 
@@ -2841,14 +2691,13 @@ If unauthorized updates appear in your account, it could signify a potential com
 
 If you suspect that your account has been compromised, you can find a guide on how to troubleshoot the issue here. In the event that the troubleshooting doesn't work, please submit a report here.
 
-Inauthentic Behaviors
----------------------
+##### Inauthentic Behaviors
 
 You may not engage in behaviors that manipulate \>x< or artificially impact how content is discovered and amplified. This includes:
 
 **Content Spam:** You may not share or post content in a bulk, duplicative, irrelevant or unsolicited manner that disrupts people's experience.
 
-### Not Allowed
+###### Not Allowed
 
 *   Sending bulk, aggressive, high-volume unsolicited replies, mentions, or direct messages;
 *   using trending or popular hashtags with an intent to subvert or manipulate a conversation or to drive traffic or attention to accounts, websites, products, services, or initiatives;
@@ -2862,7 +2711,7 @@ You may not engage in behaviors that manipulate \>x< or artificially impact how 
 
 **Engagement Spam:** We prohibit inauthentic use of \>x< engagement features to artificially impact traffic or disrupt people’s experience.
 
-### Not Allowed
+###### Not Allowed
 
 *   Trading, buying, selling (either through monetary or virtual compensation) or soliciting access of \>x< accounts, including the temporary or permanent transfer or sales of accounts, username or \>x< (e.g. “pay for affiliation” schemes) products;
 *   coordinating to exchange engagement in any \>x< features, such as Likes, Polls, Replies, Reposts, Lists, Views, or Follows;
@@ -2876,7 +2725,7 @@ You may not engage in behaviors that manipulate \>x< or artificially impact how 
 *   engaging with \>x< report features or forms, whether manually or through the use of automation, in order to submit duplicate or false reports in large numbers, including repeatedly reporting the same post(s) or accounts; and
 *   coordinating and/or encouraging others to misuse \>x< reporting features to harass others under false pretenses or hope to cause their account(s) or post(s) to be restricted or removed.
 
-### Allowed
+###### Allowed
 
 *   Obtaining prior consent from \>x< if you are a Law Enforcement Organizations (“LEO”) or Non-Governmental Organizations (“NGO”) to use automation to submit reports, provided you identify as such organizations, either by submitting reports through their official email domain or in the application through a verified account representing their affiliated entity.
 *   manually submitting reports in good faith that you believe may violate our policies; and
@@ -2884,7 +2733,7 @@ You may not engage in behaviors that manipulate \>x< or artificially impact how 
 
 **Scams:** You may not use \>x< to engage in scam tactics to obtain money, property, or private information.
 
-### Not Allowed
+###### Not Allowed
 
 Some examples of deceptive tactics that are prohibited under this policy include:
 
@@ -2893,7 +2742,7 @@ Some examples of deceptive tactics that are prohibited under this policy include
 *   fraudulent discounts; and
 *   phishing scams.
 
-### Allowed
+###### Allowed
 
 \>x< does not intervene in financial disputes between individuals who use \>x<, such as:
 
@@ -2901,14 +2750,13 @@ Some examples of deceptive tactics that are prohibited under this policy include
 *   disputed refunds from individuals or brands; and
 *   complaints of poor quality goods received.
 
-Inauthentic Content
--------------------
+##### Inauthentic Content
 
 You may not share inauthentic content on \>x< that may deceive people or lead to harm. This includes:
 
 **Synthetic and Manipulated Media:** You may not share inauthentic media, including, manipulated, or out-of-context media that may result in widespread confusion on public issues, impact public safety, or cause serious harm (“misleading media”). We may use our own technology or receive reports through partnerships with third parties in order to determine if media have been manipulated or presented out of context. In situations where we are unable to reliably determine if it is misleading media, we may not take action.
 
-### Not Allowed
+###### Not Allowed
 
 Manipulated: Media that is shared as authentic but is significantly and deceptively altered, manipulated, or fabricated in a way that fundamentally changes its meaning and can result in widespread confusion on public issues, impact public safety, or cause serious harm, such as:
 
@@ -2923,14 +2771,13 @@ Out-of-context: Media that is not manipulated, but is shared in a deceptive mann
 *   media presented with false or misleading context surrounding the identity of the individuals or entities visually depicted in the media; and
 *   media presented with misstatements or misquotations of what is being said or presented with fabricated claims of fact of what is being depicted.
 
-### Allowed
+###### Allowed
 
 *   Sharing manipulated or out-of-context media in non-deceptive ways.
 
 **Malicious URLs:** You may not post malicious, harmful, or deceptive links on \>x< that may cause harm. This includes posting links that may damage or disrupt another person’s browser (malware), compromise a person’s privacy (phishing), and deceptive links that redirect people to unexpected destinations or mislead people about the website’s content.
 
-How we enforce
---------------
+##### How we enforce
 
 The consequences for violating this policy depend on the severity of the violation as well as any previous history of violations.
 
@@ -2943,13 +2790,11 @@ The following is a list of potential enforcement options for content that violat
 *   **Profile Modifications:** If your account is potentially confusing in terms of its affiliation, including as a non-compliant parody, commentary or fan account, we may require you to edit the content on your profile. If you violate this policy again after your first warning, your account may be suspended.
 *   **Suspension:** For severe violations, accounts will be permanently suspended at first detection. If the offense is an isolated incident or first offense, we may take a number of actions ranging from requiring deletion of one or more posts to temporarily locking account(s). In the case of a violation centering around the use of multiple accounts, you may be asked to choose one account to keep. The remaining accounts will be suspended.
 
-How to report
--------------
+##### How to report
 
 You can report inauthentic accounts, behaviors and content using our dedicated in-app reporting flow.
 
-Appeals
--------
+##### Appeals
 
 If you believe we made a mistake, you can [submit an appeal](https://help.x.com/en/forms/account-access/appeals.html).
 
@@ -2981,8 +2826,7 @@ Theme
 
 English
 
-\>x< Platform
--------------
+###### \>x< Platform
 
 *   [\>x<.com](https://x.com/)
 *   [Status](https://docs.x.com/status)
@@ -2993,8 +2837,7 @@ English
 *   [Download the \>x< app](https://x.com/download)
 *   [Try Grok.com](https://grok.com/)
 
-\>x< Corp
----------
+###### \>x< Corp
 
 *   [About the company](https://about.x.com/)
 *   [Company news](https://blog.x.com/)
@@ -3002,8 +2845,7 @@ English
 *   [Jobs and internships](https://careers.x.com/)
 *   [Investors](https://investor.x.com/)
 
-Help
-----
+###### Help
 
 *   [Help Center](https://help.x.com/en/business-and-advertising)
 *   [Using \>x<](https://help.x.com/using-x)
@@ -3011,8 +2853,7 @@ Help
 *   [Rules and policies](https://help.x.com/rules-and-policies)
 *   [Contact us](https://help.x.com/forms)
 
-Developer resources
--------------------
+###### Developer resources
 
 *   [Developer home](https://developer.x.com/)
 *   [Documentation](https://docs.x.com/)
@@ -3021,16 +2862,14 @@ Developer resources
 *   [Engineering blog](https://blog.x.com/engineering)
 *   [Developer terms](https://developer.x.com/en/developer-terms)
 
-Business resources
-------------------
+###### Business resources
 
 *   [Advertise](https://ads.x.com/)
 *   [\>x< for business](https://business.x.com/)
 *   [Resources and guides](https://business.x.com/resources)
 *   [1-833-GET-XADS](tel:+18334389237)
 
-Legal
------
+###### Legal
 
 *   [Cookies](https://help.x.com/rules-and-policies/twitter-cookies)
 *   [Privacy](https://x.com/privacy)
@@ -3068,15 +2907,13 @@ Table of contents
 *   [How to report](#how-to-report)
 *   [Appeals](#appeals)
 
-April 2025
-----------
+##### April 2025
 
 You may not engage in inauthentic activity that undermines the integrity of \>x<.
 
 We want \>x< to be a place where people have authentic experiences. To make that possible, we do not allow any activity that attempts to manipulate our platform or disrupt our services through inauthentic accounts, behaviorsorcontent.
 
-Inauthentic Accounts
---------------------
+##### Inauthentic Accounts
 
 Accounts on \>x< must be authentic. Under this policy, you may not create, operate, or mass-register accounts that are not legitimate, genuine and transparent as to their source, identity, and popularity. This includes:
 
@@ -3097,7 +2934,7 @@ Learn more about how to add a PCF label [here](https://help.x.com/en/rules-and-p
 
 **Multiple Accounts and Coordination:** We prohibit coordinated inauthentic activity that artificially influences conversations or disrupts \>x<.
 
-### Not Allowed
+###### Not Allowed
 
 Operating multiple accounts that interact with the same or substantially similar content or in order to inflate or manipulate the prominence of content and/or accounts by, for example, creating multiple accounts to:
 
@@ -3113,7 +2950,7 @@ Operating multiple accounts that post substantially similar or identical content
 
 Employing workarounds to exceed the technical limits of account creation (e.g., account phone number limits). \>x< allows users to create and/or operate up to ten (10) accounts for different, non-duplicative purposes.
 
-### Allowed
+###### Allowed
 
 Operating multiple accounts with distinct identities, purposes, or use cases that comply with our technical limits of account creation (e.g. account phone number limits), such as:
 
@@ -3129,7 +2966,7 @@ Authentically coordinating with others to express ideas, viewpoints, support, or
 
 **Ban Evasion:** You may not circumvent \>x< enforcement actions.
 
-### Not Allowed
+###### Not Allowed
 
 Attempting to evade \>x< enforcement actions by, for example:
 
@@ -3153,14 +2990,13 @@ If unauthorized updates appear in your account, it could signify a potential com
 
 If you suspect that your account has been compromised, you can find a guide on how to troubleshoot the issue here. In the event that the troubleshooting doesn't work, please submit a report here.
 
-Inauthentic Behaviors
----------------------
+##### Inauthentic Behaviors
 
 You may not engage in behaviors that manipulate \>x< or artificially impact how content is discovered and amplified. This includes:
 
 **Content Spam:** You may not share or post content in a bulk, duplicative, irrelevant or unsolicited manner that disrupts people's experience.
 
-### Not Allowed
+###### Not Allowed
 
 *   Sending bulk, aggressive, high-volume unsolicited replies, mentions, or direct messages;
 *   using trending or popular hashtags with an intent to subvert or manipulate a conversation or to drive traffic or attention to accounts, websites, products, services, or initiatives;
@@ -3174,7 +3010,7 @@ You may not engage in behaviors that manipulate \>x< or artificially impact how 
 
 **Engagement Spam:** We prohibit inauthentic use of \>x< engagement features to artificially impact traffic or disrupt people’s experience.
 
-### Not Allowed
+###### Not Allowed
 
 *   Trading, buying, selling (either through monetary or virtual compensation) or soliciting access of \>x< accounts, including the temporary or permanent transfer or sales of accounts, username or \>x< (e.g. “pay for affiliation” schemes) products;
 *   coordinating to exchange engagement in any \>x< features, such as Likes, Polls, Replies, Reposts, Lists, Views, or Follows;
@@ -3188,7 +3024,7 @@ You may not engage in behaviors that manipulate \>x< or artificially impact how 
 *   engaging with \>x< report features or forms, whether manually or through the use of automation, in order to submit duplicate or false reports in large numbers, including repeatedly reporting the same post(s) or accounts; and
 *   coordinating and/or encouraging others to misuse \>x< reporting features to harass others under false pretenses or hope to cause their account(s) or post(s) to be restricted or removed.
 
-### Allowed
+###### Allowed
 
 *   Obtaining prior consent from \>x< if you are a Law Enforcement Organizations (“LEO”) or Non-Governmental Organizations (“NGO”) to use automation to submit reports, provided you identify as such organizations, either by submitting reports through their official email domain or in the application through a verified account representing their affiliated entity.
 *   manually submitting reports in good faith that you believe may violate our policies; and
@@ -3196,7 +3032,7 @@ You may not engage in behaviors that manipulate \>x< or artificially impact how 
 
 **Scams:** You may not use \>x< to engage in scam tactics to obtain money, property, or private information.
 
-### Not Allowed
+###### Not Allowed
 
 Some examples of deceptive tactics that are prohibited under this policy include:
 
@@ -3205,7 +3041,7 @@ Some examples of deceptive tactics that are prohibited under this policy include
 *   fraudulent discounts; and
 *   phishing scams.
 
-### Allowed
+###### Allowed
 
 \>x< does not intervene in financial disputes between individuals who use \>x<, such as:
 
@@ -3213,14 +3049,13 @@ Some examples of deceptive tactics that are prohibited under this policy include
 *   disputed refunds from individuals or brands; and
 *   complaints of poor quality goods received.
 
-Inauthentic Content
--------------------
+##### Inauthentic Content
 
 You may not share inauthentic content on \>x< that may deceive people or lead to harm. This includes:
 
 **Synthetic and Manipulated Media:** You may not share inauthentic media, including, manipulated, or out-of-context media that may result in widespread confusion on public issues, impact public safety, or cause serious harm (“misleading media”). We may use our own technology or receive reports through partnerships with third parties in order to determine if media have been manipulated or presented out of context. In situations where we are unable to reliably determine if it is misleading media, we may not take action.
 
-### Not Allowed
+###### Not Allowed
 
 Manipulated: Media that is shared as authentic but is significantly and deceptively altered, manipulated, or fabricated in a way that fundamentally changes its meaning and can result in widespread confusion on public issues, impact public safety, or cause serious harm, such as:
 
@@ -3235,14 +3070,13 @@ Out-of-context: Media that is not manipulated, but is shared in a deceptive mann
 *   media presented with false or misleading context surrounding the identity of the individuals or entities visually depicted in the media; and
 *   media presented with misstatements or misquotations of what is being said or presented with fabricated claims of fact of what is being depicted.
 
-### Allowed
+###### Allowed
 
 *   Sharing manipulated or out-of-context media in non-deceptive ways.
 
 **Malicious URLs:** You may not post malicious, harmful, or deceptive links on \>x< that may cause harm. This includes posting links that may damage or disrupt another person’s browser (malware), compromise a person’s privacy (phishing), and deceptive links that redirect people to unexpected destinations or mislead people about the website’s content.
 
-How we enforce
---------------
+##### How we enforce
 
 The consequences for violating this policy depend on the severity of the violation as well as any previous history of violations.
 
@@ -3255,13 +3089,11 @@ The following is a list of potential enforcement options for content that violat
 *   **Profile Modifications:** If your account is potentially confusing in terms of its affiliation, including as a non-compliant parody, commentary or fan account, we may require you to edit the content on your profile. If you violate this policy again after your first warning, your account may be suspended.
 *   **Suspension:** For severe violations, accounts will be permanently suspended at first detection. If the offense is an isolated incident or first offense, we may take a number of actions ranging from requiring deletion of one or more posts to temporarily locking account(s). In the case of a violation centering around the use of multiple accounts, you may be asked to choose one account to keep. The remaining accounts will be suspended.
 
-How to report
--------------
+##### How to report
 
 You can report inauthentic accounts, behaviors and content using our dedicated in-app reporting flow.
 
-Appeals
--------
+##### Appeals
 
 If you believe we made a mistake, you can [submit an appeal](https://help.x.com/en/forms/account-access/appeals.html).
 
@@ -3293,8 +3125,7 @@ Theme
 
 English
 
-\>x< Platform
--------------
+###### \>x< Platform
 
 *   [\>x<.com](https://x.com/)
 *   [Status](https://docs.x.com/status)
@@ -3305,8 +3136,7 @@ English
 *   [Download the \>x< app](https://x.com/download)
 *   [Try Grok.com](https://grok.com/)
 
-\>x< Corp
----------
+###### \>x< Corp
 
 *   [About the company](https://about.x.com/)
 *   [Company news](https://blog.x.com/)
@@ -3314,8 +3144,7 @@ English
 *   [Jobs and internships](https://careers.x.com/)
 *   [Investors](https://investor.x.com/)
 
-Help
-----
+###### Help
 
 *   [Help Center](https://help.x.com/en/business-and-advertising)
 *   [Using \>x<](https://help.x.com/using-x)
@@ -3323,8 +3152,7 @@ Help
 *   [Rules and policies](https://help.x.com/rules-and-policies)
 *   [Contact us](https://help.x.com/forms)
 
-Developer resources
--------------------
+###### Developer resources
 
 *   [Developer home](https://developer.x.com/)
 *   [Documentation](https://docs.x.com/)
@@ -3333,16 +3161,14 @@ Developer resources
 *   [Engineering blog](https://blog.x.com/engineering)
 *   [Developer terms](https://developer.x.com/en/developer-terms)
 
-Business resources
-------------------
+###### Business resources
 
 *   [Advertise](https://ads.x.com/)
 *   [\>x< for business](https://business.x.com/)
 *   [Resources and guides](https://business.x.com/resources)
 *   [1-833-GET-XADS](tel:+18334389237)
 
-Legal
------
+###### Legal
 
 *   [Cookies](https://help.x.com/rules-and-policies/twitter-cookies)
 *   [Privacy](https://x.com/privacy)
@@ -3370,8 +3196,7 @@ Table of contents
 *   [What happens if you violate this policy?](#what-happens-if-you-violate-this-policy)
 *   [Additional resources](#additional-resources)
 
-Overview
---------
+##### Overview
 
 April 2023
 
@@ -3379,40 +3204,34 @@ You may not violate others’ intellectual property rights, including copyright 
 
 A trademark is a word, logo, phrase, or device that distinguishes a trademark holder’s good or service in the marketplace. Trademark law may prevent others from using a trademark in an unauthorized or confusing manner.
 
-What is in violation of this policy?
-------------------------------------
+##### What is in violation of this policy?
 
 Using another’s trademark in a way that may mislead or confuse people about your affiliation may be a violation of our trademark policy.
 
-What is not a violation of this policy?
----------------------------------------
+##### What is not a violation of this policy?
 
 Referencing another’s trademark is not automatically a violation of \>x<'s trademark policy. Examples of non-violations include:
 
 *   using a trademark in a way that is outside the scope of the trademark registration e.g., in a different territory, or a different class of goods or services than that identified in the registration; and
 *   using a trademark in a nominative or other fair use manner. For more information, see our [Misleading and deceptive identities policy](https://help.x.com/en/rules-and-policies/authenticity).[](https://help.x.com/en/rules-and-policies/authenticity)
 
-Who can report violations of this policy?
------------------------------------------
+##### Who can report violations of this policy?
 
 \>x< only investigates requests that are submitted by the trademark holder or their authorized representative e.g., a legal representative or other representative for a brand.
 
-How can I report violations of this policy?
--------------------------------------------
+##### How can I report violations of this policy?
 
 You can submit a trademark report through our [trademark report form](https://help.x.com/forms/trademark). Please provide all the information requested in the form. If you submit an incomplete report, we’ll need to follow up about the missing information. Please note that this will result in a delay in processing your report.
 
-Note
+###### Note
 
 We may provide the account holder with your name and other information included in the copy of the report.
 
-What happens if you violate this policy?
-----------------------------------------
+##### What happens if you violate this policy?
 
 If we determine that you violated our trademark policy, we may suspend your account. Depending on the type of violation, we may give you an opportunity to comply with our policies. In other instances, an account may be permanently suspended upon first review. If you believe that your account was suspended in error, you can [submit an appeal](https://help.x.com/forms/general?subtopic=suspended).
 
-Additional resources
---------------------
+##### Additional resources
 
 Learn more about [our range of enforcement options](https://help.x.com/rules-and-policies/enforcement-options) and our approach to [policy development and enforcement](https://help.x.com/rules-and-policies/enforcement-philosophy).
 
@@ -3434,8 +3253,7 @@ Theme
 
 English
 
-\>x< Platform
--------------
+###### \>x< Platform
 
 *   [\>x<.com](https://x.com/)
 *   [Status](https://docs.x.com/status)
@@ -3446,8 +3264,7 @@ English
 *   [Download the \>x< app](https://x.com/download)
 *   [Try Grok.com](https://grok.com/)
 
-\>x< Corp
----------
+###### \>x< Corp
 
 *   [About the company](https://about.x.com/)
 *   [Company news](https://blog.x.com/)
@@ -3455,8 +3272,7 @@ English
 *   [Jobs and internships](https://careers.x.com/)
 *   [Investors](https://investor.x.com/)
 
-Help
-----
+###### Help
 
 *   [Help Center](https://help.x.com/en/business-and-advertising)
 *   [Using \>x<](https://help.x.com/using-x)
@@ -3464,8 +3280,7 @@ Help
 *   [Rules and policies](https://help.x.com/rules-and-policies)
 *   [Contact us](https://help.x.com/forms)
 
-Developer resources
--------------------
+###### Developer resources
 
 *   [Developer home](https://developer.x.com/)
 *   [Documentation](https://docs.x.com/)
@@ -3474,16 +3289,14 @@ Developer resources
 *   [Engineering blog](https://blog.x.com/engineering)
 *   [Developer terms](https://developer.x.com/en/developer-terms)
 
-Business resources
-------------------
+###### Business resources
 
 *   [Advertise](https://ads.x.com/)
 *   [\>x< for business](https://business.x.com/)
 *   [Resources and guides](https://business.x.com/resources)
 *   [1-833-GET-XADS](tel:+18334389237)
 
-Legal
------
+###### Legal
 
 *   [Cookies](https://help.x.com/rules-and-policies/twitter-cookies)
 *   [Privacy](https://x.com/privacy)
@@ -3517,8 +3330,7 @@ Theme
 
 English
 
-\>x< Platform
--------------
+###### \>x< Platform
 
 *   [\>x<.com](https://x.com/)
 *   [Status](https://docs.x.com/status)
@@ -3529,8 +3341,7 @@ English
 *   [Download the \>x< app](https://x.com/download)
 *   [Try Grok.com](https://grok.com/)
 
-\>x< Corp
----------
+###### \>x< Corp
 
 *   [About the company](https://about.x.com/)
 *   [Company news](https://blog.x.com/)
@@ -3538,8 +3349,7 @@ English
 *   [Jobs and internships](https://careers.x.com/)
 *   [Investors](https://investor.x.com/)
 
-Help
-----
+###### Help
 
 *   [Help Center](https://help.x.com/en/business-and-advertising)
 *   [Using \>x<](https://help.x.com/using-x)
@@ -3547,8 +3357,7 @@ Help
 *   [Rules and policies](https://help.x.com/rules-and-policies)
 *   [Contact us](https://help.x.com/forms)
 
-Developer resources
--------------------
+###### Developer resources
 
 *   [Developer home](https://developer.x.com/)
 *   [Documentation](https://docs.x.com/)
@@ -3557,16 +3366,14 @@ Developer resources
 *   [Engineering blog](https://blog.x.com/engineering)
 *   [Developer terms](https://developer.x.com/en/developer-terms)
 
-Business resources
-------------------
+###### Business resources
 
 *   [Advertise](https://ads.x.com/)
 *   [\>x< for business](https://business.x.com/)
 *   [Resources and guides](https://business.x.com/resources)
 *   [1-833-GET-XADS](tel:+18334389237)
 
-Legal
------
+###### Legal
 
 *   [Cookies](https://help.x.com/rules-and-policies/twitter-cookies)
 *   [Privacy](https://x.com/privacy)
@@ -3604,15 +3411,13 @@ Table of contents
 *   [How to report](#how-to-report)
 *   [Appeals](#appeals)
 
-April 2025
-----------
+##### April 2025
 
 You may not engage in inauthentic activity that undermines the integrity of \>x<.
 
 We want \>x< to be a place where people have authentic experiences. To make that possible, we do not allow any activity that attempts to manipulate our platform or disrupt our services through inauthentic accounts, behaviorsorcontent.
 
-Inauthentic Accounts
---------------------
+##### Inauthentic Accounts
 
 Accounts on \>x< must be authentic. Under this policy, you may not create, operate, or mass-register accounts that are not legitimate, genuine and transparent as to their source, identity, and popularity. This includes:
 
@@ -3633,7 +3438,7 @@ Learn more about how to add a PCF label [here](https://help.x.com/en/rules-and-p
 
 **Multiple Accounts and Coordination:** We prohibit coordinated inauthentic activity that artificially influences conversations or disrupts \>x<.
 
-### Not Allowed
+###### Not Allowed
 
 Operating multiple accounts that interact with the same or substantially similar content or in order to inflate or manipulate the prominence of content and/or accounts by, for example, creating multiple accounts to:
 
@@ -3649,7 +3454,7 @@ Operating multiple accounts that post substantially similar or identical content
 
 Employing workarounds to exceed the technical limits of account creation (e.g., account phone number limits). \>x< allows users to create and/or operate up to ten (10) accounts for different, non-duplicative purposes.
 
-### Allowed
+###### Allowed
 
 Operating multiple accounts with distinct identities, purposes, or use cases that comply with our technical limits of account creation (e.g. account phone number limits), such as:
 
@@ -3665,7 +3470,7 @@ Authentically coordinating with others to express ideas, viewpoints, support, or
 
 **Ban Evasion:** You may not circumvent \>x< enforcement actions.
 
-### Not Allowed
+###### Not Allowed
 
 Attempting to evade \>x< enforcement actions by, for example:
 
@@ -3689,14 +3494,13 @@ If unauthorized updates appear in your account, it could signify a potential com
 
 If you suspect that your account has been compromised, you can find a guide on how to troubleshoot the issue here. In the event that the troubleshooting doesn't work, please submit a report here.
 
-Inauthentic Behaviors
----------------------
+##### Inauthentic Behaviors
 
 You may not engage in behaviors that manipulate \>x< or artificially impact how content is discovered and amplified. This includes:
 
 **Content Spam:** You may not share or post content in a bulk, duplicative, irrelevant or unsolicited manner that disrupts people's experience.
 
-### Not Allowed
+###### Not Allowed
 
 *   Sending bulk, aggressive, high-volume unsolicited replies, mentions, or direct messages;
 *   using trending or popular hashtags with an intent to subvert or manipulate a conversation or to drive traffic or attention to accounts, websites, products, services, or initiatives;
@@ -3710,7 +3514,7 @@ You may not engage in behaviors that manipulate \>x< or artificially impact how 
 
 **Engagement Spam:** We prohibit inauthentic use of \>x< engagement features to artificially impact traffic or disrupt people’s experience.
 
-### Not Allowed
+###### Not Allowed
 
 *   Trading, buying, selling (either through monetary or virtual compensation) or soliciting access of \>x< accounts, including the temporary or permanent transfer or sales of accounts, username or \>x< (e.g. “pay for affiliation” schemes) products;
 *   coordinating to exchange engagement in any \>x< features, such as Likes, Polls, Replies, Reposts, Lists, Views, or Follows;
@@ -3724,7 +3528,7 @@ You may not engage in behaviors that manipulate \>x< or artificially impact how 
 *   engaging with \>x< report features or forms, whether manually or through the use of automation, in order to submit duplicate or false reports in large numbers, including repeatedly reporting the same post(s) or accounts; and
 *   coordinating and/or encouraging others to misuse \>x< reporting features to harass others under false pretenses or hope to cause their account(s) or post(s) to be restricted or removed.
 
-### Allowed
+###### Allowed
 
 *   Obtaining prior consent from \>x< if you are a Law Enforcement Organizations (“LEO”) or Non-Governmental Organizations (“NGO”) to use automation to submit reports, provided you identify as such organizations, either by submitting reports through their official email domain or in the application through a verified account representing their affiliated entity.
 *   manually submitting reports in good faith that you believe may violate our policies; and
@@ -3732,7 +3536,7 @@ You may not engage in behaviors that manipulate \>x< or artificially impact how 
 
 **Scams:** You may not use \>x< to engage in scam tactics to obtain money, property, or private information.
 
-### Not Allowed
+###### Not Allowed
 
 Some examples of deceptive tactics that are prohibited under this policy include:
 
@@ -3741,7 +3545,7 @@ Some examples of deceptive tactics that are prohibited under this policy include
 *   fraudulent discounts; and
 *   phishing scams.
 
-### Allowed
+###### Allowed
 
 \>x< does not intervene in financial disputes between individuals who use \>x<, such as:
 
@@ -3749,14 +3553,13 @@ Some examples of deceptive tactics that are prohibited under this policy include
 *   disputed refunds from individuals or brands; and
 *   complaints of poor quality goods received.
 
-Inauthentic Content
--------------------
+##### Inauthentic Content
 
 You may not share inauthentic content on \>x< that may deceive people or lead to harm. This includes:
 
 **Synthetic and Manipulated Media:** You may not share inauthentic media, including, manipulated, or out-of-context media that may result in widespread confusion on public issues, impact public safety, or cause serious harm (“misleading media”). We may use our own technology or receive reports through partnerships with third parties in order to determine if media have been manipulated or presented out of context. In situations where we are unable to reliably determine if it is misleading media, we may not take action.
 
-### Not Allowed
+###### Not Allowed
 
 Manipulated: Media that is shared as authentic but is significantly and deceptively altered, manipulated, or fabricated in a way that fundamentally changes its meaning and can result in widespread confusion on public issues, impact public safety, or cause serious harm, such as:
 
@@ -3771,14 +3574,13 @@ Out-of-context: Media that is not manipulated, but is shared in a deceptive mann
 *   media presented with false or misleading context surrounding the identity of the individuals or entities visually depicted in the media; and
 *   media presented with misstatements or misquotations of what is being said or presented with fabricated claims of fact of what is being depicted.
 
-### Allowed
+###### Allowed
 
 *   Sharing manipulated or out-of-context media in non-deceptive ways.
 
 **Malicious URLs:** You may not post malicious, harmful, or deceptive links on \>x< that may cause harm. This includes posting links that may damage or disrupt another person’s browser (malware), compromise a person’s privacy (phishing), and deceptive links that redirect people to unexpected destinations or mislead people about the website’s content.
 
-How we enforce
---------------
+##### How we enforce
 
 The consequences for violating this policy depend on the severity of the violation as well as any previous history of violations.
 
@@ -3791,13 +3593,11 @@ The following is a list of potential enforcement options for content that violat
 *   **Profile Modifications:** If your account is potentially confusing in terms of its affiliation, including as a non-compliant parody, commentary or fan account, we may require you to edit the content on your profile. If you violate this policy again after your first warning, your account may be suspended.
 *   **Suspension:** For severe violations, accounts will be permanently suspended at first detection. If the offense is an isolated incident or first offense, we may take a number of actions ranging from requiring deletion of one or more posts to temporarily locking account(s). In the case of a violation centering around the use of multiple accounts, you may be asked to choose one account to keep. The remaining accounts will be suspended.
 
-How to report
--------------
+##### How to report
 
 You can report inauthentic accounts, behaviors and content using our dedicated in-app reporting flow.
 
-Appeals
--------
+##### Appeals
 
 If you believe we made a mistake, you can [submit an appeal](https://help.x.com/en/forms/account-access/appeals.html).
 
@@ -3829,8 +3629,7 @@ Theme
 
 English
 
-\>x< Platform
--------------
+###### \>x< Platform
 
 *   [\>x<.com](https://x.com/)
 *   [Status](https://docs.x.com/status)
@@ -3841,8 +3640,7 @@ English
 *   [Download the \>x< app](https://x.com/download)
 *   [Try Grok.com](https://grok.com/)
 
-\>x< Corp
----------
+###### \>x< Corp
 
 *   [About the company](https://about.x.com/)
 *   [Company news](https://blog.x.com/)
@@ -3850,8 +3648,7 @@ English
 *   [Jobs and internships](https://careers.x.com/)
 *   [Investors](https://investor.x.com/)
 
-Help
-----
+###### Help
 
 *   [Help Center](https://help.x.com/en/business-and-advertising)
 *   [Using \>x<](https://help.x.com/using-x)
@@ -3859,8 +3656,7 @@ Help
 *   [Rules and policies](https://help.x.com/rules-and-policies)
 *   [Contact us](https://help.x.com/forms)
 
-Developer resources
--------------------
+###### Developer resources
 
 *   [Developer home](https://developer.x.com/)
 *   [Documentation](https://docs.x.com/)
@@ -3869,16 +3665,14 @@ Developer resources
 *   [Engineering blog](https://blog.x.com/engineering)
 *   [Developer terms](https://developer.x.com/en/developer-terms)
 
-Business resources
-------------------
+###### Business resources
 
 *   [Advertise](https://ads.x.com/)
 *   [\>x< for business](https://business.x.com/)
 *   [Resources and guides](https://business.x.com/resources)
 *   [1-833-GET-XADS](tel:+18334389237)
 
-Legal
------
+###### Legal
 
 *   [Cookies](https://help.x.com/rules-and-policies/twitter-cookies)
 *   [Privacy](https://x.com/privacy)
@@ -3916,15 +3710,13 @@ Table of contents
 *   [How to report](#how-to-report)
 *   [Appeals](#appeals)
 
-April 2025
-----------
+##### April 2025
 
 You may not engage in inauthentic activity that undermines the integrity of \>x<.
 
 We want \>x< to be a place where people have authentic experiences. To make that possible, we do not allow any activity that attempts to manipulate our platform or disrupt our services through inauthentic accounts, behaviorsorcontent.
 
-Inauthentic Accounts
---------------------
+##### Inauthentic Accounts
 
 Accounts on \>x< must be authentic. Under this policy, you may not create, operate, or mass-register accounts that are not legitimate, genuine and transparent as to their source, identity, and popularity. This includes:
 
@@ -3945,7 +3737,7 @@ Learn more about how to add a PCF label [here](https://help.x.com/en/rules-and-p
 
 **Multiple Accounts and Coordination:** We prohibit coordinated inauthentic activity that artificially influences conversations or disrupts \>x<.
 
-### Not Allowed
+###### Not Allowed
 
 Operating multiple accounts that interact with the same or substantially similar content or in order to inflate or manipulate the prominence of content and/or accounts by, for example, creating multiple accounts to:
 
@@ -3961,7 +3753,7 @@ Operating multiple accounts that post substantially similar or identical content
 
 Employing workarounds to exceed the technical limits of account creation (e.g., account phone number limits). \>x< allows users to create and/or operate up to ten (10) accounts for different, non-duplicative purposes.
 
-### Allowed
+###### Allowed
 
 Operating multiple accounts with distinct identities, purposes, or use cases that comply with our technical limits of account creation (e.g. account phone number limits), such as:
 
@@ -3977,7 +3769,7 @@ Authentically coordinating with others to express ideas, viewpoints, support, or
 
 **Ban Evasion:** You may not circumvent \>x< enforcement actions.
 
-### Not Allowed
+###### Not Allowed
 
 Attempting to evade \>x< enforcement actions by, for example:
 
@@ -4001,14 +3793,13 @@ If unauthorized updates appear in your account, it could signify a potential com
 
 If you suspect that your account has been compromised, you can find a guide on how to troubleshoot the issue here. In the event that the troubleshooting doesn't work, please submit a report here.
 
-Inauthentic Behaviors
----------------------
+##### Inauthentic Behaviors
 
 You may not engage in behaviors that manipulate \>x< or artificially impact how content is discovered and amplified. This includes:
 
 **Content Spam:** You may not share or post content in a bulk, duplicative, irrelevant or unsolicited manner that disrupts people's experience.
 
-### Not Allowed
+###### Not Allowed
 
 *   Sending bulk, aggressive, high-volume unsolicited replies, mentions, or direct messages;
 *   using trending or popular hashtags with an intent to subvert or manipulate a conversation or to drive traffic or attention to accounts, websites, products, services, or initiatives;
@@ -4022,7 +3813,7 @@ You may not engage in behaviors that manipulate \>x< or artificially impact how 
 
 **Engagement Spam:** We prohibit inauthentic use of \>x< engagement features to artificially impact traffic or disrupt people’s experience.
 
-### Not Allowed
+###### Not Allowed
 
 *   Trading, buying, selling (either through monetary or virtual compensation) or soliciting access of \>x< accounts, including the temporary or permanent transfer or sales of accounts, username or \>x< (e.g. “pay for affiliation” schemes) products;
 *   coordinating to exchange engagement in any \>x< features, such as Likes, Polls, Replies, Reposts, Lists, Views, or Follows;
@@ -4036,7 +3827,7 @@ You may not engage in behaviors that manipulate \>x< or artificially impact how 
 *   engaging with \>x< report features or forms, whether manually or through the use of automation, in order to submit duplicate or false reports in large numbers, including repeatedly reporting the same post(s) or accounts; and
 *   coordinating and/or encouraging others to misuse \>x< reporting features to harass others under false pretenses or hope to cause their account(s) or post(s) to be restricted or removed.
 
-### Allowed
+###### Allowed
 
 *   Obtaining prior consent from \>x< if you are a Law Enforcement Organizations (“LEO”) or Non-Governmental Organizations (“NGO”) to use automation to submit reports, provided you identify as such organizations, either by submitting reports through their official email domain or in the application through a verified account representing their affiliated entity.
 *   manually submitting reports in good faith that you believe may violate our policies; and
@@ -4044,7 +3835,7 @@ You may not engage in behaviors that manipulate \>x< or artificially impact how 
 
 **Scams:** You may not use \>x< to engage in scam tactics to obtain money, property, or private information.
 
-### Not Allowed
+###### Not Allowed
 
 Some examples of deceptive tactics that are prohibited under this policy include:
 
@@ -4053,7 +3844,7 @@ Some examples of deceptive tactics that are prohibited under this policy include
 *   fraudulent discounts; and
 *   phishing scams.
 
-### Allowed
+###### Allowed
 
 \>x< does not intervene in financial disputes between individuals who use \>x<, such as:
 
@@ -4061,14 +3852,13 @@ Some examples of deceptive tactics that are prohibited under this policy include
 *   disputed refunds from individuals or brands; and
 *   complaints of poor quality goods received.
 
-Inauthentic Content
--------------------
+##### Inauthentic Content
 
 You may not share inauthentic content on \>x< that may deceive people or lead to harm. This includes:
 
 **Synthetic and Manipulated Media:** You may not share inauthentic media, including, manipulated, or out-of-context media that may result in widespread confusion on public issues, impact public safety, or cause serious harm (“misleading media”). We may use our own technology or receive reports through partnerships with third parties in order to determine if media have been manipulated or presented out of context. In situations where we are unable to reliably determine if it is misleading media, we may not take action.
 
-### Not Allowed
+###### Not Allowed
 
 Manipulated: Media that is shared as authentic but is significantly and deceptively altered, manipulated, or fabricated in a way that fundamentally changes its meaning and can result in widespread confusion on public issues, impact public safety, or cause serious harm, such as:
 
@@ -4083,14 +3873,13 @@ Out-of-context: Media that is not manipulated, but is shared in a deceptive mann
 *   media presented with false or misleading context surrounding the identity of the individuals or entities visually depicted in the media; and
 *   media presented with misstatements or misquotations of what is being said or presented with fabricated claims of fact of what is being depicted.
 
-### Allowed
+###### Allowed
 
 *   Sharing manipulated or out-of-context media in non-deceptive ways.
 
 **Malicious URLs:** You may not post malicious, harmful, or deceptive links on \>x< that may cause harm. This includes posting links that may damage or disrupt another person’s browser (malware), compromise a person’s privacy (phishing), and deceptive links that redirect people to unexpected destinations or mislead people about the website’s content.
 
-How we enforce
---------------
+##### How we enforce
 
 The consequences for violating this policy depend on the severity of the violation as well as any previous history of violations.
 
@@ -4103,13 +3892,11 @@ The following is a list of potential enforcement options for content that violat
 *   **Profile Modifications:** If your account is potentially confusing in terms of its affiliation, including as a non-compliant parody, commentary or fan account, we may require you to edit the content on your profile. If you violate this policy again after your first warning, your account may be suspended.
 *   **Suspension:** For severe violations, accounts will be permanently suspended at first detection. If the offense is an isolated incident or first offense, we may take a number of actions ranging from requiring deletion of one or more posts to temporarily locking account(s). In the case of a violation centering around the use of multiple accounts, you may be asked to choose one account to keep. The remaining accounts will be suspended.
 
-How to report
--------------
+##### How to report
 
 You can report inauthentic accounts, behaviors and content using our dedicated in-app reporting flow.
 
-Appeals
--------
+##### Appeals
 
 If you believe we made a mistake, you can [submit an appeal](https://help.x.com/en/forms/account-access/appeals.html).
 
@@ -4141,8 +3928,7 @@ Theme
 
 English
 
-\>x< Platform
--------------
+###### \>x< Platform
 
 *   [\>x<.com](https://x.com/)
 *   [Status](https://docs.x.com/status)
@@ -4153,8 +3939,7 @@ English
 *   [Download the \>x< app](https://x.com/download)
 *   [Try Grok.com](https://grok.com/)
 
-\>x< Corp
----------
+###### \>x< Corp
 
 *   [About the company](https://about.x.com/)
 *   [Company news](https://blog.x.com/)
@@ -4162,8 +3947,7 @@ English
 *   [Jobs and internships](https://careers.x.com/)
 *   [Investors](https://investor.x.com/)
 
-Help
-----
+###### Help
 
 *   [Help Center](https://help.x.com/en/business-and-advertising)
 *   [Using \>x<](https://help.x.com/using-x)
@@ -4171,8 +3955,7 @@ Help
 *   [Rules and policies](https://help.x.com/rules-and-policies)
 *   [Contact us](https://help.x.com/forms)
 
-Developer resources
--------------------
+###### Developer resources
 
 *   [Developer home](https://developer.x.com/)
 *   [Documentation](https://docs.x.com/)
@@ -4181,16 +3964,14 @@ Developer resources
 *   [Engineering blog](https://blog.x.com/engineering)
 *   [Developer terms](https://developer.x.com/en/developer-terms)
 
-Business resources
-------------------
+###### Business resources
 
 *   [Advertise](https://ads.x.com/)
 *   [\>x< for business](https://business.x.com/)
 *   [Resources and guides](https://business.x.com/resources)
 *   [1-833-GET-XADS](tel:+18334389237)
 
-Legal
------
+###### Legal
 
 *   [Cookies](https://help.x.com/rules-and-policies/twitter-cookies)
 *   [Privacy](https://x.com/privacy)
@@ -4217,13 +3998,11 @@ Table of contents
 
 [**\>x< Rules:**](https://help.x.com/en/rules-and-policies/x-rules#hateful-conduct) You may not use your username, display name, or profile bio to engage in abusive behavior, such as targeted harassment or expressing hate towards a person, group, or protected category.
 
-Rationale
----------
+##### Rationale
 
 While we want people to feel free to express their individuality in their profile names and descriptions, we have found that accounts with abusive profile information usually indicate abusive intent and strongly correlate with abusive behavior. The high visibility of profile names and descriptions also means that people might involuntarily find themselves exposed to threatening or abusive content when visiting a profile page.
 
-When this applies
------------------
+##### When this applies
 
 We will review and take enforcement action against accounts that target an individual, group of people, or a protected category with any of the following behavior in their profile information, i.e., usernames, display names, or profile bios:
 
@@ -4234,12 +4013,11 @@ We will review and take enforcement action against accounts that target an indiv
 
 We will not consider insults under this policy. However, we will still take action against these accounts if we receive reports about posts or Direct Messages that are in violation of our other policies. As always, context matters when we evaluate for abusive behavior and in determining appropriate enforcement actions.
 
-### Do I need to be the target of this content for it to be a violation of the \>x< Rules?
+###### Do I need to be the target of this content for it to be a violation of the \>x< Rules?
 
 No, we review both first-person and bystander reports of such content.
 
-Consequences
-------------
+##### Consequences
 
 If an account’s profile information includes any of the abusive behaviors listed above, we will permanently suspend the account on first violation.
 
@@ -4262,8 +4040,7 @@ Theme
 
 English
 
-\>x< Platform
--------------
+###### \>x< Platform
 
 *   [\>x<.com](https://x.com/)
 *   [Status](https://docs.x.com/status)
@@ -4274,8 +4051,7 @@ English
 *   [Download the \>x< app](https://x.com/download)
 *   [Try Grok.com](https://grok.com/)
 
-\>x< Corp
----------
+###### \>x< Corp
 
 *   [About the company](https://about.x.com/)
 *   [Company news](https://blog.x.com/)
@@ -4283,8 +4059,7 @@ English
 *   [Jobs and internships](https://careers.x.com/)
 *   [Investors](https://investor.x.com/)
 
-Help
-----
+###### Help
 
 *   [Help Center](https://help.x.com/en/business-and-advertising)
 *   [Using \>x<](https://help.x.com/using-x)
@@ -4292,8 +4067,7 @@ Help
 *   [Rules and policies](https://help.x.com/rules-and-policies)
 *   [Contact us](https://help.x.com/forms)
 
-Developer resources
--------------------
+###### Developer resources
 
 *   [Developer home](https://developer.x.com/)
 *   [Documentation](https://docs.x.com/)
@@ -4302,16 +4076,14 @@ Developer resources
 *   [Engineering blog](https://blog.x.com/engineering)
 *   [Developer terms](https://developer.x.com/en/developer-terms)
 
-Business resources
-------------------
+###### Business resources
 
 *   [Advertise](https://ads.x.com/)
 *   [\>x< for business](https://business.x.com/)
 *   [Resources and guides](https://business.x.com/resources)
 *   [1-833-GET-XADS](tel:+18334389237)
 
-Legal
------
+###### Legal
 
 *   [Cookies](https://help.x.com/rules-and-policies/twitter-cookies)
 *   [Privacy](https://x.com/privacy)
@@ -4335,8 +4107,7 @@ Table of contents
 
 \>x< and Periscope broadcasts that match copyrighted content may be disabled or have limited visibility.
 
-What happens when a broadcast is claimed?
------------------------------------------
+##### What happens when a broadcast is claimed?
 
 If one of your broadcasts is claimed because of an automated match, you will have the opportunity to dispute the claim. If you dispute the claim, we will reinstate your broadcast as a replay. You may choose to dispute a claim if you believe the claimed material was misidentified or the claim was a mistake (for example, you had the right to use the claimed material in question, or you believe your use of the material is a [fair use](https://help.x.com/rules-and-policies/fair-use-policy)). When we restore a broadcast because of a dispute, a copyright holder may still send us a formal copyright takedown notice under our [copyright policy](https://help.x.com/rules-and-policies/copyright-policy). If the broadcast is removed as the result of a formal takedown notice, you can still challenge the removal with a counter-notice.
 
@@ -4356,8 +4127,7 @@ Theme
 
 English
 
-\>x< Platform
--------------
+###### \>x< Platform
 
 *   [\>x<.com](https://x.com/)
 *   [Status](https://docs.x.com/status)
@@ -4368,8 +4138,7 @@ English
 *   [Download the \>x< app](https://x.com/download)
 *   [Try Grok.com](https://grok.com/)
 
-\>x< Corp
----------
+###### \>x< Corp
 
 *   [About the company](https://about.x.com/)
 *   [Company news](https://blog.x.com/)
@@ -4377,8 +4146,7 @@ English
 *   [Jobs and internships](https://careers.x.com/)
 *   [Investors](https://investor.x.com/)
 
-Help
-----
+###### Help
 
 *   [Help Center](https://help.x.com/en/business-and-advertising)
 *   [Using \>x<](https://help.x.com/using-x)
@@ -4386,8 +4154,7 @@ Help
 *   [Rules and policies](https://help.x.com/rules-and-policies)
 *   [Contact us](https://help.x.com/forms)
 
-Developer resources
--------------------
+###### Developer resources
 
 *   [Developer home](https://developer.x.com/)
 *   [Documentation](https://docs.x.com/)
@@ -4396,16 +4163,14 @@ Developer resources
 *   [Engineering blog](https://blog.x.com/engineering)
 *   [Developer terms](https://developer.x.com/en/developer-terms)
 
-Business resources
-------------------
+###### Business resources
 
 *   [Advertise](https://ads.x.com/)
 *   [\>x< for business](https://business.x.com/)
 *   [Resources and guides](https://business.x.com/resources)
 *   [1-833-GET-XADS](tel:+18334389237)
 
-Legal
------
+###### Legal
 
 *   [Cookies](https://help.x.com/rules-and-policies/twitter-cookies)
 *   [Privacy](https://x.com/privacy)
@@ -4434,18 +4199,15 @@ Table of contents
 *   [What happens if you violate this policy?](#what-happens-if-you-violate-this-policy)
 *   [Additional resources](#additional-resources)
 
-What are counterfeit goods?
----------------------------
+##### What are counterfeit goods?
 
 Counterfeit goods are goods, including digital goods, that are promoted, sold, or otherwise distributed using a trademark or brand that is identical to, or substantially indistinguishable from, the registered trademark or brand of another, without authorization from the trademark or brand owner. Counterfeit goods attempt to deceive consumers into believing the counterfeit is a genuine product of the brand owner, or to represent themselves as faux, replicas or imitations of the genuine product.
 
-How is this policy different from \>x<’s trademark policy?
-----------------------------------------------------------
+##### How is this policy different from \>x<’s trademark policy?
 
 \>x<’s trademark policy applies to uses of trademarks that may mislead or confuse others about one’s brand affiliation, other than sale or promotion of counterfeit goods. \>x<’s counterfeit policy applies to the sale or promotion of counterfeit goods.
 
-What is a violation of \>x<’s counterfeit policy?
--------------------------------------------------
+##### What is a violation of \>x<’s counterfeit policy?
 
 Selling or promoting counterfeit goods on the platform is a violation of \>x<’s counterfeit policy. \>x<’s counterfeit policy prohibits but is not limited to:
 
@@ -4453,35 +4215,30 @@ Selling or promoting counterfeit goods on the platform is a violation of \>x<’
 *   Products described as faux, replicas, or imitations, etc., using a trademark or brand name, without authorization of the trademark or brand owner.
 *   The offer, promotion, sale, or facilitation of unauthorized access to content, including digital goods.
 
-How does \>x< respond to counterfeit reports?
----------------------------------------------
+##### How does \>x< respond to counterfeit reports?
 
 We review each report and do the following:
 
 *   If we determine that there is a violation of our counterfeit policy, we may suspend the account or disable access to the material.
 *   If you are an advertiser on the \>x< Ads Platform: Promoted content that violates this policy will be rejected and we may remove you from the \>x< Ads platform.
 
-What is not a counterfeit policy violation?
--------------------------------------------
+##### What is not a counterfeit policy violation?
 
 *   Content which provides news, information, or commentary about goods or services is not a violation of this counterfeit goods policy.
 *   Promotion or sale, including resale, of genuine branded goods, may not be a violation.
 *   The use of trademarked materials in a misleading way that does not involve the sale or promotion of counterfeit goods would not be a violation of this counterfeit policy, but may be a violation of our [trademark policy](https://help.x.com/en/rules-and-policies/x-trademark-policy).
 
-How do I report a counterfeit policy violation?
------------------------------------------------
+##### How do I report a counterfeit policy violation?
 
 If you are concerned about an account violating \>x<’s counterfeit policy, please file a report through our [support form](https://help.x.com/forms/counterfeit). Using the appropriate form ensures we have all the information necessary to process your report quickly. Please provide all information requested in the form. If you submit a report with incomplete information, we will follow up with you to request that information. Please note that this will result in a delay in processing your report.
 
 If you have trouble using the form, try updating your browser or switching to another browser.
 
-What happens if you violate this policy?
-----------------------------------------
+##### What happens if you violate this policy?
 
 If we determine that you violated our counterfeit policy, we may suspend your account. In some instances, an account may be permanently suspended upon first review. If you believe that your account was suspended in error, you can [submit an appeal](https://help.x.com/forms/general?subtopic=suspended).
 
-Additional resources
---------------------
+##### Additional resources
 
 Learn more about [our range of enforcement options](https://help.x.com/rules-and-policies/enforcement-options) and our approach to [policy development and enforcement](https://help.x.com/rules-and-policies/enforcement-philosophy).
 
@@ -4504,8 +4261,7 @@ Theme
 
 English
 
-\>x< Platform
--------------
+###### \>x< Platform
 
 *   [\>x<.com](https://x.com/)
 *   [Status](https://docs.x.com/status)
@@ -4516,8 +4272,7 @@ English
 *   [Download the \>x< app](https://x.com/download)
 *   [Try Grok.com](https://grok.com/)
 
-\>x< Corp
----------
+###### \>x< Corp
 
 *   [About the company](https://about.x.com/)
 *   [Company news](https://blog.x.com/)
@@ -4525,8 +4280,7 @@ English
 *   [Jobs and internships](https://careers.x.com/)
 *   [Investors](https://investor.x.com/)
 
-Help
-----
+###### Help
 
 *   [Help Center](https://help.x.com/en/business-and-advertising)
 *   [Using \>x<](https://help.x.com/using-x)
@@ -4534,8 +4288,7 @@ Help
 *   [Rules and policies](https://help.x.com/rules-and-policies)
 *   [Contact us](https://help.x.com/forms)
 
-Developer resources
--------------------
+###### Developer resources
 
 *   [Developer home](https://developer.x.com/)
 *   [Documentation](https://docs.x.com/)
@@ -4544,16 +4297,14 @@ Developer resources
 *   [Engineering blog](https://blog.x.com/engineering)
 *   [Developer terms](https://developer.x.com/en/developer-terms)
 
-Business resources
-------------------
+###### Business resources
 
 *   [Advertise](https://ads.x.com/)
 *   [\>x< for business](https://business.x.com/)
 *   [Resources and guides](https://business.x.com/resources)
 *   [1-833-GET-XADS](tel:+18334389237)
 
-Legal
------
+###### Legal
 
 *   [Cookies](https://help.x.com/rules-and-policies/twitter-cookies)
 *   [Privacy](https://x.com/privacy)
@@ -4581,19 +4332,17 @@ Table of contents
 *   [When we're less likely to make exceptions](#when-we-re-less-likely-to-make-exceptions)
 *   [When we're more likely to make exceptions](#when-we-re-more-likely-to-make-exceptions)
 
-Defining the public interest
-----------------------------
+##### Defining the public interest
 
 \>x< has clear policies on content and behavior that violates \>x< rules and we take the appropriate action against content and accounts that violate our rules. However, we recognize that sometimes it may be in the public interest to allow people to view posts that would otherwise violate our policies. We consider content to be in the public interest if it directly contributes to understanding or discussion of a matter of public concern.
 
 In certain and rare instances, we may choose to leave up a post from an elected or government official that would otherwise violate our policies, given the significant public interest in knowing and being able to discuss their actions and statements. Instead we will place it behind a notice providing context about the rule violation that allows people to click through to see the post. Placing a post behind this notice also limits the ability to engage with the post through likes, Reposts, or sharing on \>x<, and makes sure the post isn't algorithmically recommended by \>x<. These actions are meant to limit the post’s reach while maintaining the public’s ability to view and discuss it.
 
-When is it in the public interest to preserve access to a post?
----------------------------------------------------------------
+##### When is it in the public interest to preserve access to a post?
 
 We decide whether a post that would otherwise violate the \>x< Rules is in the public interest using the following criteria and process:
 
-### Criteria for exceptions
+###### Criteria for exceptions
 
 1.  The post violates one or more [\>x< Rules](https://help.x.com/en/rules-and-policies/x-rules);
 2.  The post was shared by a high profile account; and,
@@ -4602,14 +4351,13 @@ We decide whether a post that would otherwise violate the \>x< Rules is in the p
     2.  Candidates or nominees for political office, OR
     3.  Registered political parties
 
-### Process
+###### Process
 
 1.  Our global enforcement team will escalate any post that meets the criteria defined above for secondary review by our Trust & Safety team.
 2.  Our Trust & Safety team will evaluate the post and prepare a recommendation on whether or not continued access to the post is in the public interest. This includes a consideration of local context and any potential for offline harm. More details provided below.
 3.  Senior leaders from Trust & Safety will make the final decision to remove the post or apply the notice.
 
-How we balance risk of harm vs. the public interest
----------------------------------------------------
+##### How we balance risk of harm vs. the public interest
 
 The public interest exception does not mean that any eligible public official can post whatever they want, even if it violates the \>x< Rules. When deciding whether to remove a post or place it behind a notice, we weigh the potential risk and severity of harm against the public-interest value of the post. Where the risk of harm is higher and/or more severe, we are less likely to make an exception. We are more likely to apply the notice to a violative post if:
 
@@ -4627,7 +4375,7 @@ We recognize the desire for these decisions to be clearcut yes/no binaries. Unfo
 
 The table below provides a high-level overview of the thinking behind how we evaluate whether to remove or apply the notice across a range of the \>x< Rules. As with all our policies, we continue to respect local laws and balance other principles, including freedom of expression, when enforcing our rules. Even when content qualifies for the public-interest exception, we will continue to comply with applicable local laws, as provided by our [country-withheld content](https://help.x.com/en/rules-and-policies/post-withheld-by-country) policy.
 
-### When we're less likely to make exceptions
+###### When we're less likely to make exceptions
 
 **[Terrorism / violent extremism](https://help.x.com/rules-and-policies/perpetrators-of-violent-attacks): _You may not threaten or promote terrorism or violent extremism._**
 
@@ -4653,7 +4401,7 @@ Participation in free and fair elections is a fundamental human right — and \>
 
 Sharing the personal information of an individual has the potential to generate severe and immediate harm both on and off \>x<, and public-interest exceptions are unlikely to outweigh this harm, given the need to protect victims. However, there may be high public interest in the fact that an official is threatening to share violative content, and we may make exceptions where the personal information itself is not present.
 
-### When we're more likely to make exceptions
+###### When we're more likely to make exceptions
 
 **[Hateful conduct](https://help.x.com/rules-and-policies/hateful-conduct-policy.html):** _Content promoting violence against, threatening, or harassing other people on the basis of race, ethnicity, national origin, sexual orientation, gender, gender identity, religious affiliation, age, disability, or serious disease. This includes content that dehumanizes or incites fear about people based on their protected characteristics._
 
@@ -4667,7 +4415,7 @@ Sharing the personal information of an individual has the potential to generate 
 
 \>x< stands for the value of direct access to powerful figures, and maintaining a robust public record for an important historical event provides benefits to accountability. This value will be weighed against the likelihood and severity of the actual or potential harm associated with the violation of this policy.
 
-Note
+###### Note
 
 Given the acute harm that media involving child sexual exploitation, non-consensual nudity, and violent sexual assault can inflict on victims, we do not anticipate cases where the public interest exception would apply. Additionally, we will remove content, and not apply a notice, for infringement of copyrighted material.
 
@@ -4689,8 +4437,7 @@ Theme
 
 English
 
-\>x< Platform
--------------
+###### \>x< Platform
 
 *   [\>x<.com](https://x.com/)
 *   [Status](https://docs.x.com/status)
@@ -4701,8 +4448,7 @@ English
 *   [Download the \>x< app](https://x.com/download)
 *   [Try Grok.com](https://grok.com/)
 
-\>x< Corp
----------
+###### \>x< Corp
 
 *   [About the company](https://about.x.com/)
 *   [Company news](https://blog.x.com/)
@@ -4710,8 +4456,7 @@ English
 *   [Jobs and internships](https://careers.x.com/)
 *   [Investors](https://investor.x.com/)
 
-Help
-----
+###### Help
 
 *   [Help Center](https://help.x.com/en/business-and-advertising)
 *   [Using \>x<](https://help.x.com/using-x)
@@ -4719,8 +4464,7 @@ Help
 *   [Rules and policies](https://help.x.com/rules-and-policies)
 *   [Contact us](https://help.x.com/forms)
 
-Developer resources
--------------------
+###### Developer resources
 
 *   [Developer home](https://developer.x.com/)
 *   [Documentation](https://docs.x.com/)
@@ -4729,16 +4473,14 @@ Developer resources
 *   [Engineering blog](https://blog.x.com/engineering)
 *   [Developer terms](https://developer.x.com/en/developer-terms)
 
-Business resources
-------------------
+###### Business resources
 
 *   [Advertise](https://ads.x.com/)
 *   [\>x< for business](https://business.x.com/)
 *   [Resources and guides](https://business.x.com/resources)
 *   [1-833-GET-XADS](tel:+18334389237)
 
-Legal
------
+###### Legal
 
 *   [Cookies](https://help.x.com/rules-and-policies/twitter-cookies)
 *   [Privacy](https://x.com/privacy)
@@ -4763,13 +4505,11 @@ Table of contents
 *   [What happens if I hit a limit?](#what-happens-if-i-hit-a-limit)
 *   [Having trouble?](#having-trouble)
 
-Why have limits?
-----------------
+##### Why have limits?
 
 Limits alleviate some of the strain on the behind-the-scenes part of \>x< and reduce downtime and error pages. For the sake of reliability, we've placed some limits on the account actions below.
 
-Current \>x< limits
--------------------
+##### Current \>x< limits
 
 The current technical limits for accounts are:
 
@@ -4783,15 +4523,13 @@ These limits include actions from all devices, including web, mobile, phone, API
 
 These limits may be temporarily reduced during periods of heavy site usage. In such cases, we will post an update on the [\>x< status](https://status.twitterstat.us/) site.
 
-What happens if I hit a limit?
-------------------------------
+##### What happens if I hit a limit?
 
 If you do reach a limit, we'll let you know with an error message telling you which limit you've hit. For limits that are time-based (like the Direct Messages, posts, changes to account email, and API request limits), you'll be able to try again after the time limit has elapsed.
 
 The post limit of 2,400 updates per day is further broken down into semi-hourly intervals. If you hit your account update/post limit, please try again in a few hours after the limit period has elapsed.
 
-Having trouble?
----------------
+##### Having trouble?
 
 If you've hit a follow limit, please see this [follow limit troubleshooting](https://help.x.com/en/using-x/x-follow-limit) article for more information.
 
@@ -4810,8 +4548,7 @@ Theme
 
 English
 
-\>x< Platform
--------------
+###### \>x< Platform
 
 *   [\>x<.com](https://x.com/)
 *   [Status](https://docs.x.com/status)
@@ -4822,8 +4559,7 @@ English
 *   [Download the \>x< app](https://x.com/download)
 *   [Try Grok.com](https://grok.com/)
 
-\>x< Corp
----------
+###### \>x< Corp
 
 *   [About the company](https://about.x.com/)
 *   [Company news](https://blog.x.com/)
@@ -4831,8 +4567,7 @@ English
 *   [Jobs and internships](https://careers.x.com/)
 *   [Investors](https://investor.x.com/)
 
-Help
-----
+###### Help
 
 *   [Help Center](https://help.x.com/en/business-and-advertising)
 *   [Using \>x<](https://help.x.com/using-x)
@@ -4840,8 +4575,7 @@ Help
 *   [Rules and policies](https://help.x.com/rules-and-policies)
 *   [Contact us](https://help.x.com/forms)
 
-Developer resources
--------------------
+###### Developer resources
 
 *   [Developer home](https://developer.x.com/)
 *   [Documentation](https://docs.x.com/)
@@ -4850,16 +4584,14 @@ Developer resources
 *   [Engineering blog](https://blog.x.com/engineering)
 *   [Developer terms](https://developer.x.com/en/developer-terms)
 
-Business resources
-------------------
+###### Business resources
 
 *   [Advertise](https://ads.x.com/)
 *   [\>x< for business](https://business.x.com/)
 *   [Resources and guides](https://business.x.com/resources)
 *   [1-833-GET-XADS](tel:+18334389237)
 
-Legal
------
+###### Legal
 
 *   [Cookies](https://help.x.com/rules-and-policies/twitter-cookies)
 *   [Privacy](https://x.com/privacy)
@@ -4887,13 +4619,11 @@ Table of contents
 
 People may express themselves on \>x< as long as they do not violate our [\>x< Rules](https://help.x.com/en/rules-and-policies/x-rules). We do not block, limit, or remove content based on an individual’s views or opinions. In some situations, your post may not be seen by everyone, as outlined below:
 
-1\. Violation of the \>x< Rules
--------------------------------
+##### 1\. Violation of the \>x< Rules
 
 Where appropriate, we will restrict the reach of posts that violate our policies and create a negative experience for other users by making the post less discoverable on \>x<. Learn more here about our [range of enforcement options](https://help.x.com/en/rules-and-policies/enforcement-options).
 
-2\. Tools and controls
-----------------------
+##### 2\. Tools and controls
 
 We’ve developed a set of tools that enable people to control what they see on \>x<.
 
@@ -4901,8 +4631,7 @@ We’ve developed a set of tools that enable people to control what they see on 
 *   Mute — Mute enables people to avoid content they don’t want to see without letting other people know they’ve been muted. People can mute other accounts, specific keywords from appearing in Notifications, their Home timeline, and entire conversations.
 *   Notification filters — We enable people to filter their notifications so they do not need to see posts from certain types of accounts, like those without a profile photo, unverified email address or phone numbers, and from accounts they do not follow.
 
-3\. Quality and safety ranking
-------------------------------
+##### 3\. Quality and safety ranking
 
 We are constantly working on improving core parts of the \>x< experience, including the timeline, conversations, and [search](https://help.x.com/en/using-x/x-search) so that people see content that they are most interested in and contributes to the conversation in a meaningful way, such as content that is relevant, credible, and safe.
 
@@ -4910,13 +4639,11 @@ We have also developed "safe search" functionality which removes posts that cont
 
 We use a variety of behavior-based signals to inform how we rank content, such as who you follow, what conversations you join, and if someone is muted or blocked and by whom. For example, if you post to a number of accounts and they block or mute you, we have a strong signal that those accounts do not want to see your posts. Or, if everyone responds when you mention them in a post that demonstrates to us that they want to join the conversation. No one signal is used in isolation – the system uses many signals to continually determine how each account should be ranked.
 
-4\. Experiments
----------------
+##### 4\. Experiments
 
 We are constantly running experiments on \>x< which may limit the reach of certain posts. If we decide to make a feature or experience generally available, we will update the community and this Help Center page.
 
-5\. Legal, quality, and technical issues
-----------------------------------------
+##### 5\. Legal, quality, and technical issues
 
 We may limit a post’s reach if it violates our [\>x< Rules](https://help.x.com/en/rules-and-policies/x-rules) or applicable laws, or is determined to be low quality. For more information on instances where we may withhold a post in a specific country, please see this Help Center [article](https://help.x.com/en).
 
@@ -4940,8 +4667,7 @@ Theme
 
 English
 
-\>x< Platform
--------------
+###### \>x< Platform
 
 *   [\>x<.com](https://x.com/)
 *   [Status](https://docs.x.com/status)
@@ -4952,8 +4678,7 @@ English
 *   [Download the \>x< app](https://x.com/download)
 *   [Try Grok.com](https://grok.com/)
 
-\>x< Corp
----------
+###### \>x< Corp
 
 *   [About the company](https://about.x.com/)
 *   [Company news](https://blog.x.com/)
@@ -4961,8 +4686,7 @@ English
 *   [Jobs and internships](https://careers.x.com/)
 *   [Investors](https://investor.x.com/)
 
-Help
-----
+###### Help
 
 *   [Help Center](https://help.x.com/en/business-and-advertising)
 *   [Using \>x<](https://help.x.com/using-x)
@@ -4970,8 +4694,7 @@ Help
 *   [Rules and policies](https://help.x.com/rules-and-policies)
 *   [Contact us](https://help.x.com/forms)
 
-Developer resources
--------------------
+###### Developer resources
 
 *   [Developer home](https://developer.x.com/)
 *   [Documentation](https://docs.x.com/)
@@ -4980,16 +4703,14 @@ Developer resources
 *   [Engineering blog](https://blog.x.com/engineering)
 *   [Developer terms](https://developer.x.com/en/developer-terms)
 
-Business resources
-------------------
+###### Business resources
 
 *   [Advertise](https://ads.x.com/)
 *   [\>x< for business](https://business.x.com/)
 *   [Resources and guides](https://business.x.com/resources)
 *   [1-833-GET-XADS](tel:+18334389237)
 
-Legal
------
+###### Legal
 
 *   [Cookies](https://help.x.com/rules-and-policies/twitter-cookies)
 *   [Privacy](https://x.com/privacy)
@@ -5015,12 +4736,11 @@ Table of contents
 *   [Account-level enforcement](#account-level-enforcement)
 *   [Actions we may take against non-violating content](#actions-we-may-take-against-non-violating-content)
 
-Our range of enforcement options
---------------------------------
+##### Our range of enforcement options
 
 When we take enforcement actions, we may do so either on a specific piece of content (e.g., an individual post or Direct Message), on an account, or employ a combination of these options. In some instances, this is because the behavior violates the [\>x< Rules](https://help.x.com/en/rules-and-policies/x-rules). Other times, it may be in response to a valid legal request from an authorized entity in a given country. Below are some of the enforcement actions that we may take.
 
-### Post-level enforcement
+###### Post-level enforcement
 
 We take action at the post level when a specific post violates the \>x< Rules, including posts that share or reproduce other posts by posting screenshots, quote-posting, or sharing post URLs that violate our Rules.
 
@@ -5044,13 +4764,13 @@ Authors will be able to submit an appeal on the label if they think we incorrect
 
 **Notice of public interest exception:** We may determine that it is in the public interest for a post that would otherwise be in violation of our rules to remain accessible on our service. When this occurs, we will place the post behind a notice and limit its visibility. [Learn more](https://help.x.com/en/rules-and-policies/public-interest.html) about the public interest exception.
 
-### Direct Message-level enforcement
+###### Direct Message-level enforcement
 
 Stopping conversations between a reported violator and the reporter’s account: In a private Direct Message conversation, when a participant reports the other account, we will stop the violator from sending messages to the account who reported them. The conversation will also be removed from the reporter's inbox. However, if the reporter decides to continue to send Direct Messages to the violator, the conversation will resume.
 
 **Placing a Direct Message behind a notice:** In a group Direct Message conversation, the violating Direct Message may be placed behind a notice to ensure no one else in the group can see it again.
 
-### Account-level enforcement
+###### Account-level enforcement
 
 We take action to suspend an account if we determine that a user has engaged in repeated violations of our policies and/or violated specific policies that cause significant risk to \>x< (i.e. posting illegal content, attempts to manipulate our platform or spam users, using our platform to incite violence, etc.) or pose a threat to our users (fraud, user privacy violations, violent threats, targeted harassment, etc.).
 
@@ -5060,7 +4780,7 @@ We take action to suspend an account if we determine that a user has engaged in 
 
 Users can appeal account suspensions if they believe we made an error. They can do this through the platform interface or by [filing a report](https://help.x.com/en/forms/account-access/appeals.html).
 
-### Actions we may take against non-violating content
+###### Actions we may take against non-violating content
 
 **Placing a post behind a notice:** We may place some forms of [sensitive media](https://help.x.com/en/rules-and-policies/adult-content) like adult content or graphic violence behind an interstitial advising viewers to be aware that they will see sensitive media if they click through. Learn more about [how to control whether you see sensitive media](https://help.x.com/en/safety-and-security/sensitive-media.html).
 
@@ -5084,8 +4804,7 @@ Theme
 
 English
 
-\>x< Platform
--------------
+###### \>x< Platform
 
 *   [\>x<.com](https://x.com/)
 *   [Status](https://docs.x.com/status)
@@ -5096,8 +4815,7 @@ English
 *   [Download the \>x< app](https://x.com/download)
 *   [Try Grok.com](https://grok.com/)
 
-\>x< Corp
----------
+###### \>x< Corp
 
 *   [About the company](https://about.x.com/)
 *   [Company news](https://blog.x.com/)
@@ -5105,8 +4823,7 @@ English
 *   [Jobs and internships](https://careers.x.com/)
 *   [Investors](https://investor.x.com/)
 
-Help
-----
+###### Help
 
 *   [Help Center](https://help.x.com/en/business-and-advertising)
 *   [Using \>x<](https://help.x.com/using-x)
@@ -5114,8 +4831,7 @@ Help
 *   [Rules and policies](https://help.x.com/rules-and-policies)
 *   [Contact us](https://help.x.com/forms)
 
-Developer resources
--------------------
+###### Developer resources
 
 *   [Developer home](https://developer.x.com/)
 *   [Documentation](https://docs.x.com/)
@@ -5124,16 +4840,14 @@ Developer resources
 *   [Engineering blog](https://blog.x.com/engineering)
 *   [Developer terms](https://developer.x.com/en/developer-terms)
 
-Business resources
-------------------
+###### Business resources
 
 *   [Advertise](https://ads.x.com/)
 *   [\>x< for business](https://business.x.com/)
 *   [Resources and guides](https://business.x.com/resources)
 *   [1-833-GET-XADS](tel:+18334389237)
 
-Legal
------
+###### Legal
 
 *   [Cookies](https://help.x.com/rules-and-policies/twitter-cookies)
 *   [Privacy](https://x.com/privacy)
@@ -5162,24 +4876,21 @@ Table of contents
 *   [Selecting great posts](#selecting-great-posts)
 *   [Annotations](#annotations)
 
-How does \>x< curate Moments?
------------------------------
+##### How does \>x< curate Moments?
 
 Out of hundreds of millions of posts a day, Moments surface the best of what’s happening on \>x<. Through Moments, millions of people can enjoy the power of \>x<—at the center of a protest, the front row at the Oscars, on the field at the World Cup, or from outer space. What you see on \>x< is what’s happening in the world.
 
 Moments are created in multiple ways. Some Moments, such as those covering sporting events or TV shows, are created algorithmically to reflect the unfolding conversation while the event is happening. Others are prepared manually by our Curation team, following standards and guidelines that are explained in more detail below.
 
-The Curation team
------------------
+##### The Curation team
 
 The Curation team’s goal is to find and highlight great posts, including text, video, GIFs and live streams, that provide insight and context to the conversations happening right now on \>x<. Curators don’t act as reporters or creators of original work, they organize and present compelling content that already exists on \>x<. This content appears in Moments, explanatory content on Trends, in lists and more.
 
 Our curators are a global, multilingual team looking for the best things happening on \>x< across news, sports, entertainment, and fun. We currently serve 16 markets in five languages (English, Japanese, Arabic, Spanish and Portuguese). Curators receive regular training on accuracy, impartiality, and identifying high-quality content.
 
-Curation policy
----------------
+##### Curation policy
 
-### Impartiality, accuracy and standards
+###### Impartiality, accuracy and standards
 
 We aim to uphold high standards of accuracy, impartiality and fairness in our curation.
 
@@ -5190,15 +4901,13 @@ Moments are intended to feature compelling, original, and diverse content. When 
 *   Corrections: If we become aware that we have highlighted inaccurate information, we will update the Moment with a visible correction and issue an updated post. In rare cases, we may delete the Moment and post a retraction using the relevant country \>x< account.
 *   Standards: Profanity, violence, nudity and other types of potentially sensitive content are avoided except when it’s necessary to highlight a newsworthy conversation. We will not include content that promotes or depicts illegal conduct. Any Moment that may contain potentially sensitive content will include a warning.
 
-Avoiding conflicts of interest
-------------------------------
+##### Avoiding conflicts of interest
 
 Our Curation team isn’t responsible for driving revenue, user growth, or managing \>x<’s partner relationships. We feature posts and videos, and select Moments topics based on what best serves our audience. These decisions aren’t influenced by advertisers, partners, or \>x<’s business interests.
 
 The Curation team will generally avoid creating Moments that cover our industry, our company, or our competitors. If \>x<, or its competitors, become a significant part of the conversation on the platform (for instance, if the issue becomes a [trending topic](https://help.x.com/en/using-x/x-trending-faqs)), our Curation team may curate a factual summary of the conversation, including a response from the company where available.
 
-Selecting Moments topics
-------------------------
+##### Selecting Moments topics
 
 Moments highlight remarkable posts that are engaging, informative or unique. They should appeal to a broad audience and the content should be appropriate for all parts of the \>x< community.
 
@@ -5206,17 +4915,15 @@ Some Moments will reflect world and media events, while others will be based on 
 
 We avoid creating Moments that may invade privacy, encourage illegal activities, or exploit or harm minors. Content that violates the \>x< rules will never be featured. We do not duplicate curated collections or sets of posts embedded on third-party websites, or those reposted from a single \>x< account.
 
-Selecting great posts
----------------------
+##### Selecting great posts
 
 Moments is about highlighting the smart, witty, and innovative content created by people on \>x<. We will be faithful to individual voices when we include them in Moments, and will not include posts in a way that misleads, substantially changes a post’s original context, or includes content from protected accounts. We avoid featuring content created by \>x< employees.
 
-Annotations
------------
+##### Annotations
 
 Some Moments created by the \>x< Curation team may include additional text beneath the title or between posts, called Annotations. This text is meant to add context to the Moment and may be a summary of a developing situation, historical details, or a translation of a post in the Moment. If Annotations are not sourced from a post in the Moment, they should be easily verifiable or attributed to a source.
 
-Note
+###### Note
 
 If you have a comment, question, or concern about the curated content you see on \>x< Moments, let us know.
 
@@ -5239,8 +4946,7 @@ Theme
 
 English
 
-\>x< Platform
--------------
+###### \>x< Platform
 
 *   [\>x<.com](https://x.com/)
 *   [Status](https://docs.x.com/status)
@@ -5251,8 +4957,7 @@ English
 *   [Download the \>x< app](https://x.com/download)
 *   [Try Grok.com](https://grok.com/)
 
-\>x< Corp
----------
+###### \>x< Corp
 
 *   [About the company](https://about.x.com/)
 *   [Company news](https://blog.x.com/)
@@ -5260,8 +4965,7 @@ English
 *   [Jobs and internships](https://careers.x.com/)
 *   [Investors](https://investor.x.com/)
 
-Help
-----
+###### Help
 
 *   [Help Center](https://help.x.com/en/business-and-advertising)
 *   [Using \>x<](https://help.x.com/using-x)
@@ -5269,8 +4973,7 @@ Help
 *   [Rules and policies](https://help.x.com/rules-and-policies)
 *   [Contact us](https://help.x.com/forms)
 
-Developer resources
--------------------
+###### Developer resources
 
 *   [Developer home](https://developer.x.com/)
 *   [Documentation](https://docs.x.com/)
@@ -5279,16 +4982,14 @@ Developer resources
 *   [Engineering blog](https://blog.x.com/engineering)
 *   [Developer terms](https://developer.x.com/en/developer-terms)
 
-Business resources
-------------------
+###### Business resources
 
 *   [Advertise](https://ads.x.com/)
 *   [\>x< for business](https://business.x.com/)
 *   [Resources and guides](https://business.x.com/resources)
 *   [1-833-GET-XADS](tel:+18334389237)
 
-Legal
------
+###### Legal
 
 *   [Cookies](https://help.x.com/rules-and-policies/twitter-cookies)
 *   [Privacy](https://x.com/privacy)
@@ -5336,8 +5037,7 @@ Theme
 
 English
 
-\>x< Platform
--------------
+###### \>x< Platform
 
 *   [\>x<.com](https://x.com/)
 *   [Status](https://docs.x.com/status)
@@ -5348,8 +5048,7 @@ English
 *   [Download the \>x< app](https://x.com/download)
 *   [Try Grok.com](https://grok.com/)
 
-\>x< Corp
----------
+###### \>x< Corp
 
 *   [About the company](https://about.x.com/)
 *   [Company news](https://blog.x.com/)
@@ -5357,8 +5056,7 @@ English
 *   [Jobs and internships](https://careers.x.com/)
 *   [Investors](https://investor.x.com/)
 
-Help
-----
+###### Help
 
 *   [Help Center](https://help.x.com/en/business-and-advertising)
 *   [Using \>x<](https://help.x.com/using-x)
@@ -5366,8 +5064,7 @@ Help
 *   [Rules and policies](https://help.x.com/rules-and-policies)
 *   [Contact us](https://help.x.com/forms)
 
-Developer resources
--------------------
+###### Developer resources
 
 *   [Developer home](https://developer.x.com/)
 *   [Documentation](https://docs.x.com/)
@@ -5376,16 +5073,14 @@ Developer resources
 *   [Engineering blog](https://blog.x.com/engineering)
 *   [Developer terms](https://developer.x.com/en/developer-terms)
 
-Business resources
-------------------
+###### Business resources
 
 *   [Advertise](https://ads.x.com/)
 *   [\>x< for business](https://business.x.com/)
 *   [Resources and guides](https://business.x.com/resources)
 *   [1-833-GET-XADS](tel:+18334389237)
 
-Legal
------
+###### Legal
 
 *   [Cookies](https://help.x.com/rules-and-policies/twitter-cookies)
 *   [Privacy](https://x.com/privacy)
@@ -5415,15 +5110,13 @@ Table of contents
 
 We have the [\>x< Rules](https://help.x.com/en/rules-and-policies/x-rules) in place to help ensure everyone feels safe expressing their beliefs and we strive to enforce them with uniform consistency. Learn more about [different enforcement actions](https://support.x.com/articles/20175435).
 
-Our policy development process
-------------------------------
+##### Our policy development process
 
 Creating a new policy or making a policy change requires in-depth research around trends in online behavior, developing clear external language that sets expectations around what’s allowed, and creating enforcement guidance for reviewers that can be scaled across millions of posts.
 
 While drafting policy language, we gather feedback from a variety of internal teams as well as our Trust & Safety Council. This is vital to ensure we are considering global perspectives around the changing nature of online speech, including how our rules are applied and interpreted in different cultural and social contexts. Finally, we train our global review teams, update the \>x< Rules, and start enforcing the new policy.
 
-Our enforcement philosophy
---------------------------
+##### Our enforcement philosophy
 
 We empower people to understand different sides of an issue and encourage dissenting opinions and viewpoints to be discussed openly. This approach allows many forms of speech to exist on our platform and, in particular, promotes counterspeech: speech that presents facts to correct misstatements or misperceptions, points out hypocrisy or contradictions, warns of offline or online consequences, denounces hateful or dangerous speech, or helps change minds and disarm.
 
@@ -5435,23 +5128,23 @@ Thus, **context matters**. When determining whether to take enforcement action, 
 *   the severity of the violation;
 *   the content may be a topic of legitimate public interest.
 
-### Is the behavior directed at an individual or group of people?
+###### Is the behavior directed at an individual or group of people?
 
 To strike a balance between allowing different opinions to be expressed on the platform, and protecting our users, we enforce policies when someone reports abusive behavior that targets a specific person or group of people. This targeting can happen in a number of ways (for example, @mentions, tagging a photo, mentioning them by name, and more).
 
-### Has the report been filed by the target of the potential abuse or a bystander?
+###### Has the report been filed by the target of the potential abuse or a bystander?
 
 Some posts may seem to be abusive when viewed in isolation, but may not be when viewed in the context of a larger conversation or historical relationship between people on the platform. For example, friendly banter between friends could appear offensive to bystanders, and certain remarks that are acceptable in one culture or country may not be acceptable in another. To help prevent our teams from making a mistake and removing consensual interactions, in certain scenarios we require a [report](https://help.x.com/forms/private_information) from the actual target (or their authorized representative) prior to taking any enforcement action.
 
-### Does the user have a history of violating our policies?
+###### Does the user have a history of violating our policies?
 
 We start from a position of assuming that people do not intend to violate our Rules. Unless a violation is so egregious that we must immediately suspend an account, we first try to educate people about our Rules and give them a chance to correct their behavior. We show the violator the offending post(s), explain which Rule was broken, and require them to remove the content before they can post again. If someone repeatedly violates our Rules then our enforcement actions become stronger. This includes requiring violators to remove the post(s) and taking additional actions like verifying account ownership and/or temporarily limiting their ability to post for a set period of time. If someone continues to violate Rules beyond that point then their account may be permanently suspended.
 
-### What is the severity of the violation?
+###### What is the severity of the violation?
 
 Certain types of behavior may pose serious safety and security risks and/or result in physical, emotional, and financial hardship for the people involved. These egregious violations of the \>x< Rules — such as posting violent threats, non-consensual intimate media, or content that sexually exploits children — result in the immediate and permanent suspension of an account. Other violations could lead to a range of different steps, like requiring someone to remove the offending post(s) and/or temporarily limiting their ability to post new post(s).
 
-### Is the behavior newsworthy and in the legitimate public interest?
+###### Is the behavior newsworthy and in the legitimate public interest?
 
 \>x< moves at the speed of public consciousness and people come to the service to stay informed about what matters. Exposure to different viewpoints can help people learn from one another, become more tolerant, and make decisions about the type of society we want to live in.
 
@@ -5483,8 +5176,7 @@ Theme
 
 English
 
-\>x< Platform
--------------
+###### \>x< Platform
 
 *   [\>x<.com](https://x.com/)
 *   [Status](https://docs.x.com/status)
@@ -5495,8 +5187,7 @@ English
 *   [Download the \>x< app](https://x.com/download)
 *   [Try Grok.com](https://grok.com/)
 
-\>x< Corp
----------
+###### \>x< Corp
 
 *   [About the company](https://about.x.com/)
 *   [Company news](https://blog.x.com/)
@@ -5504,8 +5195,7 @@ English
 *   [Jobs and internships](https://careers.x.com/)
 *   [Investors](https://investor.x.com/)
 
-Help
-----
+###### Help
 
 *   [Help Center](https://help.x.com/en/business-and-advertising)
 *   [Using \>x<](https://help.x.com/using-x)
@@ -5513,8 +5203,7 @@ Help
 *   [Rules and policies](https://help.x.com/rules-and-policies)
 *   [Contact us](https://help.x.com/forms)
 
-Developer resources
--------------------
+###### Developer resources
 
 *   [Developer home](https://developer.x.com/)
 *   [Documentation](https://docs.x.com/)
@@ -5523,16 +5212,14 @@ Developer resources
 *   [Engineering blog](https://blog.x.com/engineering)
 *   [Developer terms](https://developer.x.com/en/developer-terms)
 
-Business resources
-------------------
+###### Business resources
 
 *   [Advertise](https://ads.x.com/)
 *   [\>x< for business](https://business.x.com/)
 *   [Resources and guides](https://business.x.com/resources)
 *   [1-833-GET-XADS](tel:+18334389237)
 
-Legal
------
+###### Legal
 
 *   [Cookies](https://help.x.com/rules-and-policies/twitter-cookies)
 *   [Privacy](https://x.com/privacy)
@@ -5563,24 +5250,23 @@ Table of contents
 
 This plan is published in accordance with Section 17.1 under Ireland’s Online Safety Code.
 
-\>x< Measures To Promote Media Literacy
----------------------------------------
+##### \>x< Measures To Promote Media Literacy
 
-### A. The \>x< Help Center
+###### A. The \>x< Help Center
 
 The [\>x< Help Center](https://help.x.com/) is a comprehensive online resource designed to empower users with the tools, information, educational resources, and guidance needed to help navigate the \>x< platform effectively and responsibly.
 
-### B. \>x<'s Rules and Policies
+###### B. \>x<'s Rules and Policies
 
-#### General
+###### General
 
 \>x<’s [Rules and Policies](https://help.x.com/rules-and-policies/x-rules) are designed to promote a safe and healthy environment for public conversation. The policies cover various areas, including but not limited to safety, privacy, authenticity, and platform integrity.
 
-#### Advertising Policies
+###### Advertising Policies
 
 \>x< developed the [\>x< Ads policies](https://help.x.com/en/business-and-advertising/ads-policies), which promote transparency, restrict misleading content, and encourage critical evaluation of ads. Users are also provided with an in-app tool directly accessible from the relevant ad, providing information on why they are seeing the ad. More information can be found on the [How \>x< Ads work](https://help.x.com/en/business-and-advertising/how-x-ads-work) help page.
 
-#### Inauthentic Activities and Misleading Content
+###### Inauthentic Activities and Misleading Content
 
 \>x<’s [Authenticity policy](https://help.x.com/rules-and-policies/authenticity) aims to foster genuine interactions, safeguard the integrity of public conversation, and maintain user trust. This policy provides clear guidance and tools to enhance media literacy.
 
@@ -5588,23 +5274,23 @@ The [\>x< Help Center](https://help.x.com/) is a comprehensive online resource d
 
 \>x< has further strengthened Community Notes to promote media literacy for users by integrating AI-assisted drafting, accelerating the addition of helpful context to potentially misleading posts while maintaining rigorous community oversight. Additionally, users who replied to, Liked or reposted a Post receive a notification when a Community Note later appears on it, enabling timely awareness of the information. More information can be found on the [About Community Notes on \>x<](https://help.x.com/using-x/community-notes#:~:text=Community%20Notes%20aim%20to%20create,publicly%20shown%20on%20a%20post.) help page and our [Community Notes Guide](https://communitynotes.x.com/guide/about/introduction).
 
-#### \>x<'s Enforcement Philosophy
+###### \>x<'s Enforcement Philosophy
 
 Our enforcement principles are grounded in human rights, taking a holistic approach towards freedom of expression by developing a broad range of remediations, with a particular focus on education, rehabilitation, and deterrence. More information can be found on [Our range of enforcement options](https://help.x.com/rules-and-policies/enforcement-options) help page. In the EU, our [Digital Services Act Transparency Reports](https://transparency.x.com/reports/dsa-transparency-report) cover a broad array of content moderation efforts in line with our enforcement philosophy.
 
-### C. User Empowerment Tools and Features
+###### C. User Empowerment Tools and Features
 
-#### Algorithm Transparency and User Control
+###### Algorithm Transparency and User Control
 
 \>x< is committed to providing greater transparency and increasing users’ awareness about the content users see on our platform. More information can be found on the [Recommender Systems](#) help page. In addition, \>x<’s recommendation algorithm is publicly available for scrutiny through our open-source repository on GitHub, allowing anyone to examine in detail how the system operates. \>x< has recently updated the open-sourced algorithm on GitHub and publicised these updates on the platform to ensure the recommendation system remains open to independent review.
 
 \>x< also provides users with a variety of tools to manage and control their online experience on our platform. For example, users have the option to mute Posts that contain particular words, phrases, usernames, emojis or hashtags. Similarly, users can decide whether they want to see a warning over media in Posts that may contain sensitive content. For “For You” recommendations, users can provide feedback by selecting “Not interested in this post” or “Not interested in this Topic”, which \>x< uses as a signal to recommend less of that type of content to that user. Most recently, \>x< has introduced a ‘Snooze’ functionality which gives certain users more control about the topics that they would like to see or not on their “For You” feed, for example allowing such users to restrict Posts about “Politics” from their feed. More information can be found on [Our approach to recommendations](https://help.x.com/rules-and-policies/recommendations) help page.
 
-#### Reporting and Flagging Mechanisms
+###### Reporting and Flagging Mechanisms
 
 \>x< makes available easy-to-use and easily accessible reporting channels to report both content and accounts that violate \>x<’s Rules and Policies, as well as potentially illegal content. Several education resources available on the Help Center clearly explain how to report and flag content, including the [Report violations](https://help.x.com/rules-and-policies/x-report-violation) and [Reporting content in the EU](https://help.x.com/forms/dsa/report/) help pages.
 
-#### Content Labels
+###### Content Labels
 
 Content labels are valuable tools to allow for informed decision-making by users on whether to engage with content.
 
@@ -5612,15 +5298,15 @@ Content labels are valuable tools to allow for informed decision-making by users
 *   **Restricted reach labels:** Where appropriate, \>x< will restrict the reach of Posts by making the Post less discoverable on \>x<. Users will see a visible label on these Posts.
 *   **Made with AI labels:** \>x< has also expanded labeling for manipulated and AI-generated media, including 'Made with AI' indicators, to help users in the EU to better identify synthetic content. These tools, combined with ongoing improvements in detection technology, empower users to critically evaluate visual and multimedia posts in an era of rapidly advancing generative AI.
 
-#### Checkmarks and Profile Labels
+###### Checkmarks and Profile Labels
 
 At \>x<, checkmarks and labels distinguish different types of accounts, like the grey checkmark denoting government or multilateral organizations or officials. These labels support our core value of transparency. Detailed information can be found on the [About profile labels and checkmarks](https://help.x.com/rules-and-policies/profile-labels) help page.
 
-#### Grok capabilities
+###### Grok capabilities
 
 \>x< continues to expand direct access to truth-seeking tools with Grok integration. Users can now tap the Grok icon on any Post to open a context menu and instantly receive an AI-generated analysis, summary, or background facts about that specific Post.
 
-#### Other Measures
+###### Other Measures
 
 \>x< remains open to constructive dialogue with relevant authorities and organisations on media literacy matters relevant for our users.
 
@@ -5639,8 +5325,7 @@ Theme
 
 English
 
-\>x< Platform
--------------
+###### \>x< Platform
 
 *   [\>x<.com](https://x.com/)
 *   [Status](https://docs.x.com/status)
@@ -5651,8 +5336,7 @@ English
 *   [Download the \>x< app](https://x.com/download)
 *   [Try Grok.com](https://grok.com/)
 
-\>x< Corp
----------
+###### \>x< Corp
 
 *   [About the company](https://about.x.com/)
 *   [Company news](https://blog.x.com/)
@@ -5660,8 +5344,7 @@ English
 *   [Jobs and internships](https://careers.x.com/)
 *   [Investors](https://investor.x.com/)
 
-Help
-----
+###### Help
 
 *   [Help Center](https://help.x.com/en/business-and-advertising)
 *   [Using \>x<](https://help.x.com/using-x)
@@ -5669,8 +5352,7 @@ Help
 *   [Rules and policies](https://help.x.com/rules-and-policies)
 *   [Contact us](https://help.x.com/forms)
 
-Developer resources
--------------------
+###### Developer resources
 
 *   [Developer home](https://developer.x.com/)
 *   [Documentation](https://docs.x.com/)
@@ -5679,16 +5361,14 @@ Developer resources
 *   [Engineering blog](https://blog.x.com/engineering)
 *   [Developer terms](https://developer.x.com/en/developer-terms)
 
-Business resources
-------------------
+###### Business resources
 
 *   [Advertise](https://ads.x.com/)
 *   [\>x< for business](https://business.x.com/)
 *   [Resources and guides](https://business.x.com/resources)
 *   [1-833-GET-XADS](tel:+18334389237)
 
-Legal
------
+###### Legal
 
 *   [Cookies](https://help.x.com/rules-and-policies/twitter-cookies)
 *   [Privacy](https://x.com/privacy)
@@ -5718,8 +5398,7 @@ Table of contents
 *   [Appeal Process](#appeal-process)
 *   [Withholding a post or account in a country](#withholding-a-post-or-account-in-a-country)
 
-Information from \>x<
----------------------
+##### Information from \>x<
 
 \>x<'s purpose is to serve the public conversation. Violence, harassment and other similar types of behaviour discourage people from expressing themselves, and ultimately diminish the value of global public conversation.
 
@@ -5729,8 +5408,7 @@ Our [Rules](https://help.x.com/rules-and-policies/x-rules) are to ensure all peo
 
 We suggest staying informed about [account safety and security](https://help.x.com/safety-and-security), safeguarding your privacy, avoiding spam and scams, and consider [controlling what you see](https://help.x.com/safety-and-security/control-your-x-experience). Our Help Center provides answers to the most [common questions](https://help.x.com/); but if you need account support, submitting a [support form](https://help.x.com/forms) ensures your request is routed to the appropriate team.
 
-Information for Parents and Children
-------------------------------------
+##### Information for Parents and Children
 
 \>x<, as a service, is not primarily for children, but anyone above the age of 13 can sign up for the service. We recognise that minors are a more vulnerable group by virtue of their age. The [\>x< Rules](https://help.x.com/rules-and-policies/x-rules) enable minors to participate in the public conversation freely and safely, and minors should rely on the \>x< Rules (and report to \>x<) in order to protect themselves. For minors under the age of 18, who sign up for \>x< in the EU, we have measures in place to make sure their experience using the platform is safe and secure.
 
@@ -5746,42 +5424,41 @@ You can find the following resources to keep your child’s account and experien
 *   [Parental controls on \>x<](https://help.x.com/rules-and-policies/parental-controls)
 *   [\>x< account restoration](https://help.x.com/managing-your-account/account-restoration)
 
-Online Safety in the European Union (EU)
-----------------------------------------
+##### Online Safety in the European Union (EU)
 
 The European legal framework, including national laws, requires \>x< to restrict certain categories of content within the EU. This framework includes, for example, Ireland's Online Safety Code and the EU Digital Services Act (DSA). The European legal framework requires platforms to address not only illegal content but also certain types of content considered harmful or unsafe, such as bullying and humiliating content, content that promotes or encourages feeding or eating disorders, as well as content that encourages or makes available knowledge of methods of self-harm and suicide. Consistent with Section 3 of our [Terms](https://x.com/tos), users are responsible for sharing only content that complies with applicable laws and that they are comfortable sharing publicly. As a result of these legal requirements, EU based users may find restrictions on content that is permissible and available elsewhere.
 
 Below, we provide information on how EU based users can report illegal or otherwise restricted content under the applicable EU legal framework, as well as details regarding the appeal process. We also provide information on how EU based users can submit complaints about the implementation of certain measures under the Online Safety Code, published by Coimisiún na Meán (Ireland's Media Commission).
 
-### Reporting Restricted and Illegal Content in the EU
+###### Reporting Restricted and Illegal Content in the EU
 
 You can make a report about content that is illegal and/or that \>x< is legally required to restrict under the law by making a report to \>x< through this [form](https://help.x.com/forms/dsa/report).
 
-### Complaints Under the Online Safety Code
+###### Complaints Under the Online Safety Code
 
 You can make a complaint about the implementation of measures relating to age assurance, content rating, parental controls and reporting and flagging under the Online Safety Code, published by Coimisiún na Meán (Ireland's Media Commission), by making a complaint to \>x< through this [form](https://help.x.com/forms/dsa/complaints).
 
-### Reporting a Post, List or Direct Message
+###### Reporting a Post, List or Direct Message
 
 Learn more [here](https://help.x.com/rules-and-policies/x-report-violation#directly) about how you can submit a report about illegal content on a post, list or direct message.
 
-### Reporting Flow Process
+###### Reporting Flow Process
 
 Please complete all necessary information in the applicable forms, following the instructions, in order to submit the report or complaint. Upon submission, you will receive confirmation that your report or complaint was submitted. Your report or complaint will then be routed to the appropriate team, processed expeditiously, and you will be notified of the outcome of your report or complaint as soon as our team has all available information to make a final decision.
 
 In the case of a report about content that is illegal and/or that \>x< is legally required to restrict under the law, if a violation is identified, \>x< will notify the violating account about the enforcement action and their right to appeal. \>x< does not disclose information about the person who submitted the complaint.
 
-### Appeal Process
+###### Appeal Process
 
 Users can appeal an Illegal Content Decision if they believe we made an error. They can do this through this form.
 
 To learn more about other redress options in the European Union, please visit [https://help.x.com/rules-and-policies/digital-services-act](https://help.x.com/rules-and-policies/digital-services-act).
 
-### Withholding a post or account in a country
+###### Withholding a post or account in a country
 
 We may withhold access to certain content in a particular country if we receive a valid and properly scoped request from an authorized entity in that country. Read more about [country withheld content](https://help.x.com/rules-and-policies/post-withheld-by-country).
 
-Note
+###### Note
 
 If you are a member of law enforcement or government, please note that the most expeditious way to submit your request is through our Legal Request Submissions site (https://t.co/lr or [https://legalrequests.x.com](https://legalrequests.x.com/forms/landing_disclaimer)). Find more information in our [Guidelines for Law Enforcement](https://help.x.com/rules-and-policies/x-law-enforcement-support).
 
@@ -5807,8 +5484,7 @@ Theme
 
 English
 
-\>x< Platform
--------------
+###### \>x< Platform
 
 *   [\>x<.com](https://x.com/)
 *   [Status](https://docs.x.com/status)
@@ -5819,8 +5495,7 @@ English
 *   [Download the \>x< app](https://x.com/download)
 *   [Try Grok.com](https://grok.com/)
 
-\>x< Corp
----------
+###### \>x< Corp
 
 *   [About the company](https://about.x.com/)
 *   [Company news](https://blog.x.com/)
@@ -5828,8 +5503,7 @@ English
 *   [Jobs and internships](https://careers.x.com/)
 *   [Investors](https://investor.x.com/)
 
-Help
-----
+###### Help
 
 *   [Help Center](https://help.x.com/en/business-and-advertising)
 *   [Using \>x<](https://help.x.com/using-x)
@@ -5837,8 +5511,7 @@ Help
 *   [Rules and policies](https://help.x.com/rules-and-policies)
 *   [Contact us](https://help.x.com/forms)
 
-Developer resources
--------------------
+###### Developer resources
 
 *   [Developer home](https://developer.x.com/)
 *   [Documentation](https://docs.x.com/)
@@ -5847,16 +5520,14 @@ Developer resources
 *   [Engineering blog](https://blog.x.com/engineering)
 *   [Developer terms](https://developer.x.com/en/developer-terms)
 
-Business resources
-------------------
+###### Business resources
 
 *   [Advertise](https://ads.x.com/)
 *   [\>x< for business](https://business.x.com/)
 *   [Resources and guides](https://business.x.com/resources)
 *   [1-833-GET-XADS](tel:+18334389237)
 
-Legal
------
+###### Legal
 
 *   [Cookies](https://help.x.com/rules-and-policies/twitter-cookies)
 *   [Privacy](https://x.com/privacy)
@@ -5900,8 +5571,7 @@ Theme
 
 English
 
-\>x< Platform
--------------
+###### \>x< Platform
 
 *   [\>x<.com](https://x.com/)
 *   [Status](https://docs.x.com/status)
@@ -5912,8 +5582,7 @@ English
 *   [Download the \>x< app](https://x.com/download)
 *   [Try Grok.com](https://grok.com/)
 
-\>x< Corp
----------
+###### \>x< Corp
 
 *   [About the company](https://about.x.com/)
 *   [Company news](https://blog.x.com/)
@@ -5921,8 +5590,7 @@ English
 *   [Jobs and internships](https://careers.x.com/)
 *   [Investors](https://investor.x.com/)
 
-Help
-----
+###### Help
 
 *   [Help Center](https://help.x.com/en/business-and-advertising)
 *   [Using \>x<](https://help.x.com/using-x)
@@ -5930,8 +5598,7 @@ Help
 *   [Rules and policies](https://help.x.com/rules-and-policies)
 *   [Contact us](https://help.x.com/forms)
 
-Developer resources
--------------------
+###### Developer resources
 
 *   [Developer home](https://developer.x.com/)
 *   [Documentation](https://docs.x.com/)
@@ -5940,16 +5607,14 @@ Developer resources
 *   [Engineering blog](https://blog.x.com/engineering)
 *   [Developer terms](https://developer.x.com/en/developer-terms)
 
-Business resources
-------------------
+###### Business resources
 
 *   [Advertise](https://ads.x.com/)
 *   [\>x< for business](https://business.x.com/)
 *   [Resources and guides](https://business.x.com/resources)
 *   [1-833-GET-XADS](tel:+18334389237)
 
-Legal
------
+###### Legal
 
 *   [Cookies](https://help.x.com/rules-and-policies/twitter-cookies)
 *   [Privacy](https://x.com/privacy)
