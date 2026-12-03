@@ -94,7 +94,7 @@ Help
 *   [Safety center](https://www.temu.com/ie/safety-center.html)
 *   [Sitemap](https://www.temu.com/ie/sitemap.html)
 *   [Partner with Temu](https://www.temu.com/ie/partner-with-temu.html)
-*   [Accessibility](https://www.temu.com/ie/common-policy.html)
+*   [Accessibility](https://www.temu.com/ie/bgp_accessibility.html)
 *   [Transparency Center](https://www.temu.com/ie/transparency-center.html)
 
 [Download the Temu App](https://www.temu.com/ie/app.html)
