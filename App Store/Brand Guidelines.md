@@ -632,6 +632,7 @@ The absence of a product or service name or logo from this list does not constit
 | Dashcode® | developer software |
 | Deep Fusion® | camera feature |
 | Digital Crown® | input device |
+| DockKit® | software framework |
 | DVD@CCESS™ | software feature |
 | DVD Studio Pro® | application program |
 | Dynamic Island® | hardware and software feature |
@@ -834,7 +835,7 @@ The absence of a product or service name or logo from this list does not constit
 | Smart Instruments® | application feature |
 | Smart Keyboard® | computer peripheral device |
 | Smart Keyboard Folio® | computer peripheral device |
-| Smart Script™ | software feature |
+| Smart Script® | software feature |
 | Smart Strings® | application feature |
 | Smart Tempo® | application feature |
 | SnapBack™ | application feature |
@@ -1099,6 +1100,6 @@ QUESTIONS
 
 If you have any questions or comments regarding the list, please contact the [Trademark team](https://www.apple.com/legal/contact/#apple-trademark).
 
-This list includes updates as of October 16, 2026.
+This list includes updates as of November 20, 2026.
 
 \*This is a non-exhaustive list of Apple trademarks and service marks in the United States.
