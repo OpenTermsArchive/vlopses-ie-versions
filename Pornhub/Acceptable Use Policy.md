@@ -1,7 +1,7 @@
 Non-Consensual Content Policy
 =============================
 
-**Updated: November 2026**
+**Updated: December 2026**
 
 Consent, as a rule and [value](https://help.pornhub.com/hc/en-us/articles/360041768014-Core-Values), is paramount to the security of our users and integrity of our platform.
 
@@ -69,7 +69,7 @@ We are steadfast in our commitment to protecting the safety of our users. As a c
 
   **24/7 Human Moderation Team**
 
-Our team of moderators and support staff work 24 hours a day, 7 days a week in order to review all uploaded content for violations of our [Terms of Service](https://www.pornhub.com/information/terms), address user concerns, and remove all non-consensual content that we identify or of which we are made aware.
+Our team of moderators and support staff work 24 hours a day, 7 days a week to approve content for publication on our platform if it adheres to our [Terms of Service](https://www.pornhub.com/information/terms). Our moderators also review and remove any content that is not compliant with our [Terms of Service](https://www.pornhub.com/information/terms), which may be identified during the content approval process, live content auditing, or if content is flagged for our review.   
 
   **Community Oversight and Detection**
 
@@ -558,7 +558,7 @@ We work with multiple organizations whose work is dedicated to fighting child se
 Animal Welfare Policy
 =====================
 
-**March 2026**
+**Updated: December 2026**
 
 Pornhub is a content-hosting and sharing platform for consenting adult use and entertainment only. At Pornhub, we denounce the involvement in any way of animals in any abusive and/or sexual context.
 
@@ -597,7 +597,7 @@ We are steadfast in our commitment to protecting the safety of our users. As a u
 
   **24/7 Human Moderation Team**
 
-Our team of moderators and support staff work 24 hours a day, 7 days a week in order to review all uploaded content for violations of our [Terms of Service](https://www.pornhub.com/information/terms), and address user concerns, and remove all content that we identify or which we are made aware of and deem as violating our policies and/or [Terms of Service](https://www.pornhub.com/information/terms). 
+Our team of moderators and support staff work 24 hours a day, 7 days a week to approve content for publication on our platform if it adheres to our [Terms of Service](https://www.pornhub.com/information/terms). Our moderators also review and remove any content that is not compliant with our [Terms of Service](https://www.pornhub.com/information/terms), which may be identified during the content approval process, live content auditing, or if content is flagged for our review.   
 
   **Community Oversight and Detection**
 
@@ -625,6 +625,8 @@ If you believe you have come across content that may otherwise violate our [Term
 Violent Content Policy
 ======================
 
+**Updated: December 2026**
+
 Any content that depicts activity or behavior posing a real threat or likelihood of causing serious physical injury or death to the person(s) featured is strictly prohibited on our platform and constitutes a serious violation of our [Terms of Service](https://www.pornhub.com/information#terms).
 
 It is important to remember that pornography does not always represent sexual interactions and behaviors typical of everyday life, and often depicts diverse fantasies and role-play scenarios by consenting amateurs and professionals. Valid consent and intent are integral for all images and videos uploaded to the site, and therefore context plays a critical role in evaluating whether extreme fantasies violate our [Terms of Service](https://www.pornhub.com/information#terms) or pose a real threat or likelihood of causing serious distress or physical injury to the individuals involved.
@@ -633,7 +635,7 @@ Pornhub aims to offer the adult community an open, safe, and diverse space for a
 
 That being said, we wish to highlight that although fetishes such as BDSM, Hardcore, and Rough Sex are popular categories, the vast majority of this style of content is created and produced by professionals in a safe and secure environment, employing strict [consent](https://help.pornhub.com/hc/en-us/articles/4419871944723) and safety-based protocols, and involving consenting adults. In all cases, be it professional or amateur, we expect all user content to adhere to the Pornhub's [**Core Values**](https://help.pornhub.com/hc/en-us/articles/4419871944723). 
 
-Our [**Sexual Wellness Center**](https://www.pornhub.com/sex/) offers advice from a variety of health care practitioners, sex therapists, and industry experts. To learn more about [**Pornhub’s** **commitment to promoting sexual wellness**](https://help.pornhub.com/hc/en-us/articles/4419883155347)  visit our [**Sexual Wellness Center**](https://www.pornhub.com/sex/). If you are seeking advice on your current sexual activities or are looking to try something new, it is important to do your research and educate yourself on safe practice. _Consider checking out and/or contacting one of the resources listed below in our **additional resources** section._ 
+Our [**Sexual Wellness Center**](https://www.pornhub.com/sex/) offers advice from a variety of health care practitioners, sex therapists, and industry experts. To learn more about [**Pornhub’s** **commitment to promoting sexual wellness**](https://help.pornhub.com/hc/en-us/articles/4419883155347)  visit our [**Sexual Wellness Center**](https://www.pornhub.com/sex/). If you are seeking advice on your current sexual activities or are looking to try something new, it is important to do your research and educate yourself on safe practice. _Consider checking out and/or contacting one of the resources listed below in our **additional resources** section._ 
 
 **Guidelines**
 
@@ -650,9 +652,9 @@ We reiterate that [consent](https://help.pornhub.com/hc/en-us/articles/441987194
 
 **Enforcement**
 
-Context and intent are integral aspects of our moderation protocols when it comes to identifying the aforementioned types of content. Pornhub relies on a dedicated team of human moderators that work around the clock to review and remove all content that violates our [Terms of Service](https://www.pornhub.com/information#terms), including content that depicts extreme violence posing a serious risk to the lives of individuals involved. Amongst a range of cues and criteria, our compliance team monitors for language, intent and context in order to distinguish content that constitutes a credible threat to public or personal safety.
+Context and intent are integral aspects of our moderation protocols when it comes to identifying the aforementioned types of content. Our team of moderators and support staff work 24 hours a day, 7 days a week to approve content for publication on our platform if it adheres to our [Terms of Service](https://www.pornhub.com/information/terms "https://www.pornhub.com/information/terms"). Our moderators also review and remove any content that is not compliant with our [Terms of Service](https://www.pornhub.com/information/terms "https://www.pornhub.com/information/terms"), which may be identified during the content approval process, live content auditing, or if content is flagged for our review. 
 
-  If you come across content on our platform that violates this policy, or content that otherwise violate our [Terms of Service](https://www.pornhub.com/information#terms), please **[report](https://www.pornhub.com/content-removal)** [it to us by completing and submitting our **Content Removal Request Form**](https://www.pornhub.com/content-removal). Once submitted and reviewed by one of our moderators, the content in question will be removed, where appropriate, expeditiously.
+  If you come across content on our platform that violates this policy, or content that otherwise violate our [Terms of Service](https://www.pornhub.com/information#terms), please [**report** it to us by completing and submitting our **Content Removal Request Form**](https://www.pornhub.com/content-removal). Once submitted and reviewed by one of our moderators, the content in question will be removed, where appropriate, expeditiously.
 
 **Consequences for Violating this Policy**
 
@@ -664,85 +666,93 @@ We will immediately remove any content found to violate the present policy. Wher
 
 To learn more about BDSM, you can check out some of the links below which aim to offer accurate information on healthy and consensual BDSM:  
   
+ 
 
 [**BDSM Safety**](https://www.pornhub.com/sex/bdsm-safety/)
 
-**[Center For Sex And Culture](http://www.sexandculture.org/mission)**  
+[**Center For Sex And Culture**](http://www.sexandculture.org/mission)  
 The Center for Sex and Culture is a non-profit educational and advocacy organization based in San Francisco. For decades, the Center has worked to preserve the history of our communities as well as disseminate information about sexuality, sexual health and safer sex.
 
-[**National Domestic Violence Hotline - _Healthy BDSM Relationships Are Possible_**](https://www.thehotline.org/2017/04/06/healthy-bdsm-relationships-possible/)  
+[**National Domestic Violence Hotline -** _**Healthy BDSM Relationships Are Possible**_](https://www.thehotline.org/2017/04/06/healthy-bdsm-relationships-possible/)  
 The Hotline® is the only 24/7 center in the nation that has access to service providers and shelters across the U.S. and envision a world where all relationships are positive, healthy, and free from violence.
 
-**[National Coalition Of Sexual Freedom](https://www.ncsfreedom.org/)**  
+[**National Coalition Of Sexual Freedom**](https://www.ncsfreedom.org/)  
 The NCSF is committed to creating a political, legal and social environment in the US that advances equal rights for consenting adults who engage in alternative sexual and relationship expressions. The NCSF employs a mix of direct services, education, advocacy, and outreach to directly benefit our communities.
 
 [**Sexuality Education Resource Centre Mb (Serc)**](https://serc.mb.ca/) Sexuality Education Resource Centre provides inclusive, non-judgmental education about sexuality. They believe that people have the right to accurate information on all their choices.
 
-**[Woodhull Sexual Freedom Alliance](http://www.woodhullalliance.org/)**  
+[**Woodhull Sexual Freedom Alliance**](http://www.woodhullalliance.org/)  
 The Woodhull Sexual Freedom Alliance (WSFA) works to to advance the recognition of sexual, gender, and family diversity, and believes that sexual freedom is a fundamental human right of all individuals.
-
- 
 
 For more information, support, and referrals, you may wish to:
 
 *   **Call someone you trust to support you**
+    
 
 *   **Call your local law enforcement**
+    
 
 *   **Contact a crisis line or organization dedicated to supporting and informing those in need. Below are just a few organizations:**
+    
 
 **AUSTRALIA:**
 
-**1800 RESPECT**  
+**1800 RESPECT**   
   [https://www.1800respect.org.au/](http://www.1800respect.org.au/)   
   Call 1800 737 732
 
 **CANADA:**
 
-**ASSAULTED WOMEN'S HELPLINE**  
+**ASSAULTED WOMEN'S HELPLINE**   
   [http://www.awhl.org/home](http://www.awhl.org/home)   
   1-866-863-0511 or TTY 1-866-863-7868
 
-**FEM'AIDE (Ligne de soutien pour femmes violentées)**  
+**FEM'AIDE (Ligne de soutien pour femmes violentées)**   
   [https://www.femaide.ca/](http://www.femaide.ca/)   
   1.877.336.2433 or 1.866.860.7082 (ATS)
 
 **EUROPE:**
 
-**HELPLINE DIRECTORY**
+**HELPLINE DIRECTORY** 
 
   [https://ec.europa.eu/justice/saynostopvaw/helpline.html](https://ec.europa.eu/justice/saynostopvaw/helpline.html)  
 This directory provides table of the national women’s helplines available in 46 European countries. If there is no national helpline, a regional or general helpline is listed (these countries are marked with a \*).
 
 **NEW ZEALAND:**
 
-WOMEN'S REFUGE CRISIS LINE  
+WOMEN'S REFUGE CRISIS LINE   
   [https://www.womensrefuge.org.nz/](http://www.womensrefuge.org.nz/)   
-  0800 REFUGE or 0800 733 843
+  0800 REFUGE or 0800 733 843  
+  
+  
+ 
 
 **PHILIPPINES:**  
   
+ 
 
-**WOMEN'S LEGAL AND HUMAN RIGHTS BUREAU**  
+**WOMEN'S LEGAL AND HUMAN RIGHTS BUREAU**   
   [https://wlbonline.org/wlb-atj/](https://wlbonline.org/wlb-atj/)   
+  
+  
 **UK:**
 
-**NATIONAL DOMESTIC VIOLENCE HELPLINE**  
+**NATIONAL DOMESTIC VIOLENCE HELPLINE**   
   [https://www.nationaldahelpline.org.uk/](https://www.nationaldahelpline.org.uk/)   
   0808 2000 247
 
 **UKRAINE:**
 
-**LA STRADA**  
+**LA STRADA**   
   [http://lastradainternational.org.ua/](http://lastradainternational.org.ua/) 
 
 **USA:**
 
-**NATIONAL DOMESTIC VIOLENCE HOTLINE**   
+**NATIONAL DOMESTIC VIOLENCE HOTLINE**    
   [https://www.thehotline.org](https://www.thehotline.or/)   
   1-800-787-3224 (TTY)
 
-**RAINN (Rape, Abuse & Incest National Network)**  
+**RAINN (Rape, Abuse & Incest National Network)**   
    [https://www.rainn.org/](https://www.rainn.org/)   
   800.656.HOPE (4673)
 
