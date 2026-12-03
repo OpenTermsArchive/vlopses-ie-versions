@@ -1778,13 +1778,13 @@ Related Resources:
 
 ### Downloads
 
-*   [Platform Rules - Version 13](https://assets.ctfassets.net/6h1o1uyhbb7c/3sq3siB6Ppa9n81ID3LxHe/5ee4a27cc0ead7c08fd8127d840d305c/Platform_Rules_-_Version_13.pdf)
+*   [Platform Rules version 13](https://assets.ctfassets.net/6h1o1uyhbb7c/3sq3siB6Ppa9n81ID3LxHe/5ee4a27cc0ead7c08fd8127d840d305c/Platform_Rules_-_Version_13.pdf)
 
 Updated June 15, 2026
 
 ### Downloads
 
-*   [Platform Rules - Version 13](https://assets.ctfassets.net/6h1o1uyhbb7c/3sq3siB6Ppa9n81ID3LxHe/5ee4a27cc0ead7c08fd8127d840d305c/Platform_Rules_-_Version_13.pdf)
+*   [Platform Rules version 13](https://assets.ctfassets.net/6h1o1uyhbb7c/3sq3siB6Ppa9n81ID3LxHe/5ee4a27cc0ead7c08fd8127d840d305c/Platform_Rules_-_Version_13.pdf)
 
 * * *
 
