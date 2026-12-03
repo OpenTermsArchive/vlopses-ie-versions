@@ -728,7 +728,7 @@ If you believe your access to Business Profile Services has been restricted, sus
 
 Questions or complaints
 
-If you have any questions or complaints regarding Google Business Profile, you can go to our [Help Center](https://support.google.com/business/#topic=4596754) or you can [contact us](https://support.google.com/business/gethelp). If you believe that your access to Google Business Profile has been suspended or terminated in error, you can [appeal](https://support.google.com/business/answer/4569145).
+If you have any questions or complaints regarding Google Business Profile, you can go to our [Help Center](https://support.google.com/business/#topic=4596754) or you can [contact us](https://support.google.com/business/gethelp?cse=product). If you believe that your access to Google Business Profile has been suspended or terminated in error, you can [appeal](https://support.google.com/business/answer/4569145).
 
 Settle disputes
 
