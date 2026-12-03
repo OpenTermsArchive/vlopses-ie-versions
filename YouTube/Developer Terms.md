@@ -1034,33 +1034,33 @@ The following sections define the Subject API Services. For completeness, these 
 
 ### YouTube Data API, v3
 
-*   [Documentation](https://developers.google.com/youtube/v3)
+*   [Documentation](https://developers.google.com/youtube/data)
     
 *   Exemptions
     
     *   The following `channel` resource properties:
         
-    *   [`brandingSettings.channel.profileColor`](https://developers.google.com/youtube/v3/docs/channels#brandingSettings.channel.profileColor)
+    *   [`brandingSettings.channel.profileColor`](https://developers.google.com/youtube/data/reference/rest/v3/channels#brandingSettings.channel)
         
-    *   [`brandingSettings.hints`](https://developers.google.com/youtube/v3/docs/channels#brandingSettings.hints)
+    *   [`brandingSettings.hints`](https://developers.google.com/youtube/data/reference/rest/v3/channels#brandingSettings.hints%5B%5D)
         
-    *   [`brandingSettings.image.watchIconImageUrl`](https://developers.google.com/youtube/v3/docs/channels#brandingSettings.image.watchIconImageUrl)
+    *   [`brandingSettings.image.watchIconImageUrl`](https://developers.google.com/youtube/data/reference/rest/v3/channels#brandingSettings.image.watchIconImageUrl)
         
-    *   [`brandingSettings.watch`](https://developers.google.com/youtube/v3/docs/channels#brandingSettings.watch)
+    *   [`brandingSettings.watch`](https://developers.google.com/youtube/data/reference/rest/v3/channels#brandingSettings.watch)
         
-    *   [`contentDetails.relatedPlaylists`](https://developers.google.com/youtube/v3/docs/channels#contentDetails.relatedPlaylists)
+    *   [`contentDetails.relatedPlaylists`](https://developers.google.com/youtube/data/reference/rest/v3/channels#contentDetails.relatedPlaylists)
         
-    *   [`contentOwnerDetails`](https://developers.google.com/youtube/v3/docs/channels#contentOwnerDetails)
+    *   [`contentOwnerDetails`](https://developers.google.com/youtube/data/reference/rest/v3/channels#contentOwnerDetails)
         
-    *   [`invideoPromotion`](https://developers.google.com/youtube/v3/docs/channels#invideoPromotion)
+    *   [`invideoPromotion`](https://developers.google.com/youtube/data/reference/rest/v3/channels)
         
-    *   [`statistics.commentCount`](https://developers.google.com/youtube/v3/docs/channels#statistics.commentCount)
+    *   [`statistics.commentCount`](https://developers.google.com/youtube/data/reference/rest/v3/channels#statistics.commentCount)
         
-    *   The [`guideCategory`](https://developers.google.com/youtube/v3/docs/guideCategories) resource and its methods.
+    *   The [`guideCategory`](https://developers.google.com/youtube/data/reference/rest) resource and its methods.
         
-    *   The `search.list` method's [`safeSearch`](https://developers.google.com/youtube/v3/docs/search/list#safeSearch) parameter and its values.
+    *   The `search.list` method's [`safeSearch`](https://developers.google.com/youtube/data/reference/rest/v3/search/list#safeSearch) parameter and its values.
         
-    *   The `video` resource's [`status.publishAt`](https://developers.google.com/youtube/v3/docs/videos#status.publishAt) property.
+    *   The `video` resource's [`status.publishAt`](https://developers.google.com/youtube/data/reference/rest/v3/videos#Video.FIELDS.status) property.
         
 
 ### YouTube IFrame Player API
@@ -1094,7 +1094,7 @@ The following API services are fully deprecated. They were subject to the deprec
 
 *   [Deprecation announcement](http://youtube-eng.blogspot.com/2014/03/committing-to-youtube-data-api-v3_4.html) (March 4, 2014)
 *   [Documentation](https://developers.google.com/youtube/2.0/developers_guide_protocol)
-*   Migration path: [YouTube Data API, v3](https://developers.google.com/youtube/v3/getting-started)
+*   Migration path: [YouTube Data API, v3](https://developers.google.com/youtube/data/getting-started)
 
 ### YouTube Flash Player API
 
@@ -1159,7 +1159,7 @@ To clarify these processes and better meet the needs of developers using our API
 
 Each new form will inform us of your intended usage of YouTube's API and enable us to better assist you.
 
-More details are available in our new API Compliance Audits [guide](https://developers.google.com/youtube/v3/guides/quota_and_compliance_audits).
+More details are available in our new API Compliance Audits [guide](https://developers.google.com/youtube/data/guides/quota_and_compliance_audits).
 
 ### October 15, 2020
 
@@ -1168,7 +1168,7 @@ Two new sections have been added to the [Developer Policies](https://developers.
 *   The new [Section III.E.4.i](https://developers.google.com/youtube/terms/developer-policies#III-E-4-i) provides additional information about the data collected and sent using the YouTube embedded player. You are responsible for any user data you send to us using any YouTube embedded player before the user has interacted with the player to indicate playback intent. You can limit the data shared with YouTube before a user interacts with the player by setting Autoplay to false.
 *   The new [Section III.E.4.j](https://developers.google.com/youtube/terms/developer-policies#III-E-4-j) relates to checking the Made for Kids (MFK) status of content before embedding it on your sites and apps. You are responsible for knowing when videos that you embed on your API Client are made for kids and treating data collected from the embedded player accordingly. As such, you must check the status of content using YouTube Data API Service before embedding it on your API Client using any YouTube embedded players.
 
-The new [Finding the MadeForKids status of a video](https://developers.google.com/youtube/v3/guides/made_for_kids_status) guide explains how to look up the MFK status of a video using the [YouTube Data API Service](https://developers.google.com/youtube/v3/getting-started).
+The new [Finding the MadeForKids status of a video](https://developers.google.com/youtube/data/guides/made_for_kids_status) guide explains how to look up the MFK status of a video using the [YouTube Data API Service](https://developers.google.com/youtube/data/getting-started).
 
 In conjunction with these changes, a reminder has been added to the [Embedded Player Parameter documentation](https://developers.google.com/youtube/player_parameters) to explain that if you enable Autoplay, playback will occur without any user interaction with the player; playback data collection and sharing will therefore occur upon page load.
 
