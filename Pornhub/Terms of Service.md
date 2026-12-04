@@ -743,7 +743,7 @@ Arbitration Agreement & Waiver of Certain Rights (EU)
 
 This section shall only apply to Users located in the European Union.
 
-We cooperate with out-of-court dispute settlement bodies (**“Dispute Settlement Bodies”**) that have been certified in accordance with Art. 21(3) of the DSA. The European Commission publishes a list of these bodies.
+We cooperate with out-of-court dispute settlement bodies (**“Dispute Settlement Bodies”**) that have been certified in accordance with Art. 21(3) of the DSA. [The European Commission publishes a list of these bodies](https://digital-strategy.ec.europa.eu/en/policies/dsa-out-court-dispute-settlement).
 
 If you have your place of establishment or are located in the European Union, you have the right to select a Dispute Settlement Body to assist in resolving disputes relating to decisions previously taken by us regarding Content uploaded by you, or notices you submitted to us. This includes cases in which complaints have remained unresolved by our internal complaint-handling system, as described in section “Complaint Handling Procedure”.
 
