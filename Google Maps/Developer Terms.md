@@ -253,7 +253,7 @@ B. CORE SERVICE TERMS
 
 10.2.1 to the prohibition on using Google Maps Content to create content, Customer may use Maps Experience Agent Tools to ground a LLM to generate and display Grounded Output to End Users if (i) Customer complies with the Generative AI Prohibited Use Policy described at [https://policies.google.com/terms/generative-ai/use-policy](https://policies.google.com/terms/generative-ai/use-policy) and (ii) Customer includes associated Google Maps source links with the Grounded Output;
 
-10.2.2 to the prohibition on caching or storing Google Maps Content, Customer may cache Grounded Output: (1) for up to thirty (30) consecutive days for the purpose of evaluating and optimizing the performance or display of the Grounded Output for the Customer Application or (2) in the chat history of an End User of the Customer Application for up to two (2) years for the purpose of allowing that End.
+10.2.2 to the prohibition on caching or storing Google Maps Content, Customer may cache Grounded Output: (1) for up to thirty (30) consecutive days for the purpose of evaluating and optimizing the performance or display of the Grounded Output for the Customer Application or (2) in the chat history of an End User of the Customer Application for up to two (2) years for the purpose of allowing that End User to view their chat history or to maintain prior conversation context for that End User within the Customer Application.
 
 10.3 _Additional Restrictions_. In addition to the license restrictions in the Agreement, Customer will not, and will not permit its End Users or third-parties to, do any of the following:
 
