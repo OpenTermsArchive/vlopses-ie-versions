@@ -19,6 +19,7 @@ For any inquiries, requests, or complaints related to the Digital Services Act (
 *   **DSA Compliance Officer:** [dsacomplianceofficer@pornhub.com](mailto:dsacomplianceofficer@pornhub.com) (This email address must not be used to report illegal content under the DSA. For DSA content reporting, please use our [Content Removal Form](https://www.pornhub.com/content-removal)).
 *   [**Webform**](https://www.pornhub.com/support) (This webform must not be used to report illegal content under the DSA. For DSA content reporting, please use our [Content Removal Form](https://www.pornhub.com/content-removal)).
 *   **Mailing Address:** Aylo Freesites Ltd, Block 1, 195-197 Old Nicosia-Limassol Road, Dali Industrial Zone, 2540, Nicosia, Cyprus (This mailing address must not be used to report illegal content under the DSA. For DSA content reporting, please use our [Content Removal Form](https://www.pornhub.com/content-removal)).
+*   **Out-of-court Dispute Settlement (ODS) for EU users only:** If you disagree with a decision regarding your content or account, you may appeal by replying to the original support ticket. If you are located in the EU, you may also refer eligible content moderation disputes to a certified out-of-court dispute settlement body under Article 21(3) of the DSA. See the [European Commission's list of certified bodies](https://digital-strategy.ec.europa.eu/en/policies/dsa-out-court-dispute-settlement). You retain the right to redress before the competent national courts, as provided by applicable law.
 
 ### **Other Contact Channels**
 
