@@ -6,7 +6,7 @@
 Trademark policy
 ================
 
-\>x< protects intellectual property rights on the platform. Using another's trademark in a way that may mislead people about affiliation violates this policy.
+‎\>x<‎ protects intellectual property rights on the platform. Using another's trademark in a way that may mislead people about affiliation violates this policy.
 
 Table of contents
 
@@ -32,14 +32,14 @@ Using another’s trademark in a way that may mislead or confuse people about yo
 
 ##### What is not a violation of this policy?
 
-Referencing another’s trademark is not automatically a violation of \>x<'s trademark policy. Examples of non-violations include:
+Referencing another’s trademark is not automatically a violation of ‎\>x<‎'s trademark policy. Examples of non-violations include:
 
 *   using a trademark in a way that is outside the scope of the trademark registration e.g., in a different territory, or a different class of goods or services than that identified in the registration; and
 *   using a trademark in a nominative or other fair use manner. For more information, see our [Misleading and deceptive identities policy](https://help.x.com/en/rules-and-policies/authenticity).[](https://help.x.com/en/rules-and-policies/authenticity)
 
 ##### Who can report violations of this policy?
 
-\>x< only investigates requests that are submitted by the trademark holder or their authorized representative e.g., a legal representative or other representative for a brand.
+‎\>x<‎ only investigates requests that are submitted by the trademark holder or their authorized representative e.g., a legal representative or other representative for a brand.
 
 ##### How can I report violations of this policy?
 
@@ -67,7 +67,7 @@ Share this Article
 *   [What happens if you violate this policy?](#what-happens-if-you-violate-this-policy)
 *   [Additional resources](#additional-resources)
 
-© 2026 \>x< Corp.
+© 2026 ‎\>x<‎ Corp.
 
 Your privacy choices
 
@@ -75,18 +75,18 @@ Theme
 
 English
 
-###### \>x< Platform
+###### ‎\>x<‎ Platform
 
-*   [\>x<.com](https://x.com/)
+*   [‎\>x<‎.com](https://x.com/)
 *   [Status](https://docs.x.com/status)
 *   [Accessibility](https://help.x.com/resources/accessibility)
 *   [Embed a post](https://publish.x.com/)
 *   [Privacy center](https://privacy.x.com/)
 *   [Transparency center](https://transparency.x.com/)
-*   [Download the \>x< app](https://x.com/download)
+*   [Download the ‎\>x<‎ app](https://x.com/download)
 *   [Try Grok.com](https://grok.com/)
 
-###### \>x< Corp
+###### ‎\>x<‎ Corp
 
 *   [About the company](https://about.x.com/)
 *   [Company news](https://blog.x.com/)
@@ -97,7 +97,7 @@ English
 ###### Help
 
 *   [Help Center](https://help.x.com/en/business-and-advertising)
-*   [Using \>x<](https://help.x.com/using-x)
+*   [Using ‎\>x<‎](https://help.x.com/using-x)
 *   [Managing your account](https://help.x.com/managing-your-account)
 *   [Rules and policies](https://help.x.com/rules-and-policies)
 *   [Contact us](https://help.x.com/forms)
@@ -114,7 +114,7 @@ English
 ###### Business resources
 
 *   [Advertise](https://ads.x.com/)
-*   [\>x< for business](https://business.x.com/)
+*   [‎\>x<‎ for business](https://business.x.com/)
 *   [Resources and guides](https://business.x.com/resources)
 *   [1-833-GET-XADS](tel:+18334389237)
 
