@@ -158,7 +158,7 @@ Product listings shown by ChatGPT may include prices, which we receive from thir
 
 Prices shown in ChatGPT’s initial response typically reflect the price from the first merchant listed, which may not be the lowest available price. ChatGPT works to highlight the lowest priced option it is aware of in the product detail page and merchant rankings. When more than one merchant offers the product, that option may have a “Best price” label.
 
-When merchants update their pricing or shipping terms, there may be some delay before it is reflected in the information you see. We are actively working on faster methods to update this information. If you spot an error, please let us know by submitting feedback (instructions below).
+When merchants update their pricing or shipping terms, there may be some delay before it is reflected in the information you see. We are actively working on faster methods to update this information.
 
 Check details before you buy
 ----------------------------
@@ -181,7 +181,7 @@ For merchants on Shopify, product data is already integrated into ChatGPT throug
   
 Merchants interested in providing a direct product feed to OpenAI to ensure ChatGPT always reflects the most up-to-date information about its products can read the [Product Feed documentation](https://developers.openai.com/commerce/specs) on our developer site and [apply for direct feeds access](https://chatgpt.com/merchants/).
 
-Provide feedback
+Report a product
 ================
 
-We’re continuously working to improve product results and welcome your feedback. You can share your thoughts by selecting the thumbs-up or thumbs-down icon in the product, by reporting any products that have incorrect information or violate our policies by using the menu in the product, or by filling out [the content reporting form](https://openai.com/form/report-content/).
+If you believe a product violates our policies, report it from the product menu or use [the content reporting form](https://openai.com/form/report-content/).
