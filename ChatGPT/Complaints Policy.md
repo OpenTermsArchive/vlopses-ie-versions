@@ -142,7 +142,7 @@ You can report a ChatGPT conversation directly from the message in question on b
     
 3.  Select “Safety or Legal concern”.
     
-4.  Follow the prompts to submit your feedback.
+4.  Follow the prompts to submit your report.
     
 
 Shared links
@@ -171,7 +171,7 @@ iOS (App)
     
 2.  Tap Report.
     
-3.  Follow the prompts to submit your feedback.
+3.  Follow the prompts to submit your report.
     
 
 Android (App)
@@ -241,7 +241,7 @@ iOS (App)
     
 3.  Tap Report.
     
-4.  Follow the prompts to submit your feedback.
+4.  Follow the prompts to submit your report.
     
 
 Android (App)
@@ -253,7 +253,7 @@ Android (App)
     
 3.  Tap Report.
     
-4.  Follow the prompts to submit your feedback.
+4.  Follow the prompts to submit your report.
     
 
 _(Note: if you’ve already started a conversation with the GPT, you’ll click ‘Report’ then ‘GPT’ to report the GPT as a whole and not your specific conversation)_
@@ -291,7 +291,7 @@ To report an ad in ChatGPT:
 ChatGPT Sites
 =============
 
-ChatGPT Sites do not currently have an in-product reporting option. To report a Site, use the [Report Contact Form](https://openai.com/form/report-content/).
+ChatGPT Sites do not currently have an in-product reporting option. To report a Site, use the [Report Content Form](https://openai.com/form/report-content/).
 
 OpenAI Forums
 =============
