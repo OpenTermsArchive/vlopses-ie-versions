@@ -6,31 +6,31 @@
 Copyright policy
 ================
 
-\>x< is committed to respecting copyright. This article explains how \>x< responds to copyright complaints under the Digital Millennium Copyright Act and the procedures for reporting infringement and submitting counter-notices.
+‎\>x<‎ is committed to respecting copyright. This article explains how ‎\>x<‎ responds to copyright complaints under the Digital Millennium Copyright Act and the procedures for reporting infringement and submitting counter-notices.
 
 Table of contents
 
-*   [My content was removed from \>x<](#my-content-was-removed-from-x)
+*   [My content was removed from ‎\>x<‎](#my-content-was-removed-from-x)
 
 *   ###### What types of copyright complaints does >x< respond to?
     
-    \>x< responds to copyright complaints submitted under the Digital Millennium Copyright Act (“DMCA”) or other applicable copyright notice-and-takedown laws. For example, Section 512 of the DMCA outlines the statutory requirements necessary for formally reporting copyright infringement, as well as providing instructions on how an affected party can appeal a removal by submitting a compliant counter-notice. Similar requirements are provided under various notice-and-takedown laws.
+    ‎\>x<‎ responds to copyright complaints submitted under the Digital Millennium Copyright Act (“DMCA”) or other applicable copyright notice-and-takedown laws. For example, Section 512 of the DMCA outlines the statutory requirements necessary for formally reporting copyright infringement, as well as providing instructions on how an affected party can appeal a removal by submitting a compliant counter-notice. Similar requirements are provided under various notice-and-takedown laws.
     
-    \>x< will respond to reports of alleged copyright infringement, such as allegations concerning the unauthorized use of a copyrighted image as a profile or header photo, allegations concerning the unauthorized use of a copyrighted video or image uploaded through our media hosting services, or posts containing links to allegedly infringing materials. Note that not all unauthorized uses of copyrighted materials are infringements (see our [fair use](https://help.x.com/en/rules-and-policies/fair-use-policy.html) article for more information).
+    ‎\>x<‎ will respond to reports of alleged copyright infringement, such as allegations concerning the unauthorized use of a copyrighted image as a profile or header photo, allegations concerning the unauthorized use of a copyrighted video or image uploaded through our media hosting services, or posts containing links to allegedly infringing materials. Note that not all unauthorized uses of copyrighted materials are infringements (see our [fair use](https://help.x.com/en/rules-and-policies/fair-use-policy.html) article for more information).
     
     If you are concerned about the use of your brand or entity’s name, please review [Twitter’s trademark policy](https://help.x.com/en/rules-and-policies/x-trademark-policy). If you are concerned about a parody, newsfeed, commentary, or fan account, please see the relevant policy [here](https://help.x.com/en/rules-and-policies/parody-account-policy.html). These are generally not copyright issues.
     
 *   ###### Am I a copyright holder? How do I know?
     
-    If you are unsure whether you hold rights to a particular work, please consult an attorney or another adviser as \>x< cannot provide legal advice. There are plenty of resources to learn more about copyright law including [http://copyright.gov](http://copyright.gov/), [https://digital-strategy.ec.europa.eu/en/policies/copyright-legislation](https://digital-strategy.ec.europa.eu/en/policies/copyright-legislation), and [http://www.eff.org/issues/bloggers/legal/liability/IP](http://www.eff.org/issues/bloggers/legal/liability/IP), just to name a few.
+    If you are unsure whether you hold rights to a particular work, please consult an attorney or another adviser as ‎\>x<‎ cannot provide legal advice. There are plenty of resources to learn more about copyright law including [http://copyright.gov](http://copyright.gov/), [https://digital-strategy.ec.europa.eu/en/policies/copyright-legislation](https://digital-strategy.ec.europa.eu/en/policies/copyright-legislation), and [http://www.eff.org/issues/bloggers/legal/liability/IP](http://www.eff.org/issues/bloggers/legal/liability/IP), just to name a few.
     
 *   ###### What to consider before submitting a copyright complaint
     
     Before submitting a copyright complaint to us, please consider whether or not the use could be considered [fair use](https://help.x.com/en/rules-and-policies/fair-use-policy.html).
     
-    If you have considered fair use, and you still wish to continue with a copyright complaint, you may want to first reach out to the user in question to see if you can resolve the matter directly with the user. You can reply to the user’s post or send the user a Direct Message and ask for them to remove your copyrighted content without having to contact \>x<.
+    If you have considered fair use, and you still wish to continue with a copyright complaint, you may want to first reach out to the user in question to see if you can resolve the matter directly with the user. You can reply to the user’s post or send the user a Direct Message and ask for them to remove your copyrighted content without having to contact ‎\>x<‎.
     
-    Prior to submitting a formal complaint with \>x<, please be aware that under 17 U.S.C. § 512(f) or other applicable laws, you may be liable for any damages, including costs and attorneys’ fees incurred by us or our users, if you knowingly materially misrepresent that material or activity is infringing. If you are unsure whether the material you are reporting is in fact infringing, you may wish to contact an attorney before filing a notification with us.
+    Prior to submitting a formal complaint with ‎\>x<‎, please be aware that under 17 U.S.C. § 512(f) or other applicable laws, you may be liable for any damages, including costs and attorneys’ fees incurred by us or our users, if you knowingly materially misrepresent that material or activity is infringing. If you are unsure whether the material you are reporting is in fact infringing, you may wish to contact an attorney before filing a notification with us.
     
     Note: In general, the photographer and NOT the subject of a photograph is the actual rights holder of the resulting photograph. If you’re unsure whether or not you own the copyrights to a work, or if you’re infringing upon someone else’s work, please consult an attorney or another advisor.
     
@@ -40,16 +40,16 @@ Table of contents
     
     1.  A physical or electronic signature (typing your full name will suffice) of the copyright owner or a person authorized to act on their behalf;
     2.  Identification of the copyrighted work claimed to have been infringed (e.g., a link to your original work or clear description of the materials allegedly being infringed upon);
-    3.  Identification of the infringing material and information reasonably sufficient to permit \>x< to locate the material on our website or services;
+    3.  Identification of the infringing material and information reasonably sufficient to permit ‎\>x<‎ to locate the material on our website or services;
     4.  Your contact information, including your address, telephone number, and an email address;
     5.  A statement that you have a good faith belief that the use of the material in the manner asserted is not authorized by the copyright owner, its agent, or the law; and
     6.  A statement that the information in the complaint is accurate, and, under penalty of perjury, that you are authorized to act on behalf of the copyright owner.
     
-    If you are reporting the content of a post, please give us a [direct link](https://help.x.com/en/using-x/post-and-moment-url) to that post. Or please specify if the alleged infringement is in the header, avatar, etc. A LINK TO A PROFILE PAGE IS INSUFFICIENT FOR \>x< TO IDENTIFY INFRINGING MATERIALS.
+    If you are reporting the content of a post, please give us a [direct link](https://help.x.com/en/using-x/post-and-moment-url) to that post. Or please specify if the alleged infringement is in the header, avatar, etc. A LINK TO A PROFILE PAGE IS INSUFFICIENT FOR ‎\>x<‎ TO IDENTIFY INFRINGING MATERIALS.
     
 *   ###### How do I file a copyright complaint?
     
-    You can report alleged copyright infringement by visiting \>x< Help Center and [filing a copyright complaint](https://help.x.com/forms/ipi). If you are logged in to x.com, you can visit the \>x< Help Center directly from your \>x< account by clicking the ‘Help’ link located in the sidebar.
+    You can report alleged copyright infringement by visiting ‎\>x<‎ Help Center and [filing a copyright complaint](https://help.x.com/forms/ipi). If you are logged in to x.com, you can visit the ‎\>x<‎ Help Center directly from your ‎\>x<‎ account by clicking the ‘Help’ link located in the sidebar.
     
     Filing a copyright complaint is the start of a pre-defined legal process. Your complaint will be reviewed for accuracy, validity, and completeness. If your complaint has satisfied these requirements, we will take action on your request - which includes forwarding a full copy of your notice (including your name, address, phone and email address) to the user(s) who posted the allegedly infringing material in question.
     
@@ -71,7 +71,7 @@ Table of contents
     
 *   ###### What happens next?
     
-    \>x<'s response to copyright complaints may include the removal or restriction of access to allegedly infringing material. If we remove or restrict access to user content in response to a copyright complaint, \>x< will make a good faith effort to contact the affected account holder with information concerning the removal or restriction of access, including a full copy of the complaint, along with instructions for filing a counter-notice.
+    ‎\>x<‎'s response to copyright complaints may include the removal or restriction of access to allegedly infringing material. If we remove or restrict access to user content in response to a copyright complaint, ‎\>x<‎ will make a good faith effort to contact the affected account holder with information concerning the removal or restriction of access, including a full copy of the complaint, along with instructions for filing a counter-notice.
     
     If you’ve not yet received a copy of the copyright complaint regarding the content removed from your account, please respond to the support ticket we sent you.
     
@@ -82,17 +82,17 @@ Table of contents
 
 ![](/api/unoptimized-image/sanity/f6c3c5d0c4344e1ea0408e9cfe5ca58add673241-356x359.svg)![](/api/unoptimized-image/sanity/3e43d33e97e0ac44d6e8c0db84301298e3b5d5a6-356x359.svg)
 
-##### My content was removed from \>x<
+##### My content was removed from ‎\>x<‎
 
 *   ###### Why did I receive a copyright complaint?
     
-    If you receive a copyright complaint, it means that access to the content described in the complaint has been restricted. Please take the time to read through our correspondence to you, which includes information on the complaint we received as well as instructions on how to file a counter-notice. Please ensure that you are monitoring the email address associated with your \>x< account.
+    If you receive a copyright complaint, it means that access to the content described in the complaint has been restricted. Please take the time to read through our correspondence to you, which includes information on the complaint we received as well as instructions on how to file a counter-notice. Please ensure that you are monitoring the email address associated with your ‎\>x<‎ account.
     
     Tip: Removing the material reported in a copyright complaint will not resolve that complaint
     
 *   ###### What if I want to contest the takedown?
     
-    If you believe that the materials reported in the copyright complaints were misidentified or removed in error, you may send us an [appeal](https://help.x.com/en/forms/account-access/appeals) and [counter-notification(s)](https://help.x.com/en/forms/ipi/dmca-counternotice.html) through our Help Center. A counter-notice is a request for \>x< to reinstate the removed material, and it has legal consequences. Alternatively, you may be able to seek a retraction of the copyright complaint from the reporter.
+    If you believe that the materials reported in the copyright complaints were misidentified or removed in error, you may send us an [appeal](https://help.x.com/en/forms/account-access/appeals) and [counter-notification(s)](https://help.x.com/en/forms/ipi/dmca-counternotice.html) through our Help Center. A counter-notice is a request for ‎\>x<‎ to reinstate the removed material, and it has legal consequences. Alternatively, you may be able to seek a retraction of the copyright complaint from the reporter.
     
 *   ###### How do I seek a retraction?
     
@@ -100,7 +100,7 @@ Table of contents
     
 *   ###### When should I file a counter-notice?
     
-    A counter-notice is a request for \>x< to reinstate the removed material, and is the start of a legal process that has legal consequences. For example, submitting a counter notice indicates that you consent to the jurisdiction of a U.S. Federal court and that you consent to the disclosure of your personal information to the reporter. Please see below for the full requirements.
+    A counter-notice is a request for ‎\>x<‎ to reinstate the removed material, and is the start of a legal process that has legal consequences. For example, submitting a counter notice indicates that you consent to the jurisdiction of a U.S. Federal court and that you consent to the disclosure of your personal information to the reporter. Please see below for the full requirements.
     
     Tip: Re-posting material removed in response to a copyright complaint may result in permanent account suspension. If you believe the content was removed in error, please file a counter-notice rather than re-posting the material.
     
@@ -109,7 +109,7 @@ Table of contents
     To submit a counter-notice, you will need to provide us with the following information:
     
     1.  A physical or electronic signature (typing your full name will suffice);
-    2.  Your full name, address (including country), telephone number, and for verification purposes, your \>x< username and associated email;
+    2.  Your full name, address (including country), telephone number, and for verification purposes, your ‎\>x<‎ username and associated email;
     3.  Identification of the material that has been removed or to which access has been disabled, and the location at which the material appeared before that removal or disabling (the description from the copyright notice will suffice);
     4.  A statement under penalty of perjury that you have a good faith belief that the material was removed or disabled as a result of mistake or misidentification of the material to be removed or disabled; and
     5.  One of the following jurisdictional consent statements:
@@ -122,7 +122,7 @@ Table of contents
     
     (If your address is outside of the United States)
     
-    "I consent to any judicial district in which \>x< may be found, and I’ll accept service of process from the person who provided notice under 17 U.S.C. 512 (c)(1)(C) or an agent of such person."
+    "I consent to any judicial district in which ‎\>x<‎ may be found, and I’ll accept service of process from the person who provided notice under 17 U.S.C. 512 (c)(1)(C) or an agent of such person."
     
     To submit a counter-notice, please provide all of the above information using our web form, located [here](https://help.x.com/forms/ipi/dmca-counternotice.html).
     
@@ -140,16 +140,16 @@ Table of contents
     
 *   ###### What happens if my account receives one or more copyright complaints?
     
-    If multiple copyright complaints are received about an account, or other evidence suggests a pattern of repeat infringement, \>x< may suspend that account in accordance with our Repeat Infringer Policy. Our Repeat Infringer Policy takes valid retractions and counter-notices into account. Users suspended under that policy may file a suspension appeal using [this form](https://help.x.com/forms/general?subtopic=suspended).
+    If multiple copyright complaints are received about an account, or other evidence suggests a pattern of repeat infringement, ‎\>x<‎ may suspend that account in accordance with our Repeat Infringer Policy. Our Repeat Infringer Policy takes valid retractions and counter-notices into account. Users suspended under that policy may file a suspension appeal using [this form](https://help.x.com/forms/general?subtopic=suspended).
     
     Additionally, re-posting material that was already removed in response to a copyright complaint, indicating where to access copyrighted material on third party websites, or certain other actions that demonstrate your account is intended solely or primarily to infringe the copyrighted material of others may result in permanent account suspension. If you are suspended on this basis, you may file an appeal using [this form](https://help.x.com/forms/general?subtopic=suspended). Please be aware that appealing a suspension does not guarantee your account will be reinstated.
     
 
 Share this Article
 
-*   [My content was removed from \>x<](#my-content-was-removed-from-x)
+*   [My content was removed from ‎\>x<‎](#my-content-was-removed-from-x)
 
-© 2026 \>x< Corp.
+© 2026 ‎\>x<‎ Corp.
 
 Your privacy choices
 
@@ -157,18 +157,18 @@ Theme
 
 English
 
-###### \>x< Platform
+###### ‎\>x<‎ Platform
 
-*   [\>x<.com](https://x.com/)
+*   [‎\>x<‎.com](https://x.com/)
 *   [Status](https://docs.x.com/status)
 *   [Accessibility](https://help.x.com/resources/accessibility)
 *   [Embed a post](https://publish.x.com/)
 *   [Privacy center](https://privacy.x.com/)
 *   [Transparency center](https://transparency.x.com/)
-*   [Download the \>x< app](https://x.com/download)
+*   [Download the ‎\>x<‎ app](https://x.com/download)
 *   [Try Grok.com](https://grok.com/)
 
-###### \>x< Corp
+###### ‎\>x<‎ Corp
 
 *   [About the company](https://about.x.com/)
 *   [Company news](https://blog.x.com/)
@@ -179,7 +179,7 @@ English
 ###### Help
 
 *   [Help Center](https://help.x.com/en/business-and-advertising)
-*   [Using \>x<](https://help.x.com/using-x)
+*   [Using ‎\>x<‎](https://help.x.com/using-x)
 *   [Managing your account](https://help.x.com/managing-your-account)
 *   [Rules and policies](https://help.x.com/rules-and-policies)
 *   [Contact us](https://help.x.com/forms)
@@ -196,7 +196,7 @@ English
 ###### Business resources
 
 *   [Advertise](https://ads.x.com/)
-*   [\>x< for business](https://business.x.com/)
+*   [‎\>x<‎ for business](https://business.x.com/)
 *   [Resources and guides](https://business.x.com/resources)
 *   [1-833-GET-XADS](tel:+18334389237)
 
@@ -216,13 +216,13 @@ English
 Automated copyright claims for live video
 =========================================
 
-\>x< and Periscope are testing technology designed to help copyright owners find and control unauthorized uses of their content on our platforms.
+‎\>x<‎ and Periscope are testing technology designed to help copyright owners find and control unauthorized uses of their content on our platforms.
 
 Table of contents
 
 *   [What happens when a broadcast is claimed?](#what-happens-when-a-broadcast-is-claimed)
 
-\>x< and Periscope broadcasts that match copyrighted content may be disabled or have limited visibility.
+‎\>x<‎ and Periscope broadcasts that match copyrighted content may be disabled or have limited visibility.
 
 ##### What happens when a broadcast is claimed?
 
@@ -230,13 +230,13 @@ If one of your broadcasts is claimed because of an automated match, you will hav
 
 A claim may result in the removal of a broadcast, but will not create long-term penalties on your account. If we receive repeated claims within a few hours, we may temporarily limit your ability to broadcast.
 
-If you are a \>x< business partner and have questions regarding automated copyright claims, please reach out to your account manager.
+If you are a ‎\>x<‎ business partner and have questions regarding automated copyright claims, please reach out to your account manager.
 
 Share this Article
 
 *   [What happens when a broadcast is claimed?](#what-happens-when-a-broadcast-is-claimed)
 
-© 2026 \>x< Corp.
+© 2026 ‎\>x<‎ Corp.
 
 Your privacy choices
 
@@ -244,18 +244,18 @@ Theme
 
 English
 
-###### \>x< Platform
+###### ‎\>x<‎ Platform
 
-*   [\>x<.com](https://x.com/)
+*   [‎\>x<‎.com](https://x.com/)
 *   [Status](https://docs.x.com/status)
 *   [Accessibility](https://help.x.com/resources/accessibility)
 *   [Embed a post](https://publish.x.com/)
 *   [Privacy center](https://privacy.x.com/)
 *   [Transparency center](https://transparency.x.com/)
-*   [Download the \>x< app](https://x.com/download)
+*   [Download the ‎\>x<‎ app](https://x.com/download)
 *   [Try Grok.com](https://grok.com/)
 
-###### \>x< Corp
+###### ‎\>x<‎ Corp
 
 *   [About the company](https://about.x.com/)
 *   [Company news](https://blog.x.com/)
@@ -266,7 +266,7 @@ English
 ###### Help
 
 *   [Help Center](https://help.x.com/en/business-and-advertising)
-*   [Using \>x<](https://help.x.com/using-x)
+*   [Using ‎\>x<‎](https://help.x.com/using-x)
 *   [Managing your account](https://help.x.com/managing-your-account)
 *   [Rules and policies](https://help.x.com/rules-and-policies)
 *   [Contact us](https://help.x.com/forms)
@@ -283,7 +283,7 @@ English
 ###### Business resources
 
 *   [Advertise](https://ads.x.com/)
-*   [\>x< for business](https://business.x.com/)
+*   [‎\>x<‎ for business](https://business.x.com/)
 *   [Resources and guides](https://business.x.com/resources)
 *   [1-833-GET-XADS](tel:+18334389237)
 
