@@ -3253,6 +3253,16 @@ We may remove content created for the purpose of identifying a private minor if 
 About recommendations on Facebook
 =================================
 
+What are Facebook recommendations?
+
+What content does Facebook recommend?
+
+What content does Facebook not recommend?
+
+How do Facebook recommendations work?
+
+I have a different question
+
 We make personalised recommendations to the people who use our services to help them discover new communities and content. Both Facebook and Instagram may recommend content, profiles and entities (such as Pages, groups or events) that people do not already follow. Some examples of our recommendation experiences include Pages you may like, "Suggested for you" posts in Feed, people you may know or groups you should join.
 
 Our goal is to make recommendations that are relevant and valuable to each person who sees them. We work towards our goal by personalising recommendations, which means making unique recommendations for each person. For example, if you and another person have Facebook friends in common, we may suggest that person as a potential new friend for you.
