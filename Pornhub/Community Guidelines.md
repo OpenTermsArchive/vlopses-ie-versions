@@ -1,7 +1,7 @@
 Community Guidelines
 ====================
 
-**Updated: November 2026**
+**Updated: December 2026**
 
 Pornhub prides itself on being a safe space for our creators and users to upload and consume adult content. We take a number of steps to help protect the safety of our community and integrity of our platform, which is achieved in part by ensuring that all content that is uploaded to our platform adheres to our [**Terms of Service**](https://www.pornhub.com/information#terms).
 
@@ -102,7 +102,7 @@ We are steadfast in our commitment to protecting the safety of our users. As a c
 
  **24/7 Human Moderation Team**
 
-Our team of moderators and support staff work 24 hours a day, 7 days a week in order to review all uploaded content for violations of our [Terms of Service](https://www.pornhub.com/information/terms), address user concerns, and remove all content that we identify or which we are made aware of and deem as violating our policies and/or [Terms of Service](https://www.pornhub.com/information/terms). 
+Our team of moderators and support staff work 24 hours a day, 7 days a week to approve content for publication on our platform if it adheres to our [Terms of Service](https://www.pornhub.com/information/terms "https://www.pornhub.com/information/terms"). Our moderators also review and remove any content that is not compliant with our [Terms of Service](https://www.pornhub.com/information/terms "https://www.pornhub.com/information/terms"), which may be identified during the content approval process, live content auditing, or if content is flagged for our review. 
 
  **Community Oversight and Detection**
 
