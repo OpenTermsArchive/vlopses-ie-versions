@@ -2,7 +2,7 @@ Take these measures to prevent your kids from stumbling upon adult sites :
 
 ### THE MOST IMPORTANT THING TO DO
 
-Go the the settings of your device and search for "parental control". This is by far the most efficient and most important measure to take to prevent your kids from accessing adult content. Those tools are widely available and free.
+Go the settings of your device and search for "parental control". This is by far the most efficient and most important measure to take to prevent your kids from accessing adult content. Those tools are widely available and free.
 
 Additionally you can be interested in the other measures below.
 
@@ -35,7 +35,7 @@ With Screen Time, you can turn on Content & Privacy Restrictions to manage conte
 
 [https://support.apple.com/en-us/105121](https://support.apple.com/en-us/105121)
 
-### GOOLE ANDROID PARENTAL CONTROL
+### GOOGLE ANDROID PARENTAL CONTROL
 
 Google Play store is already kind of kids-friendly as they do not allow any porn-related app. But you might want to go further :
 
