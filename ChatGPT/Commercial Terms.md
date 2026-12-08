@@ -1024,7 +1024,7 @@ If the Services are accessed or used by any agency or other part of the U.S. Gov
 
 - - -
 
-Updated: September 16, 2026
+Updated: December 7, 2026
 
 Financial Services Terms
 ========================
@@ -1062,6 +1062,7 @@ Data coverage and timing vary by source and dataset. Check the source timestamp 
 | PitchBook | Private-company profiles and financing activity. |
 | Nasdaq | U.S. equity pricing and market data supplied through FMP, delayed by 15 minutes. |
 | LSEG / Reuters News | Financial and business news. |
+| LSEG / IBES | Analysts’ consensus estimates for company financials |
 | Financial Modeling Prep (FMP) | U.S. equity pricing and market data. |
 | Crunchbase | Private-company profiles and funding data. |
 | Daloopa | Financial statements and selected company metrics. Data has a 24-hour delay. |
@@ -1098,11 +1099,9 @@ Nasdaq Basic with NLS Plus data made available through Financial Services is del
 
 You may not use it with Open-Environment AI Models, as defined in the Nasdaq Artificial Intelligence Data AI Policy located at: https://data.nasdaq.com/agreements\_forms\_policies\_usage\_reporting,or for AI uses prohibited by law. Model training, third-party AI tools, and redistribution may require additional permissions or licenses; access through Financial Services does not provide those additional rights.
 
-### LSEG / Reuters News
+### Refinitiv / LSEG
 
-Reuters Ready News is available only to professional users employed by eligible financial firms’ entities domiciled or incorporated in the United States. Consumer, educational, personal, and non-professional uses are excluded.
-
-Reuters content may be used through Financial Services for internal business. Where downloading is available, it is permitted in PDF, Word, Excel, or CSV format solely for your internal business use, subject to the restrictions below. Your access does not include permission to use Reuters content, or data, signals, or Output based on it, to train, develop, or fine-tune foundational, general-purpose, generative, embedding-based, or other AI models that create persistent encodings of their training data, or to create or operate a substitute for the licensed Reuters content.
+We obtain certain data and content from Refinitiv US LLC (“Refinitiv”), a member of the London Stock Exchange Group (“LSEG”). The general terms below apply to all data and content supplied by Refinitiv, including Reuters News and LSEG IBES content. Additional product-specific terms apply as indicated below.
 
 Copyright © 2021, Refinitiv. All Rights Reserved. Use, duplication, or sale of this service, or data contained herein, except as described in these terms, is strictly prohibited
 
@@ -1110,11 +1109,27 @@ The “Information Product” is any data or service provided by Refinitiv. Refi
 
 User may use the Information Product for internal purposes only. User may copy, paste and distribute internally only an insubstantial amount of the data contained in the Information Product provided that: (a) the distribution is incidental to or supports user’s business purpose; (b) the data is not distributed by user in connection with information vending or commercial publishing (in any manner or format whatsoever), and is not reproduced through the press or mass media or on the Internet; and (c) where practicable, user clearly identifies Refinitiv or its third-party providers as the source of the data. Data will be considered an “insubstantial amount” if such amount (a) has no independent commercial value; or (b) could not be used by the recipient as a substitute for any product or service (including any download service) provided by Refinitiv or a substantial part of it.
 
-User acknowledges that access to certain elements of the Information Product may cease or may be made subject to certain conditions by Refinitiv or upon the instructions of its third-party provider. 
+To the extent that the Information Product contains any third party data referred to in the General Restrictions/Notices page set forth on [https://www.refinitiv.com/en/policies/third-party-provider-terms⁠](https://www.refinitiv.com/en/policies/third-party-provider-terms), the terms set forth on such General Restrictions/Notices page shall apply to user.
+
+User acknowledges that access to certain elements of the Information Product may cease or may be made subject to certain conditions by Refinitiv or upon the instructions of its third-party provider.
 
 NEITHER REFINITIV NOR ITS THIRD-PARTY PROVIDERS WARRANT THAT THE PROVISION OF THE INFORMATION PRODUCT WILL BE UNINTERRUPTED, ERROR FREE, TIMELY, COMPLETE OR ACCURATE, NOR DO THEY MAKE ANY WARRANTIES AS TO THE RESULTS TO BE OBTAINED FROM USE OF THE SAME. USE OF THE INFORMATION PRODUCT AND RELIANCE THEREON IS AT USER’S SOLE RISK. NEITHER REFINITIV NOR ITS THIRD-PARTY PROVIDERS WILL IN ANY WAY BE LIABLE TO USER OR ANY OTHER ENTITY OR PERSON FOR THEIR INABILITY TO USE THE INFORMATION PRODUCT, OR FOR ANY INACCURACIES, ERRORS, OMISSIONS, DELAYS, COMPUTER VIRUS OR OTHER INFIRMITY OR CORRUPTION, DAMAGES, CLAIMS, LIABILITIES OR LOSSES, REGARDLESS OF CAUSE, IN OR ARISING FROM THE USE OF THE INFORMATION PRODUCT. THE INFORMATION PRODUCT IS PROVIDED ON AN “AS IS” BASIS AND WITHOUT WARRANTY OF ANY KIND. NO WARRANTIES EITHER EXPRESSED OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY IMPLIED WARRANTY OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, INFRINGEMENT OR OTHERWISE ARE PROVIDED HEREUNDER.
 
 IN NO EVENT WILL REFINITIV OR ITS THIRD-PARTY PROVIDERS BE LIABLE FOR ANY DAMAGES, INCLUDING WITHOUT LIMITATION DIRECT OR INDIRECT, SPECIAL, INCIDENTAL, OR CONSEQUENTIAL DAMAGES, LOSSES OR EXPENSES ARISING IN CONNECTION WITH THE INFORMATION PRODUCT EVEN IF REFINITIV OR ITS THIRD-PARTY PROVIDERS OR THEIR REPRESENTATIVES ARE ADVISED OF THE POSSIBILITY OF SUCH DAMAGES, LOSSES OR EXPENSES. FURTHER, REFINITIV OR ITS THIRD-PARTY PROVIDERS SHALL NOT BE LIABLE IN ANY MANNER FOR REDISTRIBUTOR’S PRODUCTS OR SERVICES.
+
+**Reuters News**
+
+Reuters Ready News is available only to professional users employed by eligible financial firms’ entities domiciled or incorporated in the United States. Consumer, educational, personal, and non-professional uses are excluded.
+
+Reuters content may be used through Financial Services for internal business. Where downloading is available, it is permitted in PDF, Word, Excel, or CSV format solely for your internal business use, subject to the restrictions below. Your access does not include permission to use Reuters content, or data, signals, or Output based on it, to train, develop, or fine-tune foundational, general-purpose, generative, embedding-based, or other AI models that create persistent encodings of their training data, or to create or operate a substitute for the licensed Reuters content.
+
+**LSEG IBES**
+
+LSEG IBES content is available only to professional users employed by eligible financial firms. Consumer, educational, personal, and non-professional uses are excluded.
+
+LSEG IBES content may be used through Financial Services for internal business. Where downloading is available, it is permitted in PDF, Word, Excel, or CSV format solely for your internal business use, subject to the restrictions below. Your access does not include permission to use LSEG IBES content, or data, signals, or Output based on it, to train, develop, or fine-tune foundational, general-purpose, generative, embedding-based, or other AI models that create persistent encodings of their training data, or to create or operate a substitute for the licensed LSEG IBES content.
+
+LSEG is the administrator of certain indices and benchmarks as detailed at [https://www.lseg.com/en/ftse-russell/benchmark-statements⁠](https://www.lseg.com/en/ftse-russell/benchmark-statements). No other information provided, displayed or contained in any LSEG service is made available for use as a benchmark, whether in relation to a financial instrument, financial contract or to measure the performance of an investment fund, or otherwise in a way that would require the relevant information to be administered by a benchmark administrator pursuant to the Benchmarks Regulation (the “Prohibited Use”). LSEG does not grant rights for you to access or use such information for the Prohibited Use and you may breach the Benchmarks Regulation and/or any contract with LSEG if you do. In the event that you identify the Prohibited Use of information by any person, you must promptly notify LSEG and provide such details as we may reasonably request to ensure the cessation of the Prohibited Use, where appropriate. Notwithstanding the foregoing, where you have entered into a direct license with a third-party provider which permits the Prohibited Use with respect to such third party provider’s information, you are solely responsible for compliance with Benchmarks Regulation and LSEG shall have no liability or responsibility for any loss or damages that arise from or in connection with the Prohibited Use. LSEG and its affiliates do not warrant that any information is provided in compliance with the Benchmarks Regulation and accept no liability and have no responsibility for any loss or damages that arise from or in connection with the Prohibited Use of the information. “Benchmarks Regulation” means, in respect of the EEA, EU Regulation 2016/1011, in respect of UK, UK benchmarks regulation, and in respect of another country, the equivalent legislation. If you are in any doubt about the meaning of the Prohibited Use or your obligations under the Benchmarks Regulation, you should seek professional advice.
 
 ### Daloopa
 
