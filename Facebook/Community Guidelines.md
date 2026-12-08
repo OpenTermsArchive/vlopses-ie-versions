@@ -3255,11 +3255,11 @@ About recommendations on Facebook
 
 What are Facebook recommendations?
 
-What content does Facebook recommend?
+How are recommendations personalised?
 
-What content does Facebook not recommend?
+Why is my content not recommended?
 
-How do Facebook recommendations work?
+How do recommendation guidelines work?
 
 I have a different question
 
