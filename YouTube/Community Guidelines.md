@@ -123,6 +123,8 @@ Before you start, review the [policy related to the strike](https://support.goog
 2.  Select the Channel violations card.
 3.  Select **APPEAL.**
 
+**Note for Studio Content Manager users:** If you manage videos in Studio Content Manager, you can appeal video removals or restrictions from the **Videos** page in **Studio Content Manager.** Hover over the **Notice** on the affected video to review and submit an appeal.
+
 **Note**: Deleting the video will not resolve the strike. If you delete your video, the strike will remain on your channel and you won't be able to appeal again.
 
 If you've received a Community Guidelines strike for links in your content, make sure you're familiar with our [policy and appeals process for links in your content](https://support.google.com/youtube/answer/9054257).
@@ -134,7 +136,7 @@ You’ll receive an email if your playlist or thumbnail was removed for violatin
 
 ### After you submit an appeal
 
-You'll get an email from YouTube letting you know the result of your appeal request. One of the following will happen:
+You'll get an email from YouTube letting you know the result of your appeal request. If you manage videos in Studio Content Manager, you can check the status of your appeal on the **Videos** page (email notifications aren't sent to Content Manager for Community Guidelines appeals). One of the following will happen:
 
 *   If we find that your content followed our Community Guidelines, we'll reinstate it and remove the strike from your channel. If you appeal a warning and the appeal is granted, the next offense will be a warning.
 *   If we find your content followed our Community Guidelines, but isn’t appropriate for all audiences, we’ll apply an age-restriction. If it’s a video, it won’t be visible to users who are signed out, are under 18 years of age, or have [Restricted Mode](https://support.google.com/youtube/answer/174084?hl=en) turned on. If it’s a custom thumbnail, it will be removed.
