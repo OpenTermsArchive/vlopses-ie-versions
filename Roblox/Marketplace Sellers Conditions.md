@@ -47,7 +47,7 @@ When designing and creating your assets, follow these guidelines to ensure that 
 
 Whether or not you are the original creator of the asset, you must ensure that you have the right to upload the asset and that your item adheres to the following program guidelines:
 
-*   Follow the [Roblox Community Standards](https://en.help.roblox.com/hc/en-us/articles/203313410-Roblox-Community-Standards). For instance, do not create items that are political, religious, gory, violent, self-harm-related, drug-related, sexual/wedding/dating-related, or items that are likely to be used for these types of roleplay. These are some examples of items that violate the Community Standards.
+*   Follow the [Roblox Community Standards](https://about.roblox.com/community-standards). For instance, do not create items that are political, religious, gory, violent, self-harm-related, drug-related, sexual/wedding/dating-related, or items that are likely to be used for these types of roleplay. These are some examples of items that violate the Community Standards.
     
 *   Do not use any Roblox-created assets or official [Roblox branding or iconography](https://en.help.roblox.com/hc/en-us/articles/115001708126) as part of your items.
     
@@ -87,7 +87,7 @@ Whether or not you are the original creator of the asset, you must ensure that y
 Accessory and clothing guidelines
 ---------------------------------
 
-Submissions of accessory and clothing items to the Marketplace must follow additional guidelines, along with the [general guidelines](#general-creation-guidelines), [Community Standards](https://en.help.roblox.com/hc/en-us/articles/203313410-Roblox-Community-Standards), and respective technical specifications for [rigid accessories](https://create.roblox.com/docs/en-us/avatar/rigid-accessories/specifications) or [layered accessories](https://create.roblox.com/docs/en-us/avatar/layered-accessories/specifications) items.
+Submissions of accessory and clothing items to the Marketplace must follow additional guidelines, along with the [general guidelines](#general-creation-guidelines), [Community Standards](https://about.roblox.com/community-standards), and respective technical specifications for [rigid accessories](https://create.roblox.com/docs/en-us/avatar/rigid-accessories/specifications) or [layered accessories](https://create.roblox.com/docs/en-us/avatar/layered-accessories/specifications) items.
 
 ### Miscategorization
 
@@ -127,7 +127,7 @@ Additional categorization information:
 Avatar body guidelines
 ----------------------
 
-Submissions of avatar bodies to the Marketplace must follow additional guidelines, along with the [general guidelines](#general-creation-guidelines), [Community Standards](https://en.help.roblox.com/hc/en-us/articles/203313410-Roblox-Community-Standards), and [Avatar technical specifications](https://create.roblox.com/docs/en-us/avatar/character-bodies/specifications).
+Submissions of avatar bodies to the Marketplace must follow additional guidelines, along with the [general guidelines](#general-creation-guidelines), [Community Standards](https://about.roblox.com/community-standards), and [Avatar technical specifications](https://create.roblox.com/docs/en-us/avatar/character-bodies/specifications).
 
 ### Body part requirements
 
@@ -218,7 +218,7 @@ Each body can only include the following parts, and cannot have additional appen
 
 Avatars must adhere to the [appropriate size requirements](https://create.roblox.com/docs/en-us/avatar/character-bodies/specifications#body-scale) and cannot have any invisible or non-rendering body parts. See [Avatar character specifications](https://create.roblox.com/docs/en-us/avatar/character-bodies/specifications) for more information.
 
-Roblox moderates avatars that do not follow the body part requirements under the [Misusing Roblox Systems Community Standard](https://en.help.roblox.com/hc/en-us/articles/203313410-Roblox-Community-Rules).
+Roblox moderates avatars that do not follow the body part requirements under the [Misusing Roblox Systems Community Standard](https://about.roblox.com/community-standards#misusing-roblox-systems).
 
 ### Modesty layers
 
@@ -283,7 +283,7 @@ For all modesty layers, the following applies:
 
 Examples of appropriate modesty layers
 
-Roblox moderates avatars that do not follow the modesty layers requirements under the [Romantic and Sexual Content Community Standard](https://en.help.roblox.com/hc/en-us/articles/203313410-Roblox-Community-Rules).
+Roblox moderates avatars that do not follow the modesty layers requirements under the [Romantic and Sexual Content Community Standard](https://about.roblox.com/community-standards#romantic-and-sexual-content).
 
 #### Lower torso
 
@@ -324,7 +324,7 @@ Avatar bodies must not be sexually suggestive, or depict or suggest nudity in ge
 *   Avatars where, due to exaggerated size, the focal point of the body is on the breasts, pelvis, or buttocks
     
 
-Roblox moderates avatars that do not follow the modesty layers requirements under the [Romantic and Sexual Content Community Standard](https://en.help.roblox.com/hc/en-us/articles/203313410-Roblox-Community-Rules).
+Roblox moderates avatars that do not follow the modesty layers requirements under the [Romantic and Sexual Content Community Standard](https://about.roblox.com/community-standards#romantic-and-sexual-content).
 
 ### Accessories and clothing
 
@@ -361,7 +361,7 @@ Body rejected for accessories (horns).
 
 [Demon3](https://www.roblox.com/bundles/2485/Demon3) approved after removal of accessories on body upload.
 
-Roblox moderates avatars with accessories or clothing under the [Misusing Roblox Systems Community Standard](https://en.help.roblox.com/hc/en-us/articles/203313410-Roblox-Community-Rules).
+Roblox moderates avatars with accessories or clothing under the [Misusing Roblox Systems Community Standard](https://about.roblox.com/community-standards#misusing-roblox-systems).
 
 #### Tattoos
 
