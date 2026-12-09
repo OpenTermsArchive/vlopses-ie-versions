@@ -103,7 +103,7 @@ Submit a copyright counter notification
 
 A counter notification is a legal request to reinstate content that was removed due to a [copyright removal request](https://support.google.com/youtube/answer/13823830). If you believe your content was removed by mistake, you can submit a counter notification to [resolve a copyright strike](https://support.google.com/youtube/answer/2814000#resolve).
 
-For videos, you can submit in [YouTube Studio](#studio) or by [email, fax, or mail](#email). For non-video content, such as channel banner images, submit by [email, fax, or mail](#email).
+For videos, you can submit in [YouTube Studio](#studio), **or Studio Content Manager, for videos you manage there,** or by [email, fax, or mail](#email). For non-video content, such as channel banner images, submit by [email, fax, or mail](#email).
 
 **What to know before you submit:**
 
@@ -111,7 +111,7 @@ For videos, you can submit in [YouTube Studio](#studio) or by [email, fax, or ma
 *   **Other options:** If you don't believe the content removal was a mistake, you can **wait 90 days** and the [copyright strike](https://support.google.com/youtube/answer/2814000) will expire, as long as you've completed Copyright School. You can also try to [request a retraction](https://support.google.com/youtube/answer/2807691#uploader) to resolve the copyright strike.
 *   **Evidence of ownership or permission:** Confirm you own the rights to all elements in your content, including any music (even if it’s just playing in the background). If you’ve used someone else’s copyrighted content, confirm you have a license or [permission](https://support.google.com/youtube/answer/2797468#permission) to use it.
 *   **What info is shared:** Legally, we’re required to share the counter notification with the claimant. If disclosing personal information is a concern, an authorized representative (such as an attorney) can submit on the uploader's behalf by [email, fax, or mail](#email).
-*   **Who submits the notification:** Counter notifications should be submitted by the original uploader of the content at issue. Alternatively, an authorized representative, such as an attorney, can submit on behalf of the uploader.
+*   **Who submits the notification:** Counter notifications should be submitted by the original uploader or the Content Owner managing the video at issue. Alternatively, an authorized representative, such as an attorney, can submit on behalf of the uploader or managing Content Owner.
 
 **Do not submit false information**. Misuse of our processes, such as submitting fraudulent documentation, may result in the termination of your account or other legal consequences.
 
@@ -119,6 +119,8 @@ Submit in YouTube Studio
 ------------------------
 
 Copyright counter notifications for videos can be submitted in [YouTube Studio](https://studio.youtube.com/) from a computer or in the YouTube Studio app:
+
+**Note for Studio Content Manager users:** If you manage videos in Studio Content Manager, sign in to **Studio Content Manager**, select **Videos** from the left menu, filter by **Copyright** strikes or find the affected video, and hover over the Notices to **review and take action**.
 
 1.  Sign in to [YouTube Studio](https://studio.youtube.com/).
 2.  From the left menu, click **Content** ![](//lh3.googleusercontent.com/fqJ4T-KBHjW7EvgvxUdbUqsQ2IfjbnZxtqtfav2U81ZxNkg2gPKjOpi7UX0sqUD0puw=w48-h48).
@@ -225,7 +227,7 @@ To cancel it, reply directly to YouTube's confirmation email (the email that con
 
 What happens if my counter notification is rejected?
 
-If your counter notification is missing any required information, it may be rejected. You’ll be notified by an email sent to the email address associated with your YouTube channel. The email will have more details on the reason for the rejection.
+If your counter notification is missing any required information, it may be rejected. You’ll be notified by an email sent to the email address associated with your YouTube channel (or the email address provided in your counter notification, if applicable). The email will have more details on the reason for the rejection.
 
 What you can do next:
 
