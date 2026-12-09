@@ -396,7 +396,7 @@ Businesses in ChatGPT allows businesses to claim and manage their business listi
 
 - - -
 
-Updated: 6 November 2026
+Updated: 9 December 2026
 
 ChatGPT Sites Terms
 ===================
@@ -446,7 +446,7 @@ These ChatGPT Sites Terms supplement and apply in addition to the [Terms of Use]
         
     *   3.2.3 Resources. You may want to visit the website of your local data protection authority to understand more about your responsibilities as a data controller, and when you need to obtain consent to use cookies or similar technologies.
         
-*   3.3 Sensitive Personal Data. You agree that your ChatGPT Site will not create, receive, maintain, transmit, or otherwise process: (a) Protected Health Information as defined under the HIPAA Privacy Rule (45 C.F.R. Section 160.103), or (b) payment card data or other information regulated under the PCI DSS, except where such data is collected and processed solely by a third-party Payment Provider as described in Section 2.6 and not by OpenAI. To the extent you process other sensitive personal data as defined by applicable privacy laws, such as the California Consumer Privacy Act of 2018 or the EU General Data Protection Regulation, you must ensure that your processing of the data is compliant with those laws, which may include obtaining explicit consent (or other form of consent) for such processing and providing a higher level of transparency for End Users.
+*   3.3 Sensitive Personal Data. You agree that your ChatGPT Site will not create, receive, maintain, transmit, or otherwise process: (a) Protected Health Information as defined under the HIPAA Privacy Rule (45 C.F.R. Section 160.103), unless you have a Business Associate Agreement with OpenAI that covers ChatGPT Sites, or (b) payment card data or other information regulated under the PCI DSS, except where such data is collected and processed solely by a third-party Payment Provider as described in Section 2.6 and not by OpenAI. To the extent you process other sensitive personal data as defined by applicable privacy laws, such as the California Consumer Privacy Act of 2018 or the EU General Data Protection Regulation, you must ensure that your processing of the data is compliant with those laws, which may include obtaining explicit consent (or other form of consent) for such processing and providing a higher level of transparency for End Users.
     
 
 4\. Publicity
