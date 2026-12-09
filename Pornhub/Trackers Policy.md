@@ -27,54 +27,79 @@ We use cookies to make our Website work or to track what you've done on the Webs
 
 These are cookies necessary for the functioning of the Website and cannot be switched off in our systems as they enable core website functionality They are used to carry out the transmission of a communication (e.g. Load balancing cookies), provide you with the requested services or are set in response to actions made by you,  such as setting your privacy preferences, logging in or filling in forms (UI customization cookies).      
 
-|     |     |     |     |     |
+| Cookie Name | Category | Party | Duration | Description |
 | --- | --- | --- | --- | --- |
-| **Cookie Domain** | **Cookie Name** | **Purpose** | **Cookies used** | **Duration** |
-| **Pornhub.com** | AccessAgeDisclaimerPH | Saves the users' age disclaimer selection | First Party | 1 Year |
-| **Pornhub.com** | pornhub\_av | Saves the users' age disclaimer selection for UK users | First Party | Session |
-| **Pornhub.com** | adBlockAlertHidden | Save the user's choice of dismissing the adblock playback error help tip | First Party | 1 day |
-| **Pornhub.com** | additionalIdsRequiredModal | Is used to display if main performer requires additional information by Trust and Safety | First Party | 30 days |
-| **Pornhub.com** | autoplay | Controls autoplay functionality, specifically the "Next Video" videoplayer overlay | First Party | 1 day |
-| **Pornhub.com** | blogUserAvatar, blogUserName | Are used to update the menu after the user successfully logged in | First Party | 1 day |
-| **Pornhub.com** | cookieBannerEU | Used to persist the fact that the cookie banner should be displayed | First Party | 1 year |
-| **Pornhub.com** | cookieConsent | Stores user's cookie consent selection | First Party | 1 year |
-| **Pornhub.com** | cookiesBanner | Shows the cookie banner to the user | First Party | 7 days |
-| **Pornhub.com** | email2faModal | Is used for a 2FA process | First Party | 30 days |
-| **Pornhub.com** | emailConfirmCookie\_ | Is used to display the email confirmation needed modal | First Party | 1 day |
-| **Pornhub.com** | entryOrigin | Is used to determine the User’s origin page | First Party | Session |
-| **Pornhub.com** | flag\_limit\_timeout | Allows the user to flag content | First Party | 3 days |
-| **Pornhub.com** | From, desired\_username, jp-ud, signup:from | Are used during signup process | First Party | 1 day |
-| **Pornhub.com** | il  | Is used for User Authorization purpose | First Party | Session |
-| **Pornhub.com** | isSuggestion | Is used to avoid extra URL parameters when clicking on a suggested search | First Party | Session |
-| **Pornhub.com** | overwriteCCVal | Enables the site reloads to the current country code | First Party | 1 day |
-| **Pornhub.com** | password\_reset\_hash | Is used for validation if the user proceeds with password reset | First Party | 10 minutes |
-| **Pornhub.com** | platform | Is used for website to load the correct template for the user’s device | First Party | 7 days |
-| **Pornhub.com** | platform\_cookie\_reset | Is used to reset the cookies on the platform | First Party | 60 days |
-| **Pornhub.com** | platform\_forced | Is used for website to load the correct template for the user’s device as selected by the user | First Party | 7 days |
-| **Pornhub.com** | playlistShuffle\_ | Is used to determine which playlist the user is currently seeing | First Party | Session |
-| **Pornhub.com** | PopShown, prerollShown | Used to limit the rate of advertisements you see during your session | First Party | Session |
-| **Pornhub.com** | premium\_redirect | Is used for redirecting the user from standard to premium | First Party | 30 days |
-| **Pornhub.com** | views | Used to limit the rate of advertisements you see during your session | First Party | Session |
-| **Pornhub.com** | redirect | Is used for redirecting the user to home page | First Party | 30 days |
-| **Pornhub.com** | settingsScrollTop | Is used to scroll the page to top after a page refresh | First Party | 1 day |
-| **Pornhub.com** | shouldShowModalCppVerificationWindow | Is used only for Content partners that must sign a digital contract | First Party | 30 days |
-| **Pornhub.com** | showModalPremiumTry | Shows trial modal | First Party | 3 days |
-| **Pornhub.com** | showPremiumWelcomeFromPornhub | Is used to display greeting message for the PH Premium Users | First Party | 10 minutes |
-| **Google.com** | SIDCC | Is set by Google and is used to protect users' data from unauthorized access | Third Party | 1 year |
-| **Pornhub.com** | temp\_album\_id | Is used for temporarily storing user's newly created id until user uploads photos to it | First Party | 1 day |
-| **Pornhub.com** | cookieBannerState | Is used to hide short banner version when user closes it till the next session | First Party | 1 year |
-| **Google.com** | HSID | Is used as a security cookie to confirm visitor authenticity, prevent fraudulent use of login data and protect user data from unauthorized access | Third Party | 2 years |
-| **Pornhub.com** | lang | Is used for setting the language chosen from languages network bar | First Party | 30 days |
-| **Pornhub.com** | quality | Is used for determining video quality on TV | First Party | Session |
-| **Google.com** | SEARCH\_SAMESITE | Is used for preventing the browser from sending this cookie along with cross-site requests. The main goal is mitigating the risk of cross-origin information leakage. It also provides some protection against cross-site request forgery attacks. | Third Party | 2 years |
-| **Pornhub.com** | \_\_l | Are used for helping security tracking and preventing fraud | First Party | 1 year |
-| **Pornhub.com** | \_\_s | Are used for helping security tracking and preventing fraud | First Party | Session |
-| **Pornhub.com** | legalTextLangId | Is used for language selector to work on site | First Party | Session |
-| **Pornhub.com** | mi\_deterrence | Redirects to google.com if user was identified as underage by mandatory DOB modal | First Party | 1 year |
-| **Pornhub.com** | comp\_\* | Provides user with option of essential or nonessential & the option to select via the cookie banner | First Party | 30 days |
-| **Pornhub.com** | ss  | Session id used for unauthenticated users. It’s used for counting views, authentication and counting users online | First Party | 1 year |
-| **Pornhub.com** | avukredirecturl | Redirects to the original URL after completing age verification in the UK | First Party | Session |
-| **Pornhub.com** | preWallNotice | Used to show the Pre-Wall AV modal | First Party | 1 year |
+| HSID | Essential | Third Party | 2 years | Is used as a security cookie to confirm visitor authenticity, prevent fraudulent use of login data and protect user data from unauthorized access. |
+| SEARCH\_SAMESITE | Essential | Third Party | 2 years | Is used for preventing the browser from sending this cookie along with cross-site requests. The main goal is mitigating the risk of cross-origin information leakage. It also provides some protection against cross-site request forgery attacks. |
+| accessAgeDisclaimerPH | Essential | First Party | 1 year | Saves the users' age disclaimer selection |
+| accessPH | Essential | First Party | 1 year | Region-specific age verification (USA Age Walls) - DO NOT add to Cookie Notice. Saves the users' age disclaimer selection for Utah users |
+| adBlockAlertHidden | Essential | First Party | 1 day | Saves the user's choice of dismissing the adblock playback error help tip |
+| additionalIdsRequiredModal | Essential | First Party | 30 days | Is used to display if main performer requires additional information by Trust and Safety |
+| age\_verified | Essential | First Party | 7 days | Region-specific age verification (Russia) - DO NOT add to Cookie Notice. This cookie saves user's age disclaimer selection. |
+| aihac | Essential | First Party | 1 year | This cookie saves user's age disclaimer selection. |
+| autoplay | Essential | First Party | 1 day | Controls autoplay functionality, specifically the "Next Video" videoplayer overlay. |
+| avukredirecturl | Essential | First Party | session | Redirects to the original URL after completing age verification in the UK |
+| awc | Essential | First Party | 90 days | Region-specific age verification (USA Age Walls) - DO NOT add to Cookie Notice. This cookie disables the age discalimer if user succesfully logged in |
+| blogUserAvatar | Essential | First Party | 1 day | Are used to update the menu after the user successfully logged in |
+| blogUserName | Essential | First Party | 1 day | Are used to update the menu after the user successfully logged in |
+| comp\_\* | Essential | First Party | 30 days | Provides user with option of essential or nonessential & the option to select via the cookie banner |
+| cookieBannerEU | Essential | First Party | 1 year | Used to persist the fact that the cookie banner should be displayed |
+| cookieBannerState | Essential | First Party | 1 year | Is used to hide short banner version when user closes it till the next session. |
+| cookieConsent | Essential | First Party | 1 year | Stores user's cookie consent selection. |
+| cookiesBanner | Essential | First Party | 7 days | Shows the cookie banner to the user |
+| cts | Essential | First Party | session | User interface customization cookies retain user preferences to provide personalized content aligned with individual interests |
+| desired\_username | Essential | First Party | 1 day | Are used during signup process |
+| dismissCoPerfAdditionalIdModal | Essential | Third Party | 1 day | Is used to display if main performer requires additional information by Trust & Safety |
+| dm\_bubble\_dismissed | Essential | First Party | 30 days | this cookie has been used for dismissing the direct messaging system bubble. |
+| email2faModal | Essential | First Party | 30 days | Is used for a 2FA process |
+| emailConfirmCookie\_\* | Essential | First Party | 1 day | Is used to display the email confirmation needed modal |
+| entryOrigin | Essential | First Party | session | Is used to determine the User’s origin page |
+| flag\_limit\_timeout | Essential | First Party | 3 days | Allows the user to flag content |
+| force\_sfw | Essential | First Party | session | Description coming soon. |
+| from | Essential | First Party | 1 day | Is used during signup process |
+| fr\_unblock | Essential | First Party | session | Description coming soon. |
+| gwavstatus | Essential | First Party | 30 days | This cookie helps us track Google Wallet Age Verification status |
+| g\_state | Essential | First Party | session | Google SSO dismissal cookie |
+| il  | Essential | First Party | session | Is used for User Authorization purpose |
+| isSuggestion | Essential | First Party | session | Is used to avoid extra URL parameters when clicking on a suggested search |
+| jp-ud | Essential | First Party | 1 day | Is used during signup process |
+| lang | Essential | First Party | 30 days | Is used for setting the language chosen from languages network bar. |
+| legalTextLangId | Essential | First Party | session | Is used for language selector to work on site |
+| local\_storage | Essential | First Party | 1 year | PHP to unlock all videos from the PHP side |
+| mi\_deterrence | Essential | First Party | 1 year | Redirects to google.com if user was identified as underage by mandatory DOB modal |
+| overwriteCCVal | Essential | First Party | 1 day | Enables the site reloads to the current country code |
+| password\_reset\_hash | Essential | First Party | 10 minutes | om  |
+| platform | Essential | First Party | 7 days | Is used for website to load the correct template for the user’s device |
+| platform\_cookie\_reset | Essential | First Party | 60 days | Is used to reset the cookies on the platform |
+| platform\_forced | Essential | First Party | 7 days | Is used for website to load the correct template for the user’s device as selected by the user |
+| popShown | Essential | First Party | session | Used to limit the rate of advertisements you see during your session. |
+| pornhub\_av | Essential | First Party | session | Saves the users' age disclaimer selection for UK users |
+| premium\_redirect | Essential | First Party | 30 days | Is used for redirecting the user from standard to premium |
+| prerollShown | Essential | First Party | session | Used to limit the rate of advertisements you see during your session. |
+| preWallNotice | Essential | First Party | session | Used to show the Pre-Wall AV modal |
+| quality | Essential | First Party | session | Is used for determining video quality on TV |
+| redirect | Essential | First Party | 30 days | Is used for redirecting the user to home page |
+| RNLBSERVERIDPH | Essential | First Party | 1 hour | QA / internal cookie ONLY - DO NOT add to Cookie Notice |
+| rp  | Essential | First Party | 1 year | This required cookie is used for security purposes, including detecting suspicious activity and helping prevent unauthorized or malicious use of our services. |
+| settingsScrollTop | Essential | First Party | 1 day | This cookie is used to scroll the page to topIs used to scroll the page to top after a page refresh after a page refresh |
+| shouldShowModalCppVerificationWindow | Essential | First Party | 30 days | Is used only for Content partners that must sign a digital contract. |
+| showPremiumWelcomeFromPornhub | Essential | First Party | 10 minutes | Is used to display greeting message for the PH Premium Users |
+| signup:from | Essential | First Party | 1 day | Is used during signup process |
+| ss  | Essential | First Party | 1 year | Session id used for unauthenticated users. It’s used for counting views, authentication and counting users online |
+| stage\_sso\_token | Essential | First Party | session | Description coming soon. |
+| STCtestcookie | Essential | First Party | 30 days | test cookie |
+| STCtestcookie3 | Essential | First Party | 30 days | test cookie |
+| STCtestcookie4 | Essential | First Party | 30 days | test cookie |
+| T5J9ufiQa0 | Essential | First Party | 1 day | Storing Google Wallet Age Verification Status for users |
+| temp\_album\_id | Essential | First Party | 1 day | Is used for temporarily storing user's newly created id until user uploads photos to it |
+| TestCookieNecessaryP | Essential | First Party | 30 days | TestCookieNecessaryP |
+| testCookieTubescms | Essential | First Party | 30 days | testCookieTubescms |
+| title\_translation\_\* | Essential | First Party | 1 day | This cookie is used for suggesting translation title for videos |
+| trending\_search | Essential | First Party | 1 day | Is used for trending searches. |
+| views | Essential | First Party | session | Used to limit the rate of advertisements you see during your session. |
+| vk\_try | Essential | First Party | 7 days | Region-specific age verification (Russia) - DO NOT add to Cookie Notice. Save the users' age disclaimer selection for Russia users |
+| \_\_l | Essential | First Party | 1 year | Is used for helping security tracking and preventing fraud. |
+| \_\_s | Essential | First Party | 1 year | Is used for helping security tracking and preventing fraud. |
 
 You can set your browser to block these cookies, but that will cause some parts of the Website to not work.
 
@@ -82,50 +107,42 @@ You can set your browser to block these cookies, but that will cause some parts 
 
 These cookies are set to implement additional functionalities or to enhance features and website performance. These cookies help us personalize and enhance your online experience on the Website. This type of cookies also allows us to recognize you when you return to the Website and to remember your choices. 
 
-|     |     |     |     |     |
+| Cookie Name | Category | Party | Duration | Description |
 | --- | --- | --- | --- | --- |
-| **Cookie Domain** | **Cookie Name** | **Purpose** | **Cookies used** | **Duration** |
-| **Pornhub.com** | ats | Is used for premium login and signup purposes | First Party | 30 days |
-| **Pornhub.com** | autocomplete\_search | Is used to display previous recent searches | First Party | 1 day |
-| **Pornhub.com** | commentsRated | Determines the user’s rated comments | First Party | Session |
-| **Pornhub.com** | commentsReported | Determines the user’s reported comments | First Party | Session |
-| **Pornhub.com** | flagPhotoModal | Triggers flag/reports modal on photo page after user logged-in | First Party | 1 day |
-| **Pornhub.com** | player\_version | Is used to open a pc modal on tv platform | First Party | 1 day |
-| **Pornhub.com** | premiumTrialAccepted | It is used to determine if the user accepted or not the trial for PornHub Premium | First Party | 30 days |
-| **Pornhub.com** | sidebarExpanded | Is used to enable the live streaming sidebar | First Party | 1 day |
-| **Pornhub.com** | skip\_popup\_alert | Enables the user to either show or hide liveness modal | First Party | 1 day |
-| **Pornhub.com** | skip\_thumb\_alert | It is used to skip thumbnails | First Party | Session |
-| **Pornhub.com** | videoRated | Stores the last 10 videos rated by the user | First Party | Session |
-| **Pornhub.com** | title\_translation\_\* | This cookie is used for suggesting translation title for videos | First Party | 1 day |
-| **Pornhub.com** | vote2020 | It is used for a certain poll | First Party | 1 day |
-| **Pornhub.com** | showMuseumsModal | Triggers modal for Classic Nudes campaign | First Party | 1 day |
-| **Pornhub.com** | promotion-event-override | Is used for playlist management | First Party | 30 days |
-| **Pornhub.com** | showLoverEmailRequestModal | Shows the lover request modal | First Party | 5 minutes |
-| **Pornhub.com** | trending\_search | Is used for trending searches | First Party | 1 day |
-| **Pornhub.com** | quickiesDDSeed | Used for surfacing content in Shorties | First Party | 1 day |
-| **Pornhub.com** | anroid-app | Enables android app banner | First Party | 1 day |
-| **Pornhub.com** | contestEntryRated | Holds the last 10 contest entries the user rated | First Party | Session |
-| **Pornhub.com** | cvhc | Stores the model id during the custom video order flow | First Party | 30 days |
-| **Pornhub.com** | gifFlagged | Stores the last 10 gifs flagged by the user | First Party | Session |
-| **Pornhub.com** | referral | Stores a referral code | First Party | 1 day |
-| **Pornhub.com** | videoCategoryRated | Remembers category rating | First Party | Session |
-| **Pornhub.com** | videoPornstarRated | Remembers pornstar rating | First Party | Session |
-| **Pornhub.com** | videoProductionRated | Remembers production rating | First Party | Session |
-| **Pornhub.com** | videoTagRated | Remembers tag rating | First Party | Session |
-| **google.com** | AEC | Ensures that requests within a browsing session are made by the user, and not by other sites. These cookies prevent malicious sites from acting on behalf of a user without that user’s knowledge | Third Party | 6 months |
-| **google.com** | SOCS | Is used for storing the users state regarding their cookie selection | Third Party | 1 year |
-| **Pornhub.com** | fg\_\* | It is used for roll out a new feature to users | First Party | 10 days |
-| **Pornhub.com** | vlc | Save user likes when a user is logged out, so when they login the liked videos are saved to database and user still have access to these videos in liked videos history. | First Party | 1 year |
-| **Pornhub.com** | modelSignup | Set to differentiate users that signs up specifically from the models page | First Party | Session |
-| **Pornhub.com** | alss | Album Segment suggestion | First Party | 1 year |
-| **Pornhub.com** | vcs | Video Category suggestion | First Party | 1 year |
-| **Pornhub.com** | vprds | Video Production suggestion | First Party | 1 year |
-| **Pornhub.com** | vprss | Video Pornstar suggestion | First Party | 1 year |
-| **Pornhub.com** | vts | Video Tag suggestion | First Party | 1 year |
-| **Pornhub.com** | nextCoPerfAdditionalIdModal | Move the page to the first co-performer that needs additional id's | First Party | 1day |
-| **Pornhub.com** | dismissCoPerfAdditionalIdModal | Is used to display if main performer requires additional information by Trust & Safety | First Party | 1day |
-| **Pornhub.com** | cts\_\_\* | User interface customization cookies retain user preferences to provide personalized content aligned with individual interests | First Party | Session |
-| **Pornhub.com** | hideShortiesHomepage | This cookie is used to determine whether to show or hide the Shorties video carousel based on user preferences | First Party | Session |
+| AEC | Functionality | Third Party | 6 months | Ensures that requests within a browsing session are made by the user, and not by other sites. These cookies prevent malicious sites from acting on behalf of a user without that user’s knowledge |
+| Socs | Functionality | Third Party | 1 year | Is used for storing the users state regarding their cookie selection |
+| alss | Functionality | First Party | 1 year | Album Segment suggestion |
+| anroid-app | Functionality | First Party | 1 day | Enables android app banner |
+| autocomplete\_search | Functionality | First Party | 1 day | Is used to display previous recent searches |
+| commentsRated | Functionality | First Party | session | Determines the user’s rated comments |
+| commentsReported | Functionality | First Party | session | Determines the user’s reported comments |
+| contestEntryRated | Functionality | First Party | session | Holds the last 10 contest entries the user rated |
+| cvhc | Functionality | Third Party | 30 days | Stores the model id during the custom video order flow. |
+| fg\_\* | Functionality | First Party | 30 days | It is used for roll out a new feature to users. |
+| flagPhotoModal | Functionality | First Party | 1 day | Triggers flag/reports modal on photo page after user logged-in |
+| gifFlagged | Functionality | First Party | session | Stores the last 10 gifs flagged by the user |
+| hideHomepageCarousel | Functionality | First Party | session | Cookie which will store status of the homepage content blocks closed by user to avoid displaying them. |
+| hideShortiesHomepage | Functionality | First Party | session | This cookie is used to determine whether to show or hide the Shorties video carousel based on user preferences. |
+| modelSignup | Functionality | First Party | session | This cookie helps us identify users who sign up through the Models page. |
+| nextCoPerfAdditionalIdModal | Functionality | First Party | 1 day | Scrolls to first co-performer that needs additional id's |
+| player\_version | Functionality | First Party | 1 day | Is used to open a PC modal on TV platform |
+| playlistShuffle\_\* | Functionality | First Party | session | Is used to determine which playlist the user is currently seeing. |
+| promotion-event-override | Functionality | First Party | 30 days | Is used for playlist management |
+| quickiesDDSeed | Functionality | First Party | 1 day | Used for surfacing content in Shorties |
+| referral | Functionality | First Party | 1 day | Stores a referral code |
+| skip\_thumb\_alert | Functionality | First Party | session | It is used to skip thumbnails |
+| STCtestcookie2 | Functionality | First Party | 30 days | test cookie |
+| TestCookieFunctionalityP | Functionality | First Party | 30 days | TestCookieFunctionalityP |
+| vcs | Functionality | First Party | 1 year | Video Category suggestion |
+| videoCategoryRated | Functionality | First Party | session | Remembers category rating |
+| videoPornstarRated | Functionality | First Party | session | Remembers pornstar rating |
+| videoProductionRated | Functionality | First Party | session | Remembers production rating |
+| videoRated | Functionality | First Party | session | Stores the last 10 videos rated by the user |
+| videoTagRated | Functionality | First Party | session | Remembers tag rating |
+| vlc | Functionality | First Party | 1 year | Save user likes when is logged out, so when login the liked videos will be saved and user will have access to these videos in liked videos history. |
+| vprds | Functionality | First Party | 1 year | Video Production suggestion |
+| vprss | Functionality | First Party | 1 year | Video Pornstar suggestion |
+| vts | Functionality | First Party | 1 year | Video Tag suggestion |
 
 ### Targeting/Advertising cookies 
 
@@ -133,63 +150,76 @@ These cookies enable us to make the Website more relevant to your interests and 
 
 If you choose to disable this type of cookies, you will still see advertisements, but they will be less relevant and will not be tailored to your interests.
 
-|     |     |     |     |     |
+| Cookie Name | Category | Party | Duration | Description |
 | --- | --- | --- | --- | --- |
-| **Cookie Domain** | **Cookie Name** | **Purpose** | **Cookies used** | **Duration** |
-| **Pornhub.com** | hideRecommendations | Is used to hide recommended videos if the user requested it | First Party | 31 days |
-| **Google.com** | \_Secure-3PAPISID, \_\_Secure-3PSID,  \_\_Secure-3PSIDCC | Build a profile of website visitor interests to show relevant and personalised ads through retargeting | Third Party | 2 years |
-| **Google.com** | \_\_Secure-1PAPISID | Build a profile of website visitor interests to show relevant and personalised ads through retargeting | Third Party | 13 months |
-| **Google.com** | \_\_Secure-1PSIDTS  \_\_Secure-3PSIDTS | Collects information about your interactions with Google services and ads. It is used to measure advertising effectiveness and deliver personalised content based on your interests | Third Party | 1 year |
-| **Twitter.com** | \_\_widgetsettings | Collects data on user behavior and interaction to optimize the website and make advertisement on the website more relevant | Third Party | Session |
-| **Pornhub.com** | aclid | It is used to serve Ads to the User | Third Party | Session |
-| **a.adtng.com, ads.trafficjunky.net** | adtool\_guid | It is used to serve Ads to the User | Third Party | 20 years |
-| **Google.com** | APISID | Stores user preferences and information when viewing pages with Google maps on them | Third Party | 2 years |
-| **Pornhub.com** | ats\_jp\_vkey | Tracking user last video page before user’s redirection to premium | First Party | 30 days |
-| **Pornhub.com** | bs,  bsdd | Provide tailored recommendations and searches to users | First Party | 1 year |
-| **www.sffsdvc.com** | AVPUID | Is used to identify the visitor across visits and devices, and allows the website to present the visitor with relevant advertisement | Third Party | 1 year |
-| **Pornhub.com** | htjf-mobile | This cookie is used to Hide the ad at the footer of the page when user reached a certain number of pageviews | First Party | 1 year |
-| **Pornhub.com** | ec\_exotracker | This cookie is used to track user’s referral code for premium signups | First Party | 1 day |
-| **etahub.com** | eta\_guid | This cookie is used to serve ads to the user | Third Party | 10 years |
-| **Twitter.com** | local\_storage\_support\_test | Allows the website to load faster by pre-loading certain procedures. | Third Party | 1 year |
-| **Google.com** | NID | It is set by Google and is used to store user preferences and information, such as language preferences and customized search results | Third Party | 6 months |
-| **pornhub.com** | pp-sid | It is used to display popups to the user | First Party | 1 day |
-| **pornhub.com** | promoTooltip | It is used to display promos to the User | First Party | 1 day |
-| **pornhub.com** | SignupUpgradeViewkey,  signupViewkey | Utilized to monitor the user's last video viewing page and present a join page including this video | First Party | 1 hour |
-| **pornhub.com** | tj\_UUID,  tj\_UUID\_v2 | Are used to serve ads to the Users | First Party | 30 days |
-| **pornhub.com** | trial-step1-modal-shown | This cookie is used to track user’s interaction with a promo modal | First Party | Session |
-| **pornhub.com** | twang5027 | This cookie is used to track user’s referral code for premium signups | First Party | 1 day |
-| **pornhub.com** | ua  | Sets a unique ID for the visitor, that allows third party advertisers to target the visitor with relevant advertisement | First Party | 1 day |
-| **srv272a.com** | ubc | It is used to serve ads to the user | Third Party | 1 year |
-| **pornhub.com** | UPDATE\_loadWidgetCached\_\* | Stores user's interest in videos for recommendation purposes | First Party | 30 minutes |
-| **srv272a.com** | UUID | Optimize ad relevance by collecting visitor data from websites | Third Party | 2 years |
-| **pornhub.com** | d\_uidb ,d\_uid | Is used for Target Purposes. It allows to make correlations of users across different domains for contextual segmentation. | First Party | 1 year |
-| **google.com** | SID | Provides ad delivery or retargeting, and fraud prevention. | Third Party | 13 months |
-| **pornhub.com** | lvv | Log the video views to the recommendation system | First Party | 1 year |
-| **pornhub.com** | sessid | This cookie send the session id to Traffic Junkie | First Party | 1 year |
+| adtool\_guid | Targeting | Third Party | 20 years | It is used to serve Ads to the User |
+| APISID | Targeting | Third Party | 2 years | Stores user preferences and information when viewing pages with Google maps on them. |
+| NID | Targeting | Third Party | 6 months | It is set by Google and is used to store user preferences and information, such as language preferences and customized search results. |
+| \_\_Secure-1PAPISID | Targeting | Third Party | 13 months | Build a profile of website visitor interests to show relevant and personalised ads through retargeting. |
+| \_\_Secure-1PSIDTS | Targeting | Third Party | 1 year | Collects information about your interactions with Google services and ads. It is used to measure advertising effectiveness and deliver personalised content based on your interests. |
+| \_\_Secure-3PAPISID | Targeting | Third Party | 2 years | Build a profile of website visitor interests to show relevant and personalised ads through retargeting. |
+| \_\_Secure-3PSID | Targeting | Third Party | 2 years | Build a profile of website visitor interests to show relevant and personalised ads through retargeting. |
+| \_\_Secure-3PSIDCC | Targeting | Third Party | 2 years | Build a profile of website visitor interests to show relevant and personalised ads through retargeting. |
+| aclid | Targeting | First Party | session | It is used to serve Ads to the User |
+| ats\_jp\_vkey | Targeting | First Party | 30 days | Tracking user last video page before user’s redirection to premium. |
+| bs  | Targeting | First Party | 1 year | Provide tailored recommendations and searches to users |
+| bsdd | Targeting | First Party | 1 year | Provide tailored recommendations and searches to users |
+| dynamicPremiumSection | Targeting | First Party | session | This cookie is used for Tracking/Advertising Purposes |
+| d\_fs | Targeting | First Party | session | This cookie is used to determine whether the next page visited belongs to a new session or the current session. |
+| d\_uid | Targeting | First Party | 1 year | Is used for Target Purposes. It allows to make correlations of users across different domains for contextual segmentation. |
+| d\_uidb | Targeting | First Party | 1 year | Is used for Target Purposes. It allows to make correlations of users across different domains for contextual segmentation. |
+| ec\_exotracker | Targeting | First Party | 1 day | This cookie is used to track user’s referral code for premium signups |
+| hideRecommendations | Targeting | First Party | 31 days | Is used to hide recommended videos if the user requested it |
+| lvv | Targeting | First Party | 1 year | Log the video views to the recommendation system |
+| pp-sid | Targeting | First Party | 1 day | It is used to display popups to the user |
+| promoTooltip | Targeting | First Party | 1 day | It is used to display promos to the User |
+| recommendationBannerViewCount | Targeting | First Party | 1 year | Used to count video views. After 5 views, a prompt may appear to reset your recommendations. If you close the prompt, the counter resets to 0. |
+| related\_search | Targeting | First Party | 30 days | This cookie is used to track related search criteria for the User. |
+| sessid | Targeting | First Party | 1 year | This cookie send the session id to Traffic Junkie |
+| signupUpgradeViewkey | Targeting | First Party | 1 hour | Utilized to monitor the user's last video viewing page and present a join page including this video. |
+| signupViewkey | Targeting | First Party | 1 hour | Utilized to monitor the user's last video viewing page and present a join page including this video. |
+| TestCookieTargetingP | Targeting | First Party | 30 days | TestCookieTargetingP |
+| tj\_UUID | Targeting | First Party | 30 days | Are used to serve ads to the Users. |
+| tj\_UUID\_v2 | Targeting | First Party | 30 days | Are used to serve ads to the Users. |
+| trial-step1-modal-shown | Targeting | First Party | session | This cookie is used to track user’s interaction with a promo modal. |
+| twang5027 | Targeting | First Party | 1 day | This cookie is used to track user’s referral code for premium signups |
+| ua  | Targeting | First Party | 1 day | Sets a unique ID for the visitor, that allows third party advertisers to target the visitor with relevant advertisement. |
+| UPDATE\_loadWidgetCached\_\* | Targeting | First Party | 30 minutes | Stores user's interest in videos for recommendation purposes |
+| ubc | Targeting | Third Party | 1 year | It is used to serve ads to the user |
+| UUID | Targeting | Third Party | 2 years | Optimize ad relevance by collecting visitor data from websites |
+| local\_storage\_support\_test | Targeting | Third Party | 1 year | Allows the website to load faster by pre-loading certain procedures. |
+| \_\_widgetsettings | Targeting | Third Party | session | Collects data on user behavior and interaction to optimize the website and make advertisement on the website more relevant. |
+| AVPUID | Targeting | Third Party | 1 year | Is used to identify the visitor across visits and devices, and allows the website to present the visitor with relevant advertisement |
 
 ### Analytics cookies 
 
 These cookies allow us to recognize and count the number of users and to see how users use and explore the Website, for example they allow us to carry out statistical analysis of page use, interactions, and paths a user takes through the Website to improve the performance of our Website. This is known as ‘digital analytics,’ where this information allows us to know what content on our Website is the most and least popular.  Additionally, we use third party session recording technologies that help us better understand our users’ experience, however, the recording data is pseudonymized. 
 
-|     |     |     |     |     |
+| Cookie Name | Category | Party | Duration | Description |
 | --- | --- | --- | --- | --- |
-| **Cookie Domain** | **Cookie Name** | **Purpose** | **Cookies used** | **Duration** |
-| **Pornhub.com** | \_ga | Is set by Google Analytics and is used to distinguish unique users by assigning a randomly generated number as a client identifier | First Party | 2 years |
-| **Pornhub.com** | \_gat | Is used to throttle the request rate - limiting the collection of data on high traffic sites | First Party | 1 day |
-| **Pornhub.com** | \_gid | Is set by Google Analytics and is used to distinguish unique users by assigning a randomly generated number as a client identifier | First Party | 1 day |
-| **Google.com** | 1P\_JAR | Is used for carrying out information about how the end user uses the website and any advertising that the end user may have seen before visiting the website | Third Party | 30 days |
-| **Google.com** | AID, CONSENT | Set a unique ID to remember your preferences and other information such as website statistics and track conversion rates | Third Party | Session |
-| **Google.com** | ANID | Sets a unique ID to remember your preferences and other information such as website statistics and track conversion rates | Third Party | 2 years |
-| **Pornhub.com** | etavt | Is used for Analytics Purposes | First Party | Session |
-| **Google.com** | OGPC | Stores preferences and user’s information each time they visit web pages containing geographical maps of Google Maps | Third Party | 30 days |
-| **as.2020mustang.com** | ust | Is used for Analytics Purposes | Third Party | 10 years |
-| **Pornhub.com** | last\_vote\_nominee\_id | Stores the last nominee the user voted for during the PH awards | First Party | 1 minute |
-| **Pornhub.com** | musent | Is used to track User Agent detection probe requests | First Party | 1 hour |
-| **Pornhub.com** | \_ga\_\* | Is a specialized type of tracking software tool created by Google Analytics. It’s designed to help website owners measure and analyze how users interact with their site content | First Party | 13 months |
-| **Google.com** | \_\_Secure-1PSID | Is set by Google and is used to authenticate users, store session preferences, and perform security measures | Third Party | 13 months |
-| **Google.com** | \_\_Secure-1PSIDCC | Is set by Google and is used to protect users' data from unauthorized access | Third Party | 12 months |
-| **Google.com** | \_\_Secure-ENID | Is set by Google and is used to store user preferences and information, such as language preferences and customized search results | Third Party | 1 year |
-| **pornhub.com** | \_hjSessionUser\_1180136 | Set when a user first lands on a page. Ensures data from subsequent visits to the same site are attributed to the same user ID. | First Party | 1 year |
+| 1P\_JAR | Analytics | Third Party | 30 days | Is used for carrying out information about how the end user uses the website and any advertising that the end user may have seen before visiting the website. |
+| AID | Analytics | Third Party | session | Set a unique ID to remember your preferences and other information such as website statistics and track conversion rates. |
+| ANID | Analytics | Third Party | 2 years | Sets a unique ID to remember your preferences and other information such as website statistics and track conversion rates. |
+| CONSENT | Analytics | Third Party | session | Set a unique ID to remember your preferences and other information such as website statistics and track conversion rates. |
+| OGPC | Analytics | Third Party | 30 days | Stores preferences and user’s information each time they visit web pages containing geographical maps of Google Maps. |
+| \_Secure-1PSID | Analytics | Third Party | 13 months | Is set by Google and is used to authenticate users, store session preferences, and perform security measures. |
+| \_Secure-ENID | Analytics | Third Party | 1 year | Is set by Google and is used to store user preferences and information, such as language preferences and customized search results. |
+| \_\_Secure-1PSIDCC | Analytics | Third Party | 12 months | Is set by Google and is used to protect users' data from unauthorized access. |
+| cts\_\_b | Analytics | First Party | session | User interface customization cookies retain user preferences to provide personalized content aligned with individual interests |
+| cts\_\_g | Analytics | First Party | session | User interface customization cookies retain user preferences to provide personalized content aligned with individual interests |
+| cts\_\_l | Analytics | First Party | session | User interface customization cookies retain user preferences to provide personalized content aligned with individual interests |
+| cts\_\_t | Analytics | First Party | session | User interface customization cookies retain user preferences to provide personalized content aligned with individual interests |
+| etavt | Analytics | First Party | session | Is used for Analytics Purposes |
+| last\_vote\_nominee\_id | Analytics | First Party | 1 minute | Stores the last nominee the user voted for during the PH awards |
+| musent | Analytics | First Party | 1 hour | Is used to track User Agent detection probe requests |
+| pwa | Analytics | First Party | session | Helps us analyze user interactions by distinguishing different access methods, allowing us to enhance the overall experience. |
+| TestCookieAnalyticsP | Analytics | First Party | 30 days | TestCookieAnalyticsP |
+| tj\_ref\_land | Analytics | First Party | 1 year | Cookie for storing the ref and landing page for each user session |
+| \_ga | Analytics | First Party | 2 years | Is set by Google Analytics and is used to distinguish unique users by assigning a randomly generated number as a client identifier. |
+| \_gat | Analytics | First Party | 1 day | Is used to throttle the request rate - limiting the collection of data on high traffic sites. |
+| \_ga\_\* | Analytics | First Party | 14 months | Is a specialized type of tracking software tool created by Google Analytics. It’s designed to help website owners measure and analyze how users interact with their site content |
+| \_gid | Analytics | First Party | 1 day | Is set by Google Analytics and is used to distinguish unique users by assigning a randomly generated number as a client identifier. |
+| \_hjSessionUser\_1180136 | Analytics | First Party | 1 year | Set when a user first lands on a page. Ensures data from subsequent visits to the same site are attributed to the same user ID. |
 
 ### Third Party Cookies 
 
@@ -209,27 +239,44 @@ To view an overview of your Google Analytics cookie please go here: 
 
 ### Local Storage  
 
-|     |     |     |     |     |
+| Name | Category | Party | Type | Description |
 | --- | --- | --- | --- | --- |
-| **Local Storage Domain** | **Local Storage Name** | **Local Storage Purpose** | **Used** | **Type** |
-| **www.pornhub.com** | storage\_test, \_\_storage\_test\_\_ | Is used is used to detect if Local Storage works in browser | First Party | Essential |
-| **www.pornhub.com** | LsAccessSuccess, enableStorage | Is used to detect if Local Storage works in browser | First Party | Essential |
-| **www.pornhub.com** | covidPageViewCount | Is used to show FreeCovidUpgrade Modal on every 10th page load | First Party | Essential |
-| **www.pornhub.com** | search, searches | Is used to save previous search term/terms to let user select own previous searches | First Party | Non-Essential |
-| **www.pornhub.com** | recentSearch | Stores list of recent searches which is showed in search drop-down list | First Party | Non-Essential |
-| **www.pornhub.com** | phLivePlayerQuality | Is used to set video quality for Live Player | First Party | Essential |
-| **www.pornhub.com** | commentsReported | Is used to save a flag which comments are already reported by user to avoid spamming/repeated reports on the playlist view mode | First Party | Essential |
-| **www.pornhub.com** | playlistRated | Is used to saving data about already rated playlist to give visual response to the user | First Party | Essential |
-| **www.pornhub.com** | dataProductID | Is used to temporary storing price point product ID selection on the Premium Signup/Join Pages | First Party | Essential |
-| **www.pornhub.com** | trialBottomNotificationHidden | Is used to show/hide trial expiration notification modal | First Party | Essential |
-| **www.pornhub.com** | ISP\_INFO\_SEND | Is used to send ISP information to Google Analytics just once per session, not with every request | First Party | Non-Essential |
-| **www.pornhub.com** | notLoggedIn | Is used to initialize report modal for non-logged in users | First Party | Essential |
-| **www.pornhub.com** | SavedData,  videoOffset | Is used to save/restore data and position of the profile page when user navigates using back/forward browser buttons | First Party | Essential |
-| **www.pornhub.com** | promoBannerPersistant | Is used to show/hide Premium promo banner set in persistent mode | First Party | Non-Essential |
-| **www.pornhub.com** | 'premiumPromoBanner'+promobannerId | Is used to show/hide premium promo banner not in persistent mode | First Party | Non-Essential |
-| **www.pornhub.com** | 'playlist\_shuffle\_' + playlistId | Is used to store randomized playlist video order when user uses Shuffle function in the playlist carousel | First Party | Essential |
-| **www.pornhub.com** | favoritesRedirect | Is used to automatically favourite video when non-logged in user clicks on the favourite button and logs in | First Party | Non-Essential |
-| **www.pornhub.com** | mgp\_player\* | Are used to hold information about the media player of the website | First Party | Essential |
+| commentsReported | Essential | First Party | forever | Is used to save a flag which comments are already reported by user to avoid spamming/repeated reports on the playlist view mode |
+| dataProductID | Essential | First Party | limited | Is used to temporary storing price point product ID selection on the Premium Signup/Join Pages. |
+| enableStorage | Essential | First Party | limited | Is used to detect if LocalStorage works in browser. |
+| favoritesRedirect | Essential | First Party | session | Is used to automatically favourite vide when unlogged user clicks on the favourite button and logs in |
+| hornhub\_overlay | Essential | First Party | forever | Description coming soon. |
+| LsAccessSuccess | Essential | First Party | limited | Is used to detect if LocalStorage works in browser. |
+| mgp\_player.adaptive | Essential | First Party | forever | Are used to hold information about the media player of the website |
+| mgp\_player.adRolls | Essential | First Party | forever | Are used to hold information about the media player of the website |
+| mgp\_player.autoplay | Essential | First Party | forever | Are used to hold information about the media player of the website |
+| mgp\_player.buildNumber | Essential | First Party | forever | Are used to hold information about the media player of the website |
+| mgp\_player.cinema | Essential | First Party | forever | Are used to hold information about the media player of the website |
+| mgp\_player.closedCaptions | Essential | First Party | forever | Are used to hold information about the media player of the website |
+| mgp\_player.debugPanel | Essential | First Party | forever | Are used to hold information about the media player of the website |
+| mgp\_player.disableExternalCdn | Essential | First Party | forever | Are used to hold information about the media player of the website |
+| mgp\_player.focusedPlayer | Essential | First Party | forever | Are used to hold information about the media player of the website |
+| mgp\_player.hotspots | Essential | First Party | forever | Are used to hold information about the media player of the website |
+| mgp\_player.oneHand | Essential | First Party | forever | Are used to hold information about the media player of the website |
+| mgp\_player.playbackRate | Essential | First Party | forever | Are used to hold information about the media player of the website |
+| mgp\_player.playbackTracking | Essential | First Party | forever | Are used to hold information about the media player of the website |
+| mgp\_player.quality | Essential | First Party | forever | Are used to hold information about the media player of the website |
+| mgp\_player.version | Essential | First Party | forever | Are used to hold information about the media player of the website |
+| mgp\_player.volume | Essential | First Party | forever | Are used to hold information about the media player of the website |
+| notLoggedIn | Essential | First Party | session | Is used to initialize report modal for non-logged in users |
+| playlist\_shuffle\_' + playlistId | Essential | First Party | forever | Is used to store randomized playlist video order when user uses Shuffle function in the playlist carouse |
+| premiumPromoBanner'+promobannerId | Essential | First Party | session | Description coming soon. |
+| promoBannerPersistant | Essential | First Party | session | Description coming soon. |
+| puTargetURL | Essential | First Party | limited | Is used on Modbile Devices to keep previous URL when popunder is opened. |
+| savedData | Essential | First Party | session | Is used to save/restore data and position of the profile page when user navigates using back/forward browser buttons |
+| streamer\_id (unique key per streamer) | Essential | First Party | limited | Is used to cache information about streaming to display stream stats in the header |
+| trialBottomNotificationHidden | Essential | First Party | session | Description coming soon. |
+| videoOffset | Essential | First Party | session | Is used to save/restore data and position of the profile page when user navigates using back/forward browser buttons |
+| covidPageViewCount | Non-essential | First Party | limited | Description coming soon. |
+| ISP\_INFO\_SEND | Non-essential | First Party | session | Is used to send ISP information to Google Analytics just once per session, not with every request |
+| playlistRated | Non-essential | First Party | forever | Is used to saving data about already rated playlist to give visual responce to the user |
+| search | Non-essential | First Party | forever | Is used to save previous search term/terms to let user select own previous searches |
+| searches | Non-essential | First Party | forever | Is used to save previous search term/terms to let user select own previous searches |
 
 ### How To Control and Delete Cookies 
 
