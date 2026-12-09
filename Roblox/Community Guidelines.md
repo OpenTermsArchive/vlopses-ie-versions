@@ -437,9 +437,9 @@ Roblox games are considered social hangouts where the primary theme or activity 
 
 Social hangouts that include private spaces (e.g. bedrooms or bathrooms) are 18+ Age-Restricted. AI Interaction
 
-Roblox games may include generative AI components for users to interact with. However, if the interaction between users and the AI model is extended, the game will be Restricted if it meets at least one of the following criteria:
+Roblox games may include generative AI components for users to interact with. However, if the interaction between users and the AI model is extended, the game will be Restricted. Extended AI interaction meets at least one of the following criteria:
 
-*   The game's main purpose is to interact with a generative AI bot or character. Users can interact with the AI continuously with no time limit.
+*   The game's main purpose is to interact with a generative AI bot or character. 
 *   The game features cross-session memory where the game saves the context of a user's prior interactions with AI and loads it on subsequent sessions.
 
 - - -
