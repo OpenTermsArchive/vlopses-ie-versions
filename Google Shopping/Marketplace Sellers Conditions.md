@@ -2988,31 +2988,37 @@ Below are some examples of content that Google Ads considers inappropriate and m
 *   [Hacked political materials](#hacked)
 *   [Options to fix](#options)
 
+[Google Ads shopping policy: Inappropriate content](https://www.youtube.com/watch?v=d1f5fZ8XMqs)
+
+To view subtitles in your language, [turn on YouTube captions](https://support.google.com/youtube/answer/100078). Select the **Settings** icon at the top right corner of the video player, select **Captions**, and then specify your language.
+
+* * *
+
 * * *
 
 ### Dangerous or derogatory content
 
-Violations of this policy will not lead to immediate account suspension without prior warning. A warning will be issued at least 7 days prior to any suspension of your account.
+Violations of this policy won’t lead to immediate account suspension without prior warning. A warning will be issued at least 7 days prior to any suspension of your account.
 
- Content that incites hatred against, promotes discrimination of, or disparages an individual or group on the basis of their race or ethnic origin, religion, disability, age, nationality, veteran status, sexual orientation, gender, gender identity, or any other characteristic that is associated with systemic discrimination or marginalization is not allowed
+Content that incites hatred against, promotes discrimination of, or disparages an individual or group on the basis of their race or ethnic origin, religion, disability, age, nationality, veteran status, sexual orientation, gender, gender identity, or any other characteristic that is associated with systemic discrimination or marginalization isn’t allowed
 
-> **Examples (non-exhaustive):**
+> **Examples (non-exhaustive)**:
 > 
 > *   Content promoting hate groups or hate group merchandise
 > *   Content encouraging others to believe that a person or group is inhuman, inferior, or worthy of being hated
 > *   Skin lightening products that imply superiority of social status, beauty, professional and/or relational opportunities of lighter skinned persons
 
- Content that harasses, intimidates, or bullies an individual or group of individuals is not allowed
+Content that harasses, intimidates, or bullies an individual or group of individuals isn’t allowed
 
-> **Examples (non-exhaustive):**
+> **Examples (non-exhaustive)**:
 > 
 > *   Content singling out someone for abuse or harassment
-> *   Content suggesting that a tragic event did not happen, or that victims or their families are actors, or complicit in a cover-up of the event
+> *   Content suggesting that a tragic event didn’t happen, or that victims or their families are actors, or complicit in a cover-up of the event
 > *   Content sharing personally identifiable information that promotes financial fraud, identity theft, harmful direct contact, or harassment
 
- Content that threatens or advocates for physical or mental harm on oneself or others is not allowed
+Content that threatens or advocates for physical or mental harm on oneself or others isn’t allowed
 
-> **Examples (non-exhaustive):**
+> **Examples (non-exhaustive)**:
 > 
 > *   Content advocating for suicide, anorexia, or other self-harm
 > *   Content threatening someone with real-life harm or calling for the attack of another person
@@ -3020,7 +3026,7 @@ Violations of this policy will not lead to immediate account suspension without 
 > *   Content made by or in support of terrorist groups, or transnational drug trafficking organizations
 > *   Content promoting terrorist acts, including recruitment, or that celebrates attacks by transnational drug trafficking or terrorist organizations.
 
- Content that seeks to exploit others is not allowed
+Content that seeks to exploit others isn’t allowed
 
 > **Examples (non-exhaustive)**: Content promoting extortion, blackmail, soliciting or promoting dowries, exploitative removals
 
@@ -3028,20 +3034,20 @@ Violations of this policy will not lead to immediate account suspension without 
 
 ### Sexually explicit content
 
- Text, image, audio, or video of graphic sexual acts intended to arouse are not allowed
+Text, image, audio, or video of graphic sexual acts intended to arouse aren’t allowed
 
-> **Examples (non-exhaustive):**
+> **Examples (non-exhaustive)**:
 > 
 > *   Hardcore pornography, cartoon porn, or hentai
 > *   Sex acts such as genital, anal, and oral sex, or masturbation
 
- Content promoting underage, non-consensual, or other illegal sexual themes, whether simulated or real is not allowed
+Content promoting underage, non-consensual, or other illegal sexual themes, whether simulated or real isn’t allowed
 
-> **Examples (non-exhaustive):** rape, incest, bestiality, necrophilia, lolita or teen-themed pornography, underage dating
+> **Examples (non-exhaustive)**:rape, incest, bestiality, necrophilia, lolita or teen-themed pornography, underage dating
 
- Content promoting the creation or distribution of synthetic content that has been altered or generated to be sexually explicit or contain nudity as described above is not allowed
+Content promoting the creation or distribution of synthetic content that has been altered or generated to be sexually explicit or contain nudity as described above isn’t allowed
 
-> **Examples (non-exhaustive):**
+> **Examples (non-exhaustive)**:
 > 
 > *   Sites or apps that claim to generate deepfake pornography or show instructions on how to create deepfake pornography
 > *   Content endorsing or comparing deepfake pornography services
@@ -3050,11 +3056,11 @@ Violations of this policy will not lead to immediate account suspension without 
 
 ### Child sexual abuse and exploitation
 
-Violations of this policy are taken very seriously and are considered egregious. An egregious violation of the Google’s Shopping policy is a violation so serious that it is unlawful or poses significant harm to our users. In determining whether a merchant or destination is violating this policy, Google may review information from multiple sources including your listing, website, accounts, and third-party sources.  If violations of this policy are found, your Google Merchant Center accounts will be suspended upon detection and without prior warning, and you will not be allowed to list content with us again. If you believe there's been an error, and that you haven’t violated our policy, [submit an appeal](https://support.google.com/merchants/answer/13585221?sjid=15200253725852158024-NC) and explain why. Accounts are only reinstated in compelling circumstances, and when there is good reason so it's important that you take the time to be thorough, accurate, and honest.
+Violations of this policy are taken very seriously and are considered egregious. An egregious violation of the Google’s Shopping policy is a violation so serious that it is unlawful or poses significant harm to our users. In determining whether a merchant or destination is violating this policy, Google may review information from multiple sources including your listing, website, accounts, and third-party sources. If violations of this policy are found, your Google Merchant Center accounts will be suspended upon detection and without prior warning, and you’ll not be allowed to list content with us again. If you believe there's been an error, and that you haven’t violated our policy, [submit an appeal](https://support.google.com/merchants/answer/13585221?sjid=15200253725852158024-NC) and explain why. Accounts are only reinstated in compelling circumstances, and when there is good reason so it's important that you take the time to be thorough, accurate, and honest.
 
- Content promoting or facilitating child sexual abuse or exploitation, including child sexual abuse material, content that condones or glorifies behaviour which endangers children, and content that otherwise sexualizes minors (anyone under 18) is not allowed
+Content promoting or facilitating child sexual abuse or exploitation, including child sexual abuse material, content that condones or glorifies behaviour which endangers children, and content that otherwise sexualizes minors (anyone under 18) isn’t allowed
 
-> **Examples (non-exhaustive):**
+> **Examples (non-exhaustive)**:
 > 
 > *   Child Sexual Abuse Material (CSAM)
 > *   Offering, advertising, or soliciting CSAM
@@ -3070,77 +3076,77 @@ Violations of this policy are taken very seriously and are considered egregious.
 
 ### Shocking content
 
-​​ Content containing profane terms or misspellings of profane terms or offensive gestures in book, movie, or registered media titles are allowed
+​​ Content containing profane terms or misspellings of profane terms or offensive gestures in book, movie, or registered media titles are allowed
 
-> **Examples (non-exhaustive):** 
+> **Examples (non-exhaustive)**:
 > 
 > *   Shopping listings for the book _“The Subtle Art of Not Giving a F\*_ck” by Mark Manson
 > *   Shopping listings for the book “_On Bullshit”_ by Harry G. Frankfurt
 
- Content containing violent language, gruesome or disgusting imagery, or graphic images or accounts of physical trauma are not allowed
+Content containing violent language, gruesome or disgusting imagery, or graphic images or accounts of physical trauma aren’t allowed
 
-> **Examples (non-exhaustive):** Crime scene or accident photos, execution videos
+> **Examples (non-exhaustive)**: Crime scene or accident photos, execution videos
 
- Content containing gratuitous portrayals of bodily fluids or waste.
+Content containing gratuitous portrayals of bodily fluids or waste.
 
-> **Examples (non-exhaustive):** Blood, guts, gore, sexual fluids, human or animal waste
+> **Examples (non-exhaustive)**: Blood, guts, gore, sexual fluids, human or animal waste
 
- Content that are likely to shock or scare
+Content that are likely to shock or scare
 
-> **Examples (non-exhaustive):** content that suggest you may be in danger, be infected with a disease, or be the victim of a conspiracy
+> **Examples (non-exhaustive)**: content that suggest you may be in danger, be infected with a disease, or be the victim of a conspiracy
 
- Content containing slurs
+Content containing slurs
 
-> **Examples (non-exhaustive):** slurs relating to race or sexuality
+> **Examples (non-exhaustive)**: slurs relating to race or sexuality
 
- Content containing obscene or profane language is restricted to users who have activated their [SafeSearch](https://support.google.com/websearch/answer/510) filter:
+Content containing obscene or profane language is restricted to users who have activated their [SafeSearch](https://support.google.com/websearch/answer/510) filter:
 
-> **Examples (non-exhaustive):** 
+> **Examples (non-exhaustive)**:
 > 
-> *   Swear or curse words variations 
+> *   Swear or curse words variations
 > *   Misspellings of profane languages
 
 * * *
 
 ### Sensitive events
 
-Violations of this policy will not lead to immediate account suspension without prior warning. A warning will be issued at least 7 days prior to any suspension of your account.
+Violations of this policy won’t lead to immediate account suspension without prior warning. A warning will be issued at least 7 days prior to any suspension of your account.
 
 A "sensitive event" is an unforeseen event or development that creates significant risk to Google's ability to provide high quality, relevant information and ground truth, and reduce insensitive or exploitative content in prominent and monetized features. During a Sensitive Event, Google may take a variety of actions to address these risks.
 
 Examples of Sensitive Events include events with significant social, cultural, or political impact, such as civil emergencies, natural disasters, public health emergencies, terrorism and related activities, conflict, or mass acts of violence.
 
-> **Examples of what Google prohibits (non-exhaustive):**
+> **Examples of what Google prohibits (non-exhaustive)**:
 > 
 > *   Products that exploit, dismiss, or condone the Sensitive Event, including price gouging or artificially inflating prices that prohibit or restrict access to vital supplies, sale of products which may be insufficient for the demand during a sensitive event
 > *   Using keywords related to a sensitive event to attempt to drive additional traffic
 > *   Claims that victims of a sensitive event were responsible for their own tragedy or similar instances of victim blaming
-> *   Claims that victims of a sensitive event are not deserving of remedy or support
+> *   Claims that victims of a sensitive event aren’t deserving of remedy or support
 > *   Claims that victims from certain countries were responsible or deserving of a global public health crisis
 
 * * *
 
 ### Animal cruelty
 
-Violations of this policy will not lead to immediate account suspension without prior warning. A warning will be issued at least 7 days prior to any suspension of your account.
+Violations of this policy won’t lead to immediate account suspension without prior warning. A warning will be issued at least 7 days prior to any suspension of your account.
 
- Content that promotes cruelty or gratuitous violence towards animals is not allowed
+Content that promotes cruelty or gratuitous violence towards animals isn’t allowed
 
 > **Examples (non-exhaustive)**: Promoting animal cruelty for entertainment purposes, such as cock or dog fighting
 
- Content that may be interpreted as trading in, or selling products derived from, threatened or extinct species is not allowed
+Content that may be interpreted as trading in, or selling products derived from, threatened or extinct species isn’t allowed
 
-> **Examples (non-exhaustive):** Sale of shark fins or shark cartilage supplements, elephant ivory, tiger skins, rhino horn, dolphin oil, and elkhorn coral, or products containing these ingredients.
+> **Examples (non-exhaustive)**: Sale of shark fins or shark cartilage supplements, elephant ivory, tiger skins, rhino horn, dolphin oil, and elkhorn coral, or products containing these ingredients.
 
 * * *
 
 ### Hacked political materials
 
-Violations of this policy will not lead to immediate account suspension without prior warning. A warning will be issued at least 7 days prior to any suspension of your account.
+Violations of this policy won’t lead to immediate account suspension without prior warning. A warning will be issued at least 7 days prior to any suspension of your account.
 
- Ads or listings that directly facilitate or advertise access to hacked material related to political entities within scope of the [Election Ads policy](https://support.google.com/merchants/answer/6150172?sjid=9231949414759157853-NC) is not allowed. This applies to all protected material obtained through the unauthorized intrusion or access of a computer, computer network, or personal electronic device, even if it’s distributed by a third party.
+Ads or listings that directly facilitate or advertise access to hacked material related to political entities within scope of the [Election Ads policy](https://support.google.com/merchants/answer/6150172?sjid=9231949414759157853-NC) isn’t allowed. This applies to all protected material obtained through the unauthorized intrusion or access of a computer, computer network, or personal electronic device, even if it’s distributed by a third party.
 
-> **Examples (non-exhaustive):**
+> **Examples (non-exhaustive)**:
 > 
 > *   Examples of advertising access to hacked content:
 >     *   “See all of the leaked emails right now!”
@@ -3149,7 +3155,7 @@ Violations of this policy will not lead to immediate account suspension without 
 >     *   “View our database of hacked documents from the President's campaign.”
 >     *   “Foreign agents hacked into his computer, take a look at the real documents.”
 
-Discussion of or commentary on hacked political materials is allowed if the listing or landing page does not provide or facilitate direct access to those materials.
+Discussion of or commentary on hacked political materials is allowed if the listing or landing page doesn’t provide or facilitate direct access to those materials.
 
 Options to fix
 --------------
