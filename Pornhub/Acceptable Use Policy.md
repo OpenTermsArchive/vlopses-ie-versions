@@ -465,7 +465,7 @@ Launched in 2020, our Trusted Flagger Program is now comprised of 55 members spa
 Child Sexual Abuse Material Policy
 ==================================
 
-**November 2025**
+**December 2026**
 
 _**We maintain a zero-tolerance policy towards any material that sexualizes, sexually exploits, or endangers**_ _**children on our platform, and we actively work to detect and remove such material. If we find or are made aware of it, we will report it.**_
 
@@ -502,7 +502,9 @@ All complaints and reports to Pornhub are kept confidential and are reviewed by 
 
 We have strict policies, operational mechanisms, and technologies in place to tackle and take swift action against CSAM. We also cooperate with law enforcement investigations and promptly respond to valid legal requests received to assist in combating the dissemination of CSAM on our platform.
 
-Our team of human moderators work around the clock to review all content uploaded to help prevent any content which may be in violation of our CSAM or other policies, from appearing on our platform. Additionally, when we are alerted to an actual or potential instance of CSAM appearing on the platform, we remove and investigate the content and report any material identified as CSAM to NCMEC. As part of our ongoing efforts, we regularly audit our websites to update and expand our list of banned search words, titles, and tags, helping to ensure our community remains safe, inclusive, diverse, and free from abusive and illegal content.
+Our team of human moderators and support staff work 24 hours a day, 7 days a week to approve content for publication on our platform if it adheres to our [Terms of Service](https://www.pornhub.com/information/terms "https://www.pornhub.com/information/terms"). Our moderators also review and remove content that does not comply with our [Terms of Service](https://www.pornhub.com/information/terms "https://www.pornhub.com/information/terms"), which may be identified during the content approval process, through ongoing content auditing, or when content is flagged for review.
+
+When we are alerted to an actual or potential instance of CSAM appearing on the platform, we remove and investigate the content and report any material identified as CSAM to NCMEC. As part of our ongoing efforts, we regularly audit our websites to update and expand our list of banned search words, titles, and tags, helping to ensure our community remains safe, inclusive, diverse, and free from abusive and illegal content.
 
 In conjunction with our team of human moderators and regular audits of our platform, we also rely on innovative industry-standard technical tools to assist in identifying, reporting, and removing CSAM and other types of illegal content from our platform. We use automated detection technologies as added layers of protection to better guard against CSAM on our platform.
 
