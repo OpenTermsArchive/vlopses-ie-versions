@@ -4074,9 +4074,9 @@ Promotions must add value
 *   Promotions must provide a monetary discount or an additional good or service not normally associated with the purchase.
 *   All promotions are applied at checkout or point of sale.
 *   Discount percentages must be whole numbers, decimals are not allowed.
-*   **Next-Purchase discounts and coupons**: Promotions offering a discount or coupon code toward a customer's next purchase are eligible, provided the future discount meets the minimum 5% or $5 value threshold. The receipt of the next-purchase coupon or gift card must be clearly confirmed in the cart or at checkout.
+*   **Next-Purchase discounts and coupons**: Promotions offering a discount or coupon code toward a customer's next purchase are eligible, provided the future discount meets the minimum 5% or the equivalent of $5 USD in local currency. The receipt of the next-purchase coupon or gift card must be clearly confirmed in the cart or at checkout.
 *   **Subscription and auto-delivery discounts**: Promotions offering a percentage or monetary discount on subscription fees or recurring auto-delivery orders (for example, 'Subscribe and save 15%') are supported.
-*   **Cashbacks are eligible**. For percentage cashback, you must clearly state any minimum purchase threshold in your title (for example, "5% cashback on orders over $50").
+*   **Cashbacks are eligible**. For percentage cashback, you must clearly state any minimum purchase threshold or condition in your title (for example, "5% cashback on orders over $50"). Learn how to [Get Started with Promotions](https://support.google.com/merchants/answer/13422697) for exceptions.
 
 ### Promotions **can't** be
 
@@ -4141,11 +4141,12 @@ Read our [editorial requirements](https://support.google.com/merchants/answer/28
 |     |     |
 | --- | --- |
 | **Allowed abbreviations** | **Prohibited abbreviations** |
-| BOGO (Buy One Get One) | Purch (must spell out "purchase") |
-| B1G1 (Buy One Get One) | int |
-| MRP (Maximum retail price) | Ship (must spell out "shipping" when used standalone) |
-| MSRP (Manufacturer's suggested retail price) | GWP (must spell out "gift with purchase") |
-| W or w/ (with or without) | Abbreviated month names (like Jan, Dec) |
+| Abbreviated month names (like Jan, Dec), but not required | Purch (must spell out "purchase") |
+| BOGO (Buy One Get One) | int |
+| B1G1 (Buy One Get One) | Ship (must spell out "shipping" when used standalone) |
+| MRP (Maximum retail price) | GWP (must spell out "gift with purchase") |
+| MSRP (Manufacturer's suggested retail price) |     |
+| W or w/ (with or without) |     |
 | Thru (through) |     |
 | Qty (quantity) |     |
 | Pc (piece) |     |
@@ -4199,7 +4200,7 @@ Promotions must be generally accessible to all customers. Promotions available o
 
 Although you can't require users to sign up for a paid membership in order to redeem a promotion, you can offer promotions for discounts on membership fees. For example, a 20% discount on annual membership fees. You're able to offer promotions applicable to free membership programs as long as the condition is specified in the title. We also allow a free or discounted trial period for subscription services as a promotion.
 
-Promotions with additional requirements like subscribe and save, first order, sign up for email, and text are allowed. Make sure these requirements are specified in the promotion creation flow.
+Promotions with additional requirements like subscribe and save, first order, sign up for email, and text are allowed. Make sure these requirements are specified in the promotion creation flow. Review the [1st Order Promotion](https://support.google.com/merchants/answer/16310477) article for recommendations.
 
 If you’re using Performance Max or Standard Shopping campaigns in your Google Ads account, we recommend that you set up [1st Order Promotion](https://support.google.com/merchants/answer/16310477) and set up a new customer acquisition goal to help increase the number of new customers your campaigns acquire. [Learn more about the new customer acquisition goal](https://support.google.com/google-ads/answer/12080169).
 
@@ -4207,7 +4208,7 @@ If you’re using Performance Max or Standard Shopping campaigns in your Google 
 
 While promotions restricted to specific payment methods are generally prohibited, the following exceptions apply:
 
-*   **India (IN)**: Bank and payment promotions—including discounts tied to specific credit/debit cards or No-Cost EMI (Equated Monthly Installment) plans that provide an additional monetary discount—are permitted.
+*   **India (IN)**: Bank, card, and payment promotions, including discounts tied to specific credit/debit cards or No-Cost EMI (Equated Monthly Installment) plans that provide an additional monetary discount, are permitted.
 *   **Brazil (BR)**: Payment method promotions, including digital wallet cashback offers (such as PicPay), are permitted.
 
 * * *
@@ -4235,7 +4236,7 @@ Receipt of free gifts, gift cards or e-cards can be displayed on the product lan
 *   Cart or basket
 *   Checkout page
 
-**Note**: Free gift cards for stores other than your own are not permissible. Additionally, sample products or trials don’t qualify as free gifts. Store credit and reward points are permissible only in monetary value. To review title guidelines for gifts, refer to the [editorial requirements](https://support.google.com/merchants/answer/2877578).
+**Note**: Free gift cards for stores other than your own are not permissible. Additionally, sample products or trials don’t qualify as free gifts. Store credit promotions are allowed if membership/signup is free and disclosed. Reward points are allowed only for combined promotions. To review title guidelines for gifts, refer to the [editorial requirements](https://support.google.com/merchants/answer/2877578).
 
 **Note**: Free gifts must be explicitly identified by product type or brand in the title. Generic descriptions such as “Free gift with purchase” are not allowed.
 
@@ -4246,13 +4247,11 @@ Include redemption code for shipping promotions
 
 A standalone shipping promotion must have a valid redemption code to be considered an added value, unless one of the following exceptions applies:
 
-*   **Combined promotions**: When free or discounted shipping is bundled with another eligible monetary discount (for example, '10% off + Free Shipping'), a separate redemption code for shipping is not required.
+*   **Combined promotions**: When free or discounted shipping is bundled with another eligible monetary discount (for example, “10% off + Free Shipping”), a separate redemption code for shipping isn't required. Learn more about [combined promotions policies](https://support.google.com/merchants/answer/2877565#combinedpromotion).
 
-If free shipping is already offered on your site at a certain threshold without a code, you can still offer free shipping at a lower amount as long as it's associated with a code.
+If free shipping is already offered on your site at a certain threshold without a code, you can still offer free shipping at a lower amount as long as it's associated with a code. For example, if free shipping is already given for orders $45+ without a code and you'd like for free shipping to be given at $35+ with a code, you should only map the promotion to items that are priced below $45.
 
 **Note**: If your promotion offers shipping at a lower threshold, promotions shouldn’t be tied to items priced above the normally offered threshold. The promotion must have a product applicability of `Specific products` and be mapped only to products that are priced below the offered amount.
-
-For example, if free shipping is already given for orders $45+ without a code and you'd like for free shipping to be given at $35+ with a code, you should only map the promotion to items that are priced below $45.
 
 * * *
 
@@ -4267,7 +4266,7 @@ If promotion is eligible for curbside pickup, the promotion URL page should clea
 
 ### Cashback policies
 
-Cashback is an eligible promotion structure and that percentage cashback requires a minimum purchase condition.
+Cashback is an eligible promotion structure and that percentage cashback requires a minimum purchase condition. Learn more about [promotions and exceptions](https://support.google.com/merchants/answer/13422697).
 
 * * *
 
