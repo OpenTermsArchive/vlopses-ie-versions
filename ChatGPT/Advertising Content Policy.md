@@ -1,4 +1,4 @@
-Updated: 20 November 2026
+Updated: 9 December 2026
 
 Ad policies
 ===========
@@ -213,7 +213,7 @@ To advertise on OpenAI, advertisers must meet standards designed to protect user
 
 **Intellectual property and brand use:** Advertisers may use only intellectual property they own or are authorized to use. They may not impersonate another business or mislead users about endorsement, sponsorship, or affiliation. This includes using OpenAI names, logos, or branding to falsely imply that OpenAI owns, operates, endorses, or certifies their business or offering. Descriptive references to OpenAI products must comply with our [brand guidelines⁠](https://openai.com/brand/).
 
-**Destination integrity:** Advertisers must provide a website or public profile that can be reviewed and clearly identifies their business and offering. Ad destinations must accurately represent the advertiser and advertised offer, products, or services. Advertisers may not use deceptive redirects or hide policy-violating content from reviewers. Ads may not link directly to messaging chats or groups; a reviewable business website may offer messaging as a contact option.
+**Destination integrity:** Advertisers must provide a website or public profile that can be reviewed and clearly identifies their business and offering. Ad destinations must accurately represent the advertiser and advertised offer, products, or services. Advertisers may not use deceptive redirects or hide policy-violating content from reviewers. Advertiser URLs and ad landing pages may not link to Instagram or directly to messaging chats or groups, including through redirects. A reviewable business website may offer messaging as a contact option.
 
 **Lead generation and referrals:** Advertisers that connect users with third-party providers must clearly and prominently disclose that role and that another business will provide the product or service before collecting users’ personal information. They may not present themselves as the provider if they are not.
 
@@ -289,6 +289,8 @@ The goal is to make it possible for businesses of all sizes to use ChatGPT ads w
 Changelog
 ---------
 
+*   v1.8 (December 2026): Updated destination requirements to prohibit Instagram URLs during onboarding.
+    
 *   v1.7 (November 2026): Clarified and provided more detail on existing placement policies and advertiser policies.
     
 *   v1.6 (September 2026): Updated to clarify our right to decline ads where they conflict with our advertising principles, business interests, or competitive position.
