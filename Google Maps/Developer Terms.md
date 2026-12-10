@@ -418,11 +418,13 @@ Table 17.2.1 (Pollen API Caching Permissions)
 22\. Weather API
 ----------------
 
-22.1 _Restrictions._ Customers may not use Google Maps Content retrieved from Weather API to recreate a Google service or product (e.g. use data retrieved from Weather API in a weather app or weather model whose primary purpose is to provide weather information).
+22.1 _Attribution Requirements._ Customer must provide Google with attribution in accordance with the Documentation if Customer uses Google Maps Content from the Weather API.
 
-22.2 _Caching._ Customers may temporarily cache the applicable Google Maps Content from the Weather API for the applicable Caching Period, pursuant to Table 22.2.1 (Weather API Caching Permissions).
+22.2 _Restrictions._ Customers may not use Google Maps Content retrieved from Weather API to recreate a Google service or product (e.g. use data retrieved from Weather API in a weather app or weather model whose primary purpose is to provide weather information).
 
-22.2.1 (Weather API Caching Permissions)
+22.3 _Caching._ Customers may temporarily cache the applicable Google Maps Content from the Weather API for the applicable Caching Period, pursuant to Table 22.2.1 (Caching Permissions).
+
+22.2.1 (Caching Permissions)
 
 |     |     |
 | --- | --- |
@@ -433,6 +435,8 @@ Table 17.2.1 (Pollen API Caching Permissions)
 | *   Daily Forecast values | 24 hours, after which Customer must delete the cached Google Maps Content |
 | *   Hourly history | 240 hours, after which Customer must delete the cached Google Maps Content |
 | *   Public Alert values | one hour, after which Customer must delete the cached Google Maps Content |
+| *   Minute forecast values | One hour, after which Customer must delete the cached Google Maps Content |
+| *   Weather map tiles | One hour, after which Customer must delete the cached Google Maps Content |
 
 C. ANALYTICS SERVICE TERMS
 --------------------------
