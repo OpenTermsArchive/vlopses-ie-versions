@@ -1,7 +1,7 @@
 Cookie Notice
 =============
 
-**Last Modified:** 5th January 2026
+**Last Modified:** 8th December 2026
 
 This Cookie Notice applies for cookies and other similar technologies which may be placed when you visit different pages on [www.pornhub.com](http://www.pornhub.com/) (the “Website”) which is operated by Aylo Freesites Ltd (hereinafter “we” or “us”). In this Cookie Notice we explain what cookies are, how we use them and how you can manage them.
 
