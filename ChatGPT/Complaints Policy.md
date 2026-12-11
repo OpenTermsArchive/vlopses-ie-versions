@@ -313,7 +313,6 @@ OpenAI Developer Forum
     
 2.  To report a specific comment:
     
-
-*   Click the **link icon (🔗)** on the bottom-right of the post or comment.
-    
-*   Copy that URL and paste it in the report form.
+    1.  Click the **link icon (🔗)** on the bottom-right of the post or comment.
+        
+    2.  Copy that URL and paste it in the report form.
