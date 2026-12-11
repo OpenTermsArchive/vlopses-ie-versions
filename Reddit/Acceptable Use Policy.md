@@ -79,7 +79,7 @@ It is not allowed to single out an individual or group for harassment. This poli
 
 Note: Public figures may be subject to robust criticism and scrutiny related to their public role or persona, but this does not permit harassment campaigns that directly target their family, compromise their personal safety, or incite serious harm upon them.
 
-**Some examples of policy violations**
+Some examples of policy violations
 
 *   A comment wishing, directly or indirectly, that someone gets cancer and dies.
 *   Directing others to pile negative comments onto someone else's post.
@@ -89,7 +89,7 @@ Note: Public figures may be subject to robust criticism and scrutiny related to 
 *   Creating an account with an abusive username that targets another individual (e.g., u/IHateUserName) and using it to reply to their comments.
 *   Flooding a user's inbox with dozens of messages containing only a greeting or emoji to overwhelm them.
 
-**Some examples that do NOT violate this policy**
+Some examples that do NOT violate this policy
 
 *   A comment in a heated debate calling someone a jerk or an idiot.
 *   A post criticizing a public figure’s voting record or public statements.
