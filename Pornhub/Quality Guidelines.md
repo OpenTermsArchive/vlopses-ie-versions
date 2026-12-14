@@ -71,20 +71,20 @@ The collection of all accessibility feedback is overseen by the Director of Trus
 [تقرير التقدم في إمكانية الوصول في كندا، 1 حزيران 2026](https://ei.phncdn.com/static/misc/legal/Pornhub_Canadian_Accessibility_Progress_Report_June_1_2026_1780331847.pdf)  
 [تقرير التقدم في إمكانية الوصول في أوروبا، 2026](https://ei.phncdn.com/static/misc/legal/European_Accessibility_Progress_Report_PH_2026_1785961113.pdf)
 
-### Formulaire d'accessibilité anonyme / Anonymous Accessibility Form
+### Anonymous Accessibility Form / Formulaire d'accessibilité anonyme
 
 English:
 
-Nous vous prions d’éviter de partager des informations personnelles identifiables (par exemple, adresse électronique, nom, nom d’utilisateur) dans les champs ci-dessous. Nous n’avons pas besoin de ces informations ni ne les traitons étant donné que nous voulons respecter votre anonymat.
+Please avoid entering any Personal Identifiable Information (e.g. email, name, username) in the fields below. We do not need or process this information as we wish to keep your anonymity
 
 French:
 
-Please avoid entering any Personal Identifiable Information (e.g. email, name, username) in the fields below. We do not need or process this information as we wish to keep your anonymity
+Nous vous prions d’éviter de partager des informations personnelles identifiables (par exemple, adresse électronique, nom, nom d’utilisateur) dans les champs ci-dessous. Nous n’avons pas besoin de ces informations ni ne les traitons étant donné que nous voulons respecter votre anonymat.
 
-Sujet / Subject
+Subject / Sujet
 
-Formulaire d'accessibilité anonyme / Anonymous Accessibility Form 
+Anonymous Accessibility Form / Formulaire d'accessibilité anonyme 
 
-Commentaires / Feedback
+Feedback / Commentaires
 
 0 / 300
