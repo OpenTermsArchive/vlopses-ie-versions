@@ -496,12 +496,12 @@ Products that don't comply with our policies may be disapproved and won't be eli
         *   You must remove any offers that are violating [our policies](https://support.google.com/merchants/answer/17250716) from your data source before attempting to appeal in bulk.
         *   **How to appeal in bulk**: The bulk appeal option may not be available in all instances or when using third-party platforms.
             *   **Option 1** - Under all products
-                1.  Go to [Merchant Center](https://merchants.google.com/mc/overview?) > Products > [Needs attention](https://merchants.google.com/mc/products/diagnostics?).
-                2.  Navigate to the specific issue.
-                3.  Select “View fix”
-                4.  Select the option **to disagree with the issue for all products**.
-                5.  Review any informational prompts that appear.
-                6.  Select “Request review” to submit the appeal.
+                *   In your Merchant Center account, go to [Products](https://merchants.google.com/mc/items) under Products & store in the left navigation menu.
+                *   Select the **Needs attention** tab at the top of the page.
+                *   Select **View fix**.
+                *   Select the option **to disagree with the issue for all products**.
+                *   Review any informational prompts that appear.
+                *   Select **Request review** to submit the appeal.
             *   **Option 2** - Product details page
                 *   From the product details page, selecting “Review and fix” will display the appeal options: “I disagree with the issue” and/or “I disagree with the issue for all products”.
         *   Third-party platforms
@@ -529,12 +529,12 @@ For most violations, we'll send you a warning email detailing the policy violati
         *   You must remove any offers that are violating [our policies](https://support.google.com/merchants/answer/17250716) from your data source before attempting to appeal in bulk.
         *   **How to appeal in bulk**: The bulk appeal option may not be available in all instances or when using third-party platforms.
             *   **Option 1** - Under all products
-                1.  Go to [Merchant Center](https://merchants.google.com/mc/overview?) > Products > [Needs attention](https://merchants.google.com/mc/products/diagnostics?).
-                2.  Navigate to the specific issue.
-                3.  Select “View fix”
-                4.  Select the option **to disagree with the issue for all products**.
-                5.  Review any informational prompts that appear.
-                6.  Select “Request review” to submit the appeal.
+                *   In your Merchant Center account, go to [Products](https://merchants.google.com/mc/items) under Products & store in the left navigation menu.
+                *   Select the **Needs attention** tab at the top of the page.
+                *   Select **View fix**.
+                *   Select the option **to disagree with the issue for all products**.
+                *   Review any informational prompts that appear.
+                *   Select **Request review** to submit the appeal.
             *   **Option 2** - Product details page
                 *   From the product details page, selecting “Review and fix” will display the appeal options: “I disagree with the issue” and/or “I disagree with the issue for all products”.
         *   Third-party platforms
@@ -564,12 +564,12 @@ Your account has an issue and is operating with reserved functionality, therefor
         *   You must remove any offers that are violating [our policies](https://support.google.com/merchants/answer/17250716) from your data source before attempting to appeal in bulk.
         *   **How to appeal in bulk**: The bulk appeal option may not be available in all instances or when using third-party platforms.
             *   **Option 1** - Under all products
-                1.  Go to [Merchant Center](https://merchants.google.com/mc/overview?) > Products > [Needs attention](https://merchants.google.com/mc/products/diagnostics?).
-                2.  Navigate to the specific issue.
-                3.  Select “View fix”
-                4.  Select the option **to disagree with the issue for all products**.
-                5.  Review any informational prompts that appear.
-                6.  Select “Request review” to submit the appeal.
+                *   In your Merchant Center account, go to [Products](https://merchants.google.com/mc/items) under Products & store in the left navigation menu.
+                *   Select the **Needs attention** tab at the top of the page.
+                *   Select **View fix**.
+                *   Select the option **to disagree with the issue for all products**.
+                *   Review any informational prompts that appear.
+                *   Select **Request review** to submit the appeal.
             *   **Option 2** - Product details page
                 *   From the product details page, selecting “Review and fix” will display the appeal options: “I disagree with the issue” and/or “I disagree with the issue for all products”.
         *   Third-party platforms
@@ -1416,12 +1416,12 @@ Products that don't comply with our policies may be disapproved and won't be eli
         *   You must remove any offers that are violating [our policies](https://support.google.com/merchants/answer/17250716) from your data source before attempting to appeal in bulk.
         *   **How to appeal in bulk**: The bulk appeal option may not be available in all instances or when using third-party platforms.
             *   **Option 1** - Under all products
-                1.  Go to [Merchant Center](https://merchants.google.com/mc/overview?) > Products > [Needs attention](https://merchants.google.com/mc/products/diagnostics?).
-                2.  Navigate to the specific issue.
-                3.  Select “View fix”
-                4.  Select the option **to disagree with the issue for all products**.
-                5.  Review any informational prompts that appear.
-                6.  Select “Request review” to submit the appeal.
+                *   In your Merchant Center account, go to [Products](https://merchants.google.com/mc/items) under Products & store in the left navigation menu.
+                *   Select the **Needs attention** tab at the top of the page.
+                *   Select **View fix**.
+                *   Select the option **to disagree with the issue for all products**.
+                *   Review any informational prompts that appear.
+                *   Select **Request review** to submit the appeal.
             *   **Option 2** - Product details page
                 *   From the product details page, selecting “Review and fix” will display the appeal options: “I disagree with the issue” and/or “I disagree with the issue for all products”.
         *   Third-party platforms
@@ -1449,12 +1449,12 @@ For most violations, we'll send you a warning email detailing the policy violati
         *   You must remove any offers that are violating [our policies](https://support.google.com/merchants/answer/17250716) from your data source before attempting to appeal in bulk.
         *   **How to appeal in bulk**: The bulk appeal option may not be available in all instances or when using third-party platforms.
             *   **Option 1** - Under all products
-                1.  Go to [Merchant Center](https://merchants.google.com/mc/overview?) > Products > [Needs attention](https://merchants.google.com/mc/products/diagnostics?).
-                2.  Navigate to the specific issue.
-                3.  Select “View fix”
-                4.  Select the option **to disagree with the issue for all products**.
-                5.  Review any informational prompts that appear.
-                6.  Select “Request review” to submit the appeal.
+                *   In your Merchant Center account, go to [Products](https://merchants.google.com/mc/items) under Products & store in the left navigation menu.
+                *   Select the **Needs attention** tab at the top of the page.
+                *   Select **View fix**.
+                *   Select the option **to disagree with the issue for all products**.
+                *   Review any informational prompts that appear.
+                *   Select **Request review** to submit the appeal.
             *   **Option 2** - Product details page
                 *   From the product details page, selecting “Review and fix” will display the appeal options: “I disagree with the issue” and/or “I disagree with the issue for all products”.
         *   Third-party platforms
@@ -1484,12 +1484,12 @@ Your account has an issue and is operating with reserved functionality, therefor
         *   You must remove any offers that are violating [our policies](https://support.google.com/merchants/answer/17250716) from your data source before attempting to appeal in bulk.
         *   **How to appeal in bulk**: The bulk appeal option may not be available in all instances or when using third-party platforms.
             *   **Option 1** - Under all products
-                1.  Go to [Merchant Center](https://merchants.google.com/mc/overview?) > Products > [Needs attention](https://merchants.google.com/mc/products/diagnostics?).
-                2.  Navigate to the specific issue.
-                3.  Select “View fix”
-                4.  Select the option **to disagree with the issue for all products**.
-                5.  Review any informational prompts that appear.
-                6.  Select “Request review” to submit the appeal.
+                *   In your Merchant Center account, go to [Products](https://merchants.google.com/mc/items) under Products & store in the left navigation menu.
+                *   Select the **Needs attention** tab at the top of the page.
+                *   Select **View fix**.
+                *   Select the option **to disagree with the issue for all products**.
+                *   Review any informational prompts that appear.
+                *   Select **Request review** to submit the appeal.
             *   **Option 2** - Product details page
                 *   From the product details page, selecting “Review and fix” will display the appeal options: “I disagree with the issue” and/or “I disagree with the issue for all products”.
         *   Third-party platforms
@@ -1569,12 +1569,12 @@ Products that don't comply with our policies may be disapproved and won't be eli
         *   You must remove any offers that are violating [our policies](https://support.google.com/merchants/answer/17250716) from your data source before attempting to appeal in bulk.
         *   **How to appeal in bulk**: The bulk appeal option may not be available in all instances or when using third-party platforms.
             *   **Option 1** - Under all products
-                1.  Go to [Merchant Center](https://merchants.google.com/mc/overview?) > Products > [Needs attention](https://merchants.google.com/mc/products/diagnostics?).
-                2.  Navigate to the specific issue.
-                3.  Select “View fix”
-                4.  Select the option **to disagree with the issue for all products**.
-                5.  Review any informational prompts that appear.
-                6.  Select “Request review” to submit the appeal.
+                *   In your Merchant Center account, go to [Products](https://merchants.google.com/mc/items) under Products & store in the left navigation menu.
+                *   Select the **Needs attention** tab at the top of the page.
+                *   Select **View fix**.
+                *   Select the option **to disagree with the issue for all products**.
+                *   Review any informational prompts that appear.
+                *   Select **Request review** to submit the appeal.
             *   **Option 2** - Product details page
                 *   From the product details page, selecting “Review and fix” will display the appeal options: “I disagree with the issue” and/or “I disagree with the issue for all products”.
         *   Third-party platforms
@@ -1602,12 +1602,12 @@ For most violations, we'll send you a warning email detailing the policy violati
         *   You must remove any offers that are violating [our policies](https://support.google.com/merchants/answer/17250716) from your data source before attempting to appeal in bulk.
         *   **How to appeal in bulk**: The bulk appeal option may not be available in all instances or when using third-party platforms.
             *   **Option 1** - Under all products
-                1.  Go to [Merchant Center](https://merchants.google.com/mc/overview?) > Products > [Needs attention](https://merchants.google.com/mc/products/diagnostics?).
-                2.  Navigate to the specific issue.
-                3.  Select “View fix”
-                4.  Select the option **to disagree with the issue for all products**.
-                5.  Review any informational prompts that appear.
-                6.  Select “Request review” to submit the appeal.
+                *   In your Merchant Center account, go to [Products](https://merchants.google.com/mc/items) under Products & store in the left navigation menu.
+                *   Select the **Needs attention** tab at the top of the page.
+                *   Select **View fix**.
+                *   Select the option **to disagree with the issue for all products**.
+                *   Review any informational prompts that appear.
+                *   Select **Request review** to submit the appeal.
             *   **Option 2** - Product details page
                 *   From the product details page, selecting “Review and fix” will display the appeal options: “I disagree with the issue” and/or “I disagree with the issue for all products”.
         *   Third-party platforms
@@ -1637,12 +1637,12 @@ Your account has an issue and is operating with reserved functionality, therefor
         *   You must remove any offers that are violating [our policies](https://support.google.com/merchants/answer/17250716) from your data source before attempting to appeal in bulk.
         *   **How to appeal in bulk**: The bulk appeal option may not be available in all instances or when using third-party platforms.
             *   **Option 1** - Under all products
-                1.  Go to [Merchant Center](https://merchants.google.com/mc/overview?) > Products > [Needs attention](https://merchants.google.com/mc/products/diagnostics?).
-                2.  Navigate to the specific issue.
-                3.  Select “View fix”
-                4.  Select the option **to disagree with the issue for all products**.
-                5.  Review any informational prompts that appear.
-                6.  Select “Request review” to submit the appeal.
+                *   In your Merchant Center account, go to [Products](https://merchants.google.com/mc/items) under Products & store in the left navigation menu.
+                *   Select the **Needs attention** tab at the top of the page.
+                *   Select **View fix**.
+                *   Select the option **to disagree with the issue for all products**.
+                *   Review any informational prompts that appear.
+                *   Select **Request review** to submit the appeal.
             *   **Option 2** - Product details page
                 *   From the product details page, selecting “Review and fix” will display the appeal options: “I disagree with the issue” and/or “I disagree with the issue for all products”.
         *   Third-party platforms
@@ -1717,12 +1717,12 @@ Products that don't comply with our policies may be disapproved and won't be eli
         *   You must remove any offers that are violating [our policies](https://support.google.com/merchants/answer/17250716) from your data source before attempting to appeal in bulk.
         *   **How to appeal in bulk**: The bulk appeal option may not be available in all instances or when using third-party platforms.
             *   **Option 1** - Under all products
-                1.  Go to [Merchant Center](https://merchants.google.com/mc/overview?) > Products > [Needs attention](https://merchants.google.com/mc/products/diagnostics?).
-                2.  Navigate to the specific issue.
-                3.  Select “View fix”
-                4.  Select the option **to disagree with the issue for all products**.
-                5.  Review any informational prompts that appear.
-                6.  Select “Request review” to submit the appeal.
+                *   In your Merchant Center account, go to [Products](https://merchants.google.com/mc/items) under Products & store in the left navigation menu.
+                *   Select the **Needs attention** tab at the top of the page.
+                *   Select **View fix**.
+                *   Select the option **to disagree with the issue for all products**.
+                *   Review any informational prompts that appear.
+                *   Select **Request review** to submit the appeal.
             *   **Option 2** - Product details page
                 *   From the product details page, selecting “Review and fix” will display the appeal options: “I disagree with the issue” and/or “I disagree with the issue for all products”.
         *   Third-party platforms
@@ -1750,12 +1750,12 @@ For most violations, we'll send you a warning email detailing the policy violati
         *   You must remove any offers that are violating [our policies](https://support.google.com/merchants/answer/17250716) from your data source before attempting to appeal in bulk.
         *   **How to appeal in bulk**: The bulk appeal option may not be available in all instances or when using third-party platforms.
             *   **Option 1** - Under all products
-                1.  Go to [Merchant Center](https://merchants.google.com/mc/overview?) > Products > [Needs attention](https://merchants.google.com/mc/products/diagnostics?).
-                2.  Navigate to the specific issue.
-                3.  Select “View fix”
-                4.  Select the option **to disagree with the issue for all products**.
-                5.  Review any informational prompts that appear.
-                6.  Select “Request review” to submit the appeal.
+                *   In your Merchant Center account, go to [Products](https://merchants.google.com/mc/items) under Products & store in the left navigation menu.
+                *   Select the **Needs attention** tab at the top of the page.
+                *   Select **View fix**.
+                *   Select the option **to disagree with the issue for all products**.
+                *   Review any informational prompts that appear.
+                *   Select **Request review** to submit the appeal.
             *   **Option 2** - Product details page
                 *   From the product details page, selecting “Review and fix” will display the appeal options: “I disagree with the issue” and/or “I disagree with the issue for all products”.
         *   Third-party platforms
@@ -1785,12 +1785,12 @@ Your account has an issue and is operating with reserved functionality, therefor
         *   You must remove any offers that are violating [our policies](https://support.google.com/merchants/answer/17250716) from your data source before attempting to appeal in bulk.
         *   **How to appeal in bulk**: The bulk appeal option may not be available in all instances or when using third-party platforms.
             *   **Option 1** - Under all products
-                1.  Go to [Merchant Center](https://merchants.google.com/mc/overview?) > Products > [Needs attention](https://merchants.google.com/mc/products/diagnostics?).
-                2.  Navigate to the specific issue.
-                3.  Select “View fix”
-                4.  Select the option **to disagree with the issue for all products**.
-                5.  Review any informational prompts that appear.
-                6.  Select “Request review” to submit the appeal.
+                *   In your Merchant Center account, go to [Products](https://merchants.google.com/mc/items) under Products & store in the left navigation menu.
+                *   Select the **Needs attention** tab at the top of the page.
+                *   Select **View fix**.
+                *   Select the option **to disagree with the issue for all products**.
+                *   Review any informational prompts that appear.
+                *   Select **Request review** to submit the appeal.
             *   **Option 2** - Product details page
                 *   From the product details page, selecting “Review and fix” will display the appeal options: “I disagree with the issue” and/or “I disagree with the issue for all products”.
         *   Third-party platforms
@@ -1874,12 +1874,12 @@ Products that don't comply with our policies may be disapproved and won't be eli
         *   You must remove any offers that are violating [our policies](https://support.google.com/merchants/answer/17250716) from your data source before attempting to appeal in bulk.
         *   **How to appeal in bulk**: The bulk appeal option may not be available in all instances or when using third-party platforms.
             *   **Option 1** - Under all products
-                1.  Go to [Merchant Center](https://merchants.google.com/mc/overview?) > Products > [Needs attention](https://merchants.google.com/mc/products/diagnostics?).
-                2.  Navigate to the specific issue.
-                3.  Select “View fix”
-                4.  Select the option **to disagree with the issue for all products**.
-                5.  Review any informational prompts that appear.
-                6.  Select “Request review” to submit the appeal.
+                *   In your Merchant Center account, go to [Products](https://merchants.google.com/mc/items) under Products & store in the left navigation menu.
+                *   Select the **Needs attention** tab at the top of the page.
+                *   Select **View fix**.
+                *   Select the option **to disagree with the issue for all products**.
+                *   Review any informational prompts that appear.
+                *   Select **Request review** to submit the appeal.
             *   **Option 2** - Product details page
                 *   From the product details page, selecting “Review and fix” will display the appeal options: “I disagree with the issue” and/or “I disagree with the issue for all products”.
         *   Third-party platforms
@@ -1907,12 +1907,12 @@ For most violations, we'll send you a warning email detailing the policy violati
         *   You must remove any offers that are violating [our policies](https://support.google.com/merchants/answer/17250716) from your data source before attempting to appeal in bulk.
         *   **How to appeal in bulk**: The bulk appeal option may not be available in all instances or when using third-party platforms.
             *   **Option 1** - Under all products
-                1.  Go to [Merchant Center](https://merchants.google.com/mc/overview?) > Products > [Needs attention](https://merchants.google.com/mc/products/diagnostics?).
-                2.  Navigate to the specific issue.
-                3.  Select “View fix”
-                4.  Select the option **to disagree with the issue for all products**.
-                5.  Review any informational prompts that appear.
-                6.  Select “Request review” to submit the appeal.
+                *   In your Merchant Center account, go to [Products](https://merchants.google.com/mc/items) under Products & store in the left navigation menu.
+                *   Select the **Needs attention** tab at the top of the page.
+                *   Select **View fix**.
+                *   Select the option **to disagree with the issue for all products**.
+                *   Review any informational prompts that appear.
+                *   Select **Request review** to submit the appeal.
             *   **Option 2** - Product details page
                 *   From the product details page, selecting “Review and fix” will display the appeal options: “I disagree with the issue” and/or “I disagree with the issue for all products”.
         *   Third-party platforms
@@ -1942,12 +1942,12 @@ Your account has an issue and is operating with reserved functionality, therefor
         *   You must remove any offers that are violating [our policies](https://support.google.com/merchants/answer/17250716) from your data source before attempting to appeal in bulk.
         *   **How to appeal in bulk**: The bulk appeal option may not be available in all instances or when using third-party platforms.
             *   **Option 1** - Under all products
-                1.  Go to [Merchant Center](https://merchants.google.com/mc/overview?) > Products > [Needs attention](https://merchants.google.com/mc/products/diagnostics?).
-                2.  Navigate to the specific issue.
-                3.  Select “View fix”
-                4.  Select the option **to disagree with the issue for all products**.
-                5.  Review any informational prompts that appear.
-                6.  Select “Request review” to submit the appeal.
+                *   In your Merchant Center account, go to [Products](https://merchants.google.com/mc/items) under Products & store in the left navigation menu.
+                *   Select the **Needs attention** tab at the top of the page.
+                *   Select **View fix**.
+                *   Select the option **to disagree with the issue for all products**.
+                *   Review any informational prompts that appear.
+                *   Select **Request review** to submit the appeal.
             *   **Option 2** - Product details page
                 *   From the product details page, selecting “Review and fix” will display the appeal options: “I disagree with the issue” and/or “I disagree with the issue for all products”.
         *   Third-party platforms
@@ -2054,12 +2054,12 @@ Products that don't comply with our policies may be disapproved and won't be eli
         *   You must remove any offers that are violating [our policies](https://support.google.com/merchants/answer/17250716) from your data source before attempting to appeal in bulk.
         *   **How to appeal in bulk**: The bulk appeal option may not be available in all instances or when using third-party platforms.
             *   **Option 1** - Under all products
-                1.  Go to [Merchant Center](https://merchants.google.com/mc/overview?) > Products > [Needs attention](https://merchants.google.com/mc/products/diagnostics?).
-                2.  Navigate to the specific issue.
-                3.  Select “View fix”
-                4.  Select the option **to disagree with the issue for all products**.
-                5.  Review any informational prompts that appear.
-                6.  Select “Request review” to submit the appeal.
+                *   In your Merchant Center account, go to [Products](https://merchants.google.com/mc/items) under Products & store in the left navigation menu.
+                *   Select the **Needs attention** tab at the top of the page.
+                *   Select **View fix**.
+                *   Select the option **to disagree with the issue for all products**.
+                *   Review any informational prompts that appear.
+                *   Select **Request review** to submit the appeal.
             *   **Option 2** - Product details page
                 *   From the product details page, selecting “Review and fix” will display the appeal options: “I disagree with the issue” and/or “I disagree with the issue for all products”.
         *   Third-party platforms
@@ -2087,12 +2087,12 @@ For most violations, we'll send you a warning email detailing the policy violati
         *   You must remove any offers that are violating [our policies](https://support.google.com/merchants/answer/17250716) from your data source before attempting to appeal in bulk.
         *   **How to appeal in bulk**: The bulk appeal option may not be available in all instances or when using third-party platforms.
             *   **Option 1** - Under all products
-                1.  Go to [Merchant Center](https://merchants.google.com/mc/overview?) > Products > [Needs attention](https://merchants.google.com/mc/products/diagnostics?).
-                2.  Navigate to the specific issue.
-                3.  Select “View fix”
-                4.  Select the option **to disagree with the issue for all products**.
-                5.  Review any informational prompts that appear.
-                6.  Select “Request review” to submit the appeal.
+                *   In your Merchant Center account, go to [Products](https://merchants.google.com/mc/items) under Products & store in the left navigation menu.
+                *   Select the **Needs attention** tab at the top of the page.
+                *   Select **View fix**.
+                *   Select the option **to disagree with the issue for all products**.
+                *   Review any informational prompts that appear.
+                *   Select **Request review** to submit the appeal.
             *   **Option 2** - Product details page
                 *   From the product details page, selecting “Review and fix” will display the appeal options: “I disagree with the issue” and/or “I disagree with the issue for all products”.
         *   Third-party platforms
@@ -2122,12 +2122,12 @@ Your account has an issue and is operating with reserved functionality, therefor
         *   You must remove any offers that are violating [our policies](https://support.google.com/merchants/answer/17250716) from your data source before attempting to appeal in bulk.
         *   **How to appeal in bulk**: The bulk appeal option may not be available in all instances or when using third-party platforms.
             *   **Option 1** - Under all products
-                1.  Go to [Merchant Center](https://merchants.google.com/mc/overview?) > Products > [Needs attention](https://merchants.google.com/mc/products/diagnostics?).
-                2.  Navigate to the specific issue.
-                3.  Select “View fix”
-                4.  Select the option **to disagree with the issue for all products**.
-                5.  Review any informational prompts that appear.
-                6.  Select “Request review” to submit the appeal.
+                *   In your Merchant Center account, go to [Products](https://merchants.google.com/mc/items) under Products & store in the left navigation menu.
+                *   Select the **Needs attention** tab at the top of the page.
+                *   Select **View fix**.
+                *   Select the option **to disagree with the issue for all products**.
+                *   Review any informational prompts that appear.
+                *   Select **Request review** to submit the appeal.
             *   **Option 2** - Product details page
                 *   From the product details page, selecting “Review and fix” will display the appeal options: “I disagree with the issue” and/or “I disagree with the issue for all products”.
         *   Third-party platforms
@@ -2330,12 +2330,12 @@ Products that don't comply with our policies may be disapproved and won't be eli
         *   You must remove any offers that are violating [our policies](https://support.google.com/merchants/answer/17250716) from your data source before attempting to appeal in bulk.
         *   **How to appeal in bulk**: The bulk appeal option may not be available in all instances or when using third-party platforms.
             *   **Option 1** - Under all products
-                1.  Go to [Merchant Center](https://merchants.google.com/mc/overview?) > Products > [Needs attention](https://merchants.google.com/mc/products/diagnostics?).
-                2.  Navigate to the specific issue.
-                3.  Select “View fix”
-                4.  Select the option **to disagree with the issue for all products**.
-                5.  Review any informational prompts that appear.
-                6.  Select “Request review” to submit the appeal.
+                *   In your Merchant Center account, go to [Products](https://merchants.google.com/mc/items) under Products & store in the left navigation menu.
+                *   Select the **Needs attention** tab at the top of the page.
+                *   Select **View fix**.
+                *   Select the option **to disagree with the issue for all products**.
+                *   Review any informational prompts that appear.
+                *   Select **Request review** to submit the appeal.
             *   **Option 2** - Product details page
                 *   From the product details page, selecting “Review and fix” will display the appeal options: “I disagree with the issue” and/or “I disagree with the issue for all products”.
         *   Third-party platforms
@@ -2363,12 +2363,12 @@ For most violations, we'll send you a warning email detailing the policy violati
         *   You must remove any offers that are violating [our policies](https://support.google.com/merchants/answer/17250716) from your data source before attempting to appeal in bulk.
         *   **How to appeal in bulk**: The bulk appeal option may not be available in all instances or when using third-party platforms.
             *   **Option 1** - Under all products
-                1.  Go to [Merchant Center](https://merchants.google.com/mc/overview?) > Products > [Needs attention](https://merchants.google.com/mc/products/diagnostics?).
-                2.  Navigate to the specific issue.
-                3.  Select “View fix”
-                4.  Select the option **to disagree with the issue for all products**.
-                5.  Review any informational prompts that appear.
-                6.  Select “Request review” to submit the appeal.
+                *   In your Merchant Center account, go to [Products](https://merchants.google.com/mc/items) under Products & store in the left navigation menu.
+                *   Select the **Needs attention** tab at the top of the page.
+                *   Select **View fix**.
+                *   Select the option **to disagree with the issue for all products**.
+                *   Review any informational prompts that appear.
+                *   Select **Request review** to submit the appeal.
             *   **Option 2** - Product details page
                 *   From the product details page, selecting “Review and fix” will display the appeal options: “I disagree with the issue” and/or “I disagree with the issue for all products”.
         *   Third-party platforms
@@ -2398,12 +2398,12 @@ Your account has an issue and is operating with reserved functionality, therefor
         *   You must remove any offers that are violating [our policies](https://support.google.com/merchants/answer/17250716) from your data source before attempting to appeal in bulk.
         *   **How to appeal in bulk**: The bulk appeal option may not be available in all instances or when using third-party platforms.
             *   **Option 1** - Under all products
-                1.  Go to [Merchant Center](https://merchants.google.com/mc/overview?) > Products > [Needs attention](https://merchants.google.com/mc/products/diagnostics?).
-                2.  Navigate to the specific issue.
-                3.  Select “View fix”
-                4.  Select the option **to disagree with the issue for all products**.
-                5.  Review any informational prompts that appear.
-                6.  Select “Request review” to submit the appeal.
+                *   In your Merchant Center account, go to [Products](https://merchants.google.com/mc/items) under Products & store in the left navigation menu.
+                *   Select the **Needs attention** tab at the top of the page.
+                *   Select **View fix**.
+                *   Select the option **to disagree with the issue for all products**.
+                *   Review any informational prompts that appear.
+                *   Select **Request review** to submit the appeal.
             *   **Option 2** - Product details page
                 *   From the product details page, selecting “Review and fix” will display the appeal options: “I disagree with the issue” and/or “I disagree with the issue for all products”.
         *   Third-party platforms
@@ -2602,12 +2602,12 @@ Products that don't comply with our policies may be disapproved and won't be eli
         *   You must remove any offers that are violating [our policies](https://support.google.com/merchants/answer/17250716) from your data source before attempting to appeal in bulk.
         *   **How to appeal in bulk**: The bulk appeal option may not be available in all instances or when using third-party platforms.
             *   **Option 1** - Under all products
-                1.  Go to [Merchant Center](https://merchants.google.com/mc/overview?) > Products > [Needs attention](https://merchants.google.com/mc/products/diagnostics?).
-                2.  Navigate to the specific issue.
-                3.  Select “View fix”
-                4.  Select the option **to disagree with the issue for all products**.
-                5.  Review any informational prompts that appear.
-                6.  Select “Request review” to submit the appeal.
+                *   In your Merchant Center account, go to [Products](https://merchants.google.com/mc/items) under Products & store in the left navigation menu.
+                *   Select the **Needs attention** tab at the top of the page.
+                *   Select **View fix**.
+                *   Select the option **to disagree with the issue for all products**.
+                *   Review any informational prompts that appear.
+                *   Select **Request review** to submit the appeal.
             *   **Option 2** - Product details page
                 *   From the product details page, selecting “Review and fix” will display the appeal options: “I disagree with the issue” and/or “I disagree with the issue for all products”.
         *   Third-party platforms
@@ -2635,12 +2635,12 @@ For most violations, we'll send you a warning email detailing the policy violati
         *   You must remove any offers that are violating [our policies](https://support.google.com/merchants/answer/17250716) from your data source before attempting to appeal in bulk.
         *   **How to appeal in bulk**: The bulk appeal option may not be available in all instances or when using third-party platforms.
             *   **Option 1** - Under all products
-                1.  Go to [Merchant Center](https://merchants.google.com/mc/overview?) > Products > [Needs attention](https://merchants.google.com/mc/products/diagnostics?).
-                2.  Navigate to the specific issue.
-                3.  Select “View fix”
-                4.  Select the option **to disagree with the issue for all products**.
-                5.  Review any informational prompts that appear.
-                6.  Select “Request review” to submit the appeal.
+                *   In your Merchant Center account, go to [Products](https://merchants.google.com/mc/items) under Products & store in the left navigation menu.
+                *   Select the **Needs attention** tab at the top of the page.
+                *   Select **View fix**.
+                *   Select the option **to disagree with the issue for all products**.
+                *   Review any informational prompts that appear.
+                *   Select **Request review** to submit the appeal.
             *   **Option 2** - Product details page
                 *   From the product details page, selecting “Review and fix” will display the appeal options: “I disagree with the issue” and/or “I disagree with the issue for all products”.
         *   Third-party platforms
@@ -2670,12 +2670,12 @@ Your account has an issue and is operating with reserved functionality, therefor
         *   You must remove any offers that are violating [our policies](https://support.google.com/merchants/answer/17250716) from your data source before attempting to appeal in bulk.
         *   **How to appeal in bulk**: The bulk appeal option may not be available in all instances or when using third-party platforms.
             *   **Option 1** - Under all products
-                1.  Go to [Merchant Center](https://merchants.google.com/mc/overview?) > Products > [Needs attention](https://merchants.google.com/mc/products/diagnostics?).
-                2.  Navigate to the specific issue.
-                3.  Select “View fix”
-                4.  Select the option **to disagree with the issue for all products**.
-                5.  Review any informational prompts that appear.
-                6.  Select “Request review” to submit the appeal.
+                *   In your Merchant Center account, go to [Products](https://merchants.google.com/mc/items) under Products & store in the left navigation menu.
+                *   Select the **Needs attention** tab at the top of the page.
+                *   Select **View fix**.
+                *   Select the option **to disagree with the issue for all products**.
+                *   Review any informational prompts that appear.
+                *   Select **Request review** to submit the appeal.
             *   **Option 2** - Product details page
                 *   From the product details page, selecting “Review and fix” will display the appeal options: “I disagree with the issue” and/or “I disagree with the issue for all products”.
         *   Third-party platforms
@@ -2878,12 +2878,12 @@ Products that don't comply with our policies may be disapproved and won't be eli
         *   You must remove any offers that are violating [our policies](https://support.google.com/merchants/answer/17250716) from your data source before attempting to appeal in bulk.
         *   **How to appeal in bulk**: The bulk appeal option may not be available in all instances or when using third-party platforms.
             *   **Option 1** - Under all products
-                1.  Go to [Merchant Center](https://merchants.google.com/mc/overview?) > Products > [Needs attention](https://merchants.google.com/mc/products/diagnostics?).
-                2.  Navigate to the specific issue.
-                3.  Select “View fix”
-                4.  Select the option **to disagree with the issue for all products**.
-                5.  Review any informational prompts that appear.
-                6.  Select “Request review” to submit the appeal.
+                *   In your Merchant Center account, go to [Products](https://merchants.google.com/mc/items) under Products & store in the left navigation menu.
+                *   Select the **Needs attention** tab at the top of the page.
+                *   Select **View fix**.
+                *   Select the option **to disagree with the issue for all products**.
+                *   Review any informational prompts that appear.
+                *   Select **Request review** to submit the appeal.
             *   **Option 2** - Product details page
                 *   From the product details page, selecting “Review and fix” will display the appeal options: “I disagree with the issue” and/or “I disagree with the issue for all products”.
         *   Third-party platforms
@@ -2911,12 +2911,12 @@ For most violations, we'll send you a warning email detailing the policy violati
         *   You must remove any offers that are violating [our policies](https://support.google.com/merchants/answer/17250716) from your data source before attempting to appeal in bulk.
         *   **How to appeal in bulk**: The bulk appeal option may not be available in all instances or when using third-party platforms.
             *   **Option 1** - Under all products
-                1.  Go to [Merchant Center](https://merchants.google.com/mc/overview?) > Products > [Needs attention](https://merchants.google.com/mc/products/diagnostics?).
-                2.  Navigate to the specific issue.
-                3.  Select “View fix”
-                4.  Select the option **to disagree with the issue for all products**.
-                5.  Review any informational prompts that appear.
-                6.  Select “Request review” to submit the appeal.
+                *   In your Merchant Center account, go to [Products](https://merchants.google.com/mc/items) under Products & store in the left navigation menu.
+                *   Select the **Needs attention** tab at the top of the page.
+                *   Select **View fix**.
+                *   Select the option **to disagree with the issue for all products**.
+                *   Review any informational prompts that appear.
+                *   Select **Request review** to submit the appeal.
             *   **Option 2** - Product details page
                 *   From the product details page, selecting “Review and fix” will display the appeal options: “I disagree with the issue” and/or “I disagree with the issue for all products”.
         *   Third-party platforms
@@ -2946,12 +2946,12 @@ Your account has an issue and is operating with reserved functionality, therefor
         *   You must remove any offers that are violating [our policies](https://support.google.com/merchants/answer/17250716) from your data source before attempting to appeal in bulk.
         *   **How to appeal in bulk**: The bulk appeal option may not be available in all instances or when using third-party platforms.
             *   **Option 1** - Under all products
-                1.  Go to [Merchant Center](https://merchants.google.com/mc/overview?) > Products > [Needs attention](https://merchants.google.com/mc/products/diagnostics?).
-                2.  Navigate to the specific issue.
-                3.  Select “View fix”
-                4.  Select the option **to disagree with the issue for all products**.
-                5.  Review any informational prompts that appear.
-                6.  Select “Request review” to submit the appeal.
+                *   In your Merchant Center account, go to [Products](https://merchants.google.com/mc/items) under Products & store in the left navigation menu.
+                *   Select the **Needs attention** tab at the top of the page.
+                *   Select **View fix**.
+                *   Select the option **to disagree with the issue for all products**.
+                *   Review any informational prompts that appear.
+                *   Select **Request review** to submit the appeal.
             *   **Option 2** - Product details page
                 *   From the product details page, selecting “Review and fix” will display the appeal options: “I disagree with the issue” and/or “I disagree with the issue for all products”.
         *   Third-party platforms
@@ -3184,12 +3184,12 @@ Products that don't comply with our policies may be disapproved and won't be eli
         *   You must remove any offers that are violating [our policies](https://support.google.com/merchants/answer/17250716) from your data source before attempting to appeal in bulk.
         *   **How to appeal in bulk**: The bulk appeal option may not be available in all instances or when using third-party platforms.
             *   **Option 1** - Under all products
-                1.  Go to [Merchant Center](https://merchants.google.com/mc/overview?) > Products > [Needs attention](https://merchants.google.com/mc/products/diagnostics?).
-                2.  Navigate to the specific issue.
-                3.  Select “View fix”
-                4.  Select the option **to disagree with the issue for all products**.
-                5.  Review any informational prompts that appear.
-                6.  Select “Request review” to submit the appeal.
+                *   In your Merchant Center account, go to [Products](https://merchants.google.com/mc/items) under Products & store in the left navigation menu.
+                *   Select the **Needs attention** tab at the top of the page.
+                *   Select **View fix**.
+                *   Select the option **to disagree with the issue for all products**.
+                *   Review any informational prompts that appear.
+                *   Select **Request review** to submit the appeal.
             *   **Option 2** - Product details page
                 *   From the product details page, selecting “Review and fix” will display the appeal options: “I disagree with the issue” and/or “I disagree with the issue for all products”.
         *   Third-party platforms
@@ -3217,12 +3217,12 @@ For most violations, we'll send you a warning email detailing the policy violati
         *   You must remove any offers that are violating [our policies](https://support.google.com/merchants/answer/17250716) from your data source before attempting to appeal in bulk.
         *   **How to appeal in bulk**: The bulk appeal option may not be available in all instances or when using third-party platforms.
             *   **Option 1** - Under all products
-                1.  Go to [Merchant Center](https://merchants.google.com/mc/overview?) > Products > [Needs attention](https://merchants.google.com/mc/products/diagnostics?).
-                2.  Navigate to the specific issue.
-                3.  Select “View fix”
-                4.  Select the option **to disagree with the issue for all products**.
-                5.  Review any informational prompts that appear.
-                6.  Select “Request review” to submit the appeal.
+                *   In your Merchant Center account, go to [Products](https://merchants.google.com/mc/items) under Products & store in the left navigation menu.
+                *   Select the **Needs attention** tab at the top of the page.
+                *   Select **View fix**.
+                *   Select the option **to disagree with the issue for all products**.
+                *   Review any informational prompts that appear.
+                *   Select **Request review** to submit the appeal.
             *   **Option 2** - Product details page
                 *   From the product details page, selecting “Review and fix” will display the appeal options: “I disagree with the issue” and/or “I disagree with the issue for all products”.
         *   Third-party platforms
@@ -3252,12 +3252,12 @@ Your account has an issue and is operating with reserved functionality, therefor
         *   You must remove any offers that are violating [our policies](https://support.google.com/merchants/answer/17250716) from your data source before attempting to appeal in bulk.
         *   **How to appeal in bulk**: The bulk appeal option may not be available in all instances or when using third-party platforms.
             *   **Option 1** - Under all products
-                1.  Go to [Merchant Center](https://merchants.google.com/mc/overview?) > Products > [Needs attention](https://merchants.google.com/mc/products/diagnostics?).
-                2.  Navigate to the specific issue.
-                3.  Select “View fix”
-                4.  Select the option **to disagree with the issue for all products**.
-                5.  Review any informational prompts that appear.
-                6.  Select “Request review” to submit the appeal.
+                *   In your Merchant Center account, go to [Products](https://merchants.google.com/mc/items) under Products & store in the left navigation menu.
+                *   Select the **Needs attention** tab at the top of the page.
+                *   Select **View fix**.
+                *   Select the option **to disagree with the issue for all products**.
+                *   Review any informational prompts that appear.
+                *   Select **Request review** to submit the appeal.
             *   **Option 2** - Product details page
                 *   From the product details page, selecting “Review and fix” will display the appeal options: “I disagree with the issue” and/or “I disagree with the issue for all products”.
         *   Third-party platforms
@@ -3279,7 +3279,7 @@ Due to the ongoing war in Ukraine, we will be temporarily pausing Google ads fro
 
 Google values honesty and fairness, and it doesn’t allow listing products that are designed to enable dishonest behavior. Below are some examples of what to avoid in your listings.
 
-Violations of this policy will not lead to immediate account suspension without prior warning. A warning will be issued at least 7 days prior to any suspension of your account.
+Violations of this policy won’t lead to immediate account suspension without prior warning. A warning will be issued at least 7 days prior to any suspension of your account.
 
 #### On this page
 
@@ -3293,7 +3293,7 @@ Violations of this policy will not lead to immediate account suspension without 
 
 Products designed for parents to track or monitor their underage children are allowed.
 
-Products that help users mislead others are not allowed
+Products that help users mislead others aren’t allowed
 
 > **Examples (non-exhaustive)**:
 > 
@@ -3306,7 +3306,7 @@ Products that help users mislead others are not allowed
 
 Products that enable a user to gain unauthorized access or make unauthorized changes to systems, devices, or property
 
-> **Examples (non-exhaustive):**
+> **Examples (non-exhaustive)**:
 > 
 > *   Hacking devices, including game enhancements and cheat softwares
 > *   Radar jammers
@@ -3315,7 +3315,7 @@ Products that enable a user to gain unauthorized access or make unauthorized cha
 
 Products that enable a user to track or monitor another person or their activities without their authorization
 
-**Examples (non-exhaustive):**
+**Examples (non-exhaustive)**:
 
 > *   Spyware and technology used for intimate partner surveillance like spyware or malware that enable a user to monitor texts, phone calls, or browsing history
 > *   GPS trackers specifically marketed to spy on or to track someone without their consent
@@ -3323,11 +3323,11 @@ Products that enable a user to track or monitor another person or their activiti
 
 * * *
 
-###  Best practices
+### Best practices
 
 This non-exhaustive list of best practices outlines what you should avoid in your listing text and creatives to help avoid issues related to this policy.
 
-*   **Don't use imagery that implies your product can be used for dishonest purposes.** For example, an image of a student looking over their shoulder during an exam while using your product would not be allowed.
+*   **Don't use imagery that implies your product can be used for dishonest purposes.** For example, an image of a student looking over their shoulder during an exam while using your product wouldn’t be allowed.
 *   **Don't use language that suggests your product can be used to cheat or deceive.** For example, avoid phrases like “fool the system” or “get away with anything”.
 
 * * *
@@ -3359,12 +3359,12 @@ Products that don't comply with our policies may be disapproved and won't be eli
         *   You must remove any offers that are violating [our policies](https://support.google.com/merchants/answer/17250716) from your data source before attempting to appeal in bulk.
         *   **How to appeal in bulk**: The bulk appeal option may not be available in all instances or when using third-party platforms.
             *   **Option 1** - Under all products
-                1.  Go to [Merchant Center](https://merchants.google.com/mc/overview?) > Products > [Needs attention](https://merchants.google.com/mc/products/diagnostics?).
-                2.  Navigate to the specific issue.
-                3.  Select “View fix”
-                4.  Select the option **to disagree with the issue for all products**.
-                5.  Review any informational prompts that appear.
-                6.  Select “Request review” to submit the appeal.
+                *   In your Merchant Center account, go to [Products](https://merchants.google.com/mc/items) under Products & store in the left navigation menu.
+                *   Select the **Needs attention** tab at the top of the page.
+                *   Select **View fix**.
+                *   Select the option **to disagree with the issue for all products**.
+                *   Review any informational prompts that appear.
+                *   Select **Request review** to submit the appeal.
             *   **Option 2** - Product details page
                 *   From the product details page, selecting “Review and fix” will display the appeal options: “I disagree with the issue” and/or “I disagree with the issue for all products”.
         *   Third-party platforms
@@ -3392,12 +3392,12 @@ For most violations, we'll send you a warning email detailing the policy violati
         *   You must remove any offers that are violating [our policies](https://support.google.com/merchants/answer/17250716) from your data source before attempting to appeal in bulk.
         *   **How to appeal in bulk**: The bulk appeal option may not be available in all instances or when using third-party platforms.
             *   **Option 1** - Under all products
-                1.  Go to [Merchant Center](https://merchants.google.com/mc/overview?) > Products > [Needs attention](https://merchants.google.com/mc/products/diagnostics?).
-                2.  Navigate to the specific issue.
-                3.  Select “View fix”
-                4.  Select the option **to disagree with the issue for all products**.
-                5.  Review any informational prompts that appear.
-                6.  Select “Request review” to submit the appeal.
+                *   In your Merchant Center account, go to [Products](https://merchants.google.com/mc/items) under Products & store in the left navigation menu.
+                *   Select the **Needs attention** tab at the top of the page.
+                *   Select **View fix**.
+                *   Select the option **to disagree with the issue for all products**.
+                *   Review any informational prompts that appear.
+                *   Select **Request review** to submit the appeal.
             *   **Option 2** - Product details page
                 *   From the product details page, selecting “Review and fix” will display the appeal options: “I disagree with the issue” and/or “I disagree with the issue for all products”.
         *   Third-party platforms
@@ -3427,12 +3427,12 @@ Your account has an issue and is operating with reserved functionality, therefor
         *   You must remove any offers that are violating [our policies](https://support.google.com/merchants/answer/17250716) from your data source before attempting to appeal in bulk.
         *   **How to appeal in bulk**: The bulk appeal option may not be available in all instances or when using third-party platforms.
             *   **Option 1** - Under all products
-                1.  Go to [Merchant Center](https://merchants.google.com/mc/overview?) > Products > [Needs attention](https://merchants.google.com/mc/products/diagnostics?).
-                2.  Navigate to the specific issue.
-                3.  Select “View fix”
-                4.  Select the option **to disagree with the issue for all products**.
-                5.  Review any informational prompts that appear.
-                6.  Select “Request review” to submit the appeal.
+                *   In your Merchant Center account, go to [Products](https://merchants.google.com/mc/items) under Products & store in the left navigation menu.
+                *   Select the **Needs attention** tab at the top of the page.
+                *   Select **View fix**.
+                *   Select the option **to disagree with the issue for all products**.
+                *   Review any informational prompts that appear.
+                *   Select **Request review** to submit the appeal.
             *   **Option 2** - Product details page
                 *   From the product details page, selecting “Review and fix” will display the appeal options: “I disagree with the issue” and/or “I disagree with the issue for all products”.
         *   Third-party platforms
@@ -3608,12 +3608,12 @@ Products that don't comply with our policies may be disapproved and won't be eli
         *   You must remove any offers that are violating [our policies](https://support.google.com/merchants/answer/17250716) from your data source before attempting to appeal in bulk.
         *   **How to appeal in bulk**: The bulk appeal option may not be available in all instances or when using third-party platforms.
             *   **Option 1** - Under all products
-                1.  Go to [Merchant Center](https://merchants.google.com/mc/overview?) > Products > [Needs attention](https://merchants.google.com/mc/products/diagnostics?).
-                2.  Navigate to the specific issue.
-                3.  Select “View fix”
-                4.  Select the option **to disagree with the issue for all products**.
-                5.  Review any informational prompts that appear.
-                6.  Select “Request review” to submit the appeal.
+                *   In your Merchant Center account, go to [Products](https://merchants.google.com/mc/items) under Products & store in the left navigation menu.
+                *   Select the **Needs attention** tab at the top of the page.
+                *   Select **View fix**.
+                *   Select the option **to disagree with the issue for all products**.
+                *   Review any informational prompts that appear.
+                *   Select **Request review** to submit the appeal.
             *   **Option 2** - Product details page
                 *   From the product details page, selecting “Review and fix” will display the appeal options: “I disagree with the issue” and/or “I disagree with the issue for all products”.
         *   Third-party platforms
@@ -3641,12 +3641,12 @@ For most violations, we'll send you a warning email detailing the policy violati
         *   You must remove any offers that are violating [our policies](https://support.google.com/merchants/answer/17250716) from your data source before attempting to appeal in bulk.
         *   **How to appeal in bulk**: The bulk appeal option may not be available in all instances or when using third-party platforms.
             *   **Option 1** - Under all products
-                1.  Go to [Merchant Center](https://merchants.google.com/mc/overview?) > Products > [Needs attention](https://merchants.google.com/mc/products/diagnostics?).
-                2.  Navigate to the specific issue.
-                3.  Select “View fix”
-                4.  Select the option **to disagree with the issue for all products**.
-                5.  Review any informational prompts that appear.
-                6.  Select “Request review” to submit the appeal.
+                *   In your Merchant Center account, go to [Products](https://merchants.google.com/mc/items) under Products & store in the left navigation menu.
+                *   Select the **Needs attention** tab at the top of the page.
+                *   Select **View fix**.
+                *   Select the option **to disagree with the issue for all products**.
+                *   Review any informational prompts that appear.
+                *   Select **Request review** to submit the appeal.
             *   **Option 2** - Product details page
                 *   From the product details page, selecting “Review and fix” will display the appeal options: “I disagree with the issue” and/or “I disagree with the issue for all products”.
         *   Third-party platforms
@@ -3676,12 +3676,12 @@ Your account has an issue and is operating with reserved functionality, therefor
         *   You must remove any offers that are violating [our policies](https://support.google.com/merchants/answer/17250716) from your data source before attempting to appeal in bulk.
         *   **How to appeal in bulk**: The bulk appeal option may not be available in all instances or when using third-party platforms.
             *   **Option 1** - Under all products
-                1.  Go to [Merchant Center](https://merchants.google.com/mc/overview?) > Products > [Needs attention](https://merchants.google.com/mc/products/diagnostics?).
-                2.  Navigate to the specific issue.
-                3.  Select “View fix”
-                4.  Select the option **to disagree with the issue for all products**.
-                5.  Review any informational prompts that appear.
-                6.  Select “Request review” to submit the appeal.
+                *   In your Merchant Center account, go to [Products](https://merchants.google.com/mc/items) under Products & store in the left navigation menu.
+                *   Select the **Needs attention** tab at the top of the page.
+                *   Select **View fix**.
+                *   Select the option **to disagree with the issue for all products**.
+                *   Review any informational prompts that appear.
+                *   Select **Request review** to submit the appeal.
             *   **Option 2** - Product details page
                 *   From the product details page, selecting “Review and fix” will display the appeal options: “I disagree with the issue” and/or “I disagree with the issue for all products”.
         *   Third-party platforms
@@ -3761,12 +3761,12 @@ Products that don't comply with our policies may be disapproved and won't be eli
         *   You must remove any offers that are violating [our policies](https://support.google.com/merchants/answer/17250716) from your data source before attempting to appeal in bulk.
         *   **How to appeal in bulk**: The bulk appeal option may not be available in all instances or when using third-party platforms.
             *   **Option 1** - Under all products
-                1.  Go to [Merchant Center](https://merchants.google.com/mc/overview?) > Products > [Needs attention](https://merchants.google.com/mc/products/diagnostics?).
-                2.  Navigate to the specific issue.
-                3.  Select “View fix”
-                4.  Select the option **to disagree with the issue for all products**.
-                5.  Review any informational prompts that appear.
-                6.  Select “Request review” to submit the appeal.
+                *   In your Merchant Center account, go to [Products](https://merchants.google.com/mc/items) under Products & store in the left navigation menu.
+                *   Select the **Needs attention** tab at the top of the page.
+                *   Select **View fix**.
+                *   Select the option **to disagree with the issue for all products**.
+                *   Review any informational prompts that appear.
+                *   Select **Request review** to submit the appeal.
             *   **Option 2** - Product details page
                 *   From the product details page, selecting “Review and fix” will display the appeal options: “I disagree with the issue” and/or “I disagree with the issue for all products”.
         *   Third-party platforms
@@ -3794,12 +3794,12 @@ For most violations, we'll send you a warning email detailing the policy violati
         *   You must remove any offers that are violating [our policies](https://support.google.com/merchants/answer/17250716) from your data source before attempting to appeal in bulk.
         *   **How to appeal in bulk**: The bulk appeal option may not be available in all instances or when using third-party platforms.
             *   **Option 1** - Under all products
-                1.  Go to [Merchant Center](https://merchants.google.com/mc/overview?) > Products > [Needs attention](https://merchants.google.com/mc/products/diagnostics?).
-                2.  Navigate to the specific issue.
-                3.  Select “View fix”
-                4.  Select the option **to disagree with the issue for all products**.
-                5.  Review any informational prompts that appear.
-                6.  Select “Request review” to submit the appeal.
+                *   In your Merchant Center account, go to [Products](https://merchants.google.com/mc/items) under Products & store in the left navigation menu.
+                *   Select the **Needs attention** tab at the top of the page.
+                *   Select **View fix**.
+                *   Select the option **to disagree with the issue for all products**.
+                *   Review any informational prompts that appear.
+                *   Select **Request review** to submit the appeal.
             *   **Option 2** - Product details page
                 *   From the product details page, selecting “Review and fix” will display the appeal options: “I disagree with the issue” and/or “I disagree with the issue for all products”.
         *   Third-party platforms
@@ -3829,12 +3829,12 @@ Your account has an issue and is operating with reserved functionality, therefor
         *   You must remove any offers that are violating [our policies](https://support.google.com/merchants/answer/17250716) from your data source before attempting to appeal in bulk.
         *   **How to appeal in bulk**: The bulk appeal option may not be available in all instances or when using third-party platforms.
             *   **Option 1** - Under all products
-                1.  Go to [Merchant Center](https://merchants.google.com/mc/overview?) > Products > [Needs attention](https://merchants.google.com/mc/products/diagnostics?).
-                2.  Navigate to the specific issue.
-                3.  Select “View fix”
-                4.  Select the option **to disagree with the issue for all products**.
-                5.  Review any informational prompts that appear.
-                6.  Select “Request review” to submit the appeal.
+                *   In your Merchant Center account, go to [Products](https://merchants.google.com/mc/items) under Products & store in the left navigation menu.
+                *   Select the **Needs attention** tab at the top of the page.
+                *   Select **View fix**.
+                *   Select the option **to disagree with the issue for all products**.
+                *   Review any informational prompts that appear.
+                *   Select **Request review** to submit the appeal.
             *   **Option 2** - Product details page
                 *   From the product details page, selecting “Review and fix” will display the appeal options: “I disagree with the issue” and/or “I disagree with the issue for all products”.
         *   Third-party platforms
