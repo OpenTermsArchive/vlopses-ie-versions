@@ -1,182 +1,298 @@
-Design Guidelines
-=================
+Brand guidelines
+================
+
+Find official brand assets and guidance on representing OpenAI in your materials.
 
 [Contact](#contact)
+
+[OpenAI logos](#logos)[Product logos](#product-logos)[Brand usage](#api-products)[Plugins](#plugin-promotion)[Terms](#usage-terms)[Contact](#contact)
 
 Introduction
 ------------
 
-The "OpenAI" name, the OpenAI logo, the "ChatGPT" and “GPT” brands, and other OpenAI trademarks, are property of OpenAI. These guidelines are intended to help our partners, resellers, customers, developers, consultants, publishers, and any other third parties understand how to use and display our trademarks and copyrighted work in their own assets and materials.
+The OpenAI name and logo, along with the ChatGPT, GPT, and Codex brands, help people recognize our company and products. These guidelines explain how to use these trademarks and our copyrighted work clearly and consistently in your own materials.
 
-Logo
-----
+All OpenAI trademarks and copyrighted work belong to OpenAI.
 
-Wordmark
---------
+OpenAI logos
+------------
 
-Our wordmark is the most direct distillation of our visual philosophy. It is crafted with OpenAI Sans, with the 'O' formed as a perfect circle.  
-  
-While it can freely scale in size, the balance and proportions are fixed to give consistency across our range of products, services and departments. It can also appear in different forms depending on context and degree of recognition our branding has at a given time or geographic location.
+### The Blossom and OpenAI wordmark
 
-Our primary wordmark requires prescribed clear space and should NOT be used with the Blossom.
-
-### Dos and Don’ts: Wordmark
-
-**DON'T** stretch or alter wordmark in any way
-
-**DON'T** use the Blossom as the primary branding
-
-**DON'T** crop wordmarks
-
-**DON'T** use wordmarks as masks
-
-**DON'T** use any unapproved variations
-
-**DON'T** use any effects or textures
-
-Blossom
--------
+The Blossom and the OpenAI wordmark both represent OpenAI. The two marks are equal in status, but must never be used together in a single lockup or application.
 
 The Blossom logo is more than just a visual symbol; it represents the core philosophy that guides our approach to design and innovation. At its heart, the logo captures the dynamic intersection between humanity and technology—two forces that shape our world and inspire our work. The design embodies the fluidity and warmth of human-centered thinking through the use of circles, while right angles introduce the precision and structure that technology demands.
 
-Use the prescribed spacing to let the Blossom breathe.
+Our wordmark is the most direct distillation of our visual philosophy. It is crafted with OpenAI Sans, with the ‘O’ formed as a perfect circle. While it can freely scale in size, the balance and proportions are fixed to give consistency across our range of products, services and departments.
 
-By using our logos, you agree to our Marks [usage terms](#usage-terms).
+For external-facing materials, particularly partner assets, the OpenAI wordmark is recommended to clearly identify OpenAI by name. The Blossom can be used on its own in contexts that call for a standalone symbol.
 
-Download logos
+The required clear space is built into every logo file. Do not remove or crop it. Always place the complete logo file, and keep the clear space free of all other elements.
 
-### Dos and Don’ts: Blossom
+### Don’ts: OpenAI logos
 
-**DON'T** add any colors to the Blossom
+Don’t use the Blossom and the OpenAI wordmark together
 
-**DON'T** use the Blossom as the primary branding
+Don’t use unapproved logo variations
 
-**DON'T** add any unauthorized elements
+Don’t use the old Blossom (identifiable by its uneven stroke widths)
 
-**DON'T** use the Blossom over a busy image
+Don’t use the logo over a busy image
 
-**DO** use the established spacing rules
+Don’t apply unapproved colors, textures or effects to the logo
 
-**DO** use the Blossom with lots of open space
+Don’t replace the official wordmark with unapproved text variants
 
-How to use our Logos
+By using our logos, you agree to our mark [usage terms⁠](https://openai.com/brand/#usage-terms).
+
+Product logos: ChatGPT and Codex
+--------------------------------
+
+The primary logos for ChatGPT and Codex combine the OpenAI Blossom with each product’s wordmark. Use these logos in accordance with our usage terms or with separate permission from OpenAI.
+
+The required clear space is built into every logo file. Do not remove or crop it. Always place the complete logo file, and keep the clear space free of all other elements.
+
+### Don’ts: Product logos
+
+The same guidelines apply to both the ChatGPT and Codex product logos.
+
+Don’t use the logos together with a tier or plan name
+
+Don’t use unapproved logo variations
+
+Don’t use the old Blossom (identifiable by its uneven stroke widths)
+
+Don’t use the logo over a busy image
+
+Don’t apply unapproved colors, textures or effects to the logo
+
+Don’t replace the official wordmark with unapproved text variants
+
+How to use our logos
 --------------------
 
 **Do:**
 
-*   _Use the logo only when it directly relates to OpenAI services._
+*   Do use the logo only when it directly relates to OpenAI services.
     
-*   _Follow OpenAI’s style guides and usage terms._
+*   Do follow OpenAI’s style guides and usage terms.
     
-*   _Use the logo exactly as provided and acknowledge that it belongs to OpenAI._
+*   Do use the logo exactly as provided and acknowledge that it belongs to OpenAI.
     
 
 **Don’t:**
 
-*   _Use the logo without permission or outside OpenAI’s terms._
+*   Don’t use the logo without permission or outside OpenAI’s terms.
     
-*   _Misrepresent your relationship with OpenAI, imply endorsement, or confuse users about sponsorship._
+*   Don’t misrepresent your relationship with OpenAI, imply endorsement, or confuse users about sponsorship.
     
-*   _Use the logo more prominently than your own or in unrelated contexts._
+*   Don’t use the logo more prominently than your own or in unrelated contexts.
     
-*   _Place the logo on tangible merchandise, promotional items, or modify it in any way._
+*   Don’t place the logo on tangible merchandise, promotional items, or modify it in any way.
     
-*   _Incorporate the logo into your own branding, trademark, or design a similar logo._
+*   Don’t incorporate the logo into your own branding, trademark, or design a similar logo.
     
 
-Gallery
--------
+By using our logos, you agree to our mark [usage terms⁠](https://openai.com/brand/#usage-terms).
 
-Brand partnerships
-------------------
+Products built with the OpenAI API
+----------------------------------
 
-When pairing the wordmarks with partner logos, maintain balanced spacing and clear hierarchy. Avoid placing logos too close to one another, ensuring sufficient space to preserve clarity and visual impact. Ensure each logo is displayed at an appropriate size, uses its approved color format, and is not distorted or altered in any way.  
-  
-All co-branded materials must undergo an approval process by both brands to guarantee consistency and adherence to branding standards.
+Lead with your own brand. Your app, product or company—including its name, logo, description, slogan, tagline and screenshots—should have its own identity, with branding that doesn’t look or sound similar to OpenAI brands. Don’t incorporate OpenAI names, model names, logos or other trademarks into your name, logo, slogan or tagline.
 
-### Dos and Don’ts: Brand partnerships
+You may explain how your app or product uses OpenAI technology in descriptions and other explanatory copy. Keep these references factual and separate from your branding. Descriptions and screenshots should clearly distinguish your product from OpenAI products and services. Don’t use OpenAI names or brand assets in any way that would imply sponsorship, affiliation or endorsement.
 
-**DON'T** add any colors to the partnership lockup
+**Do:**
 
-**DON'T** use the wordmark as very different sizes
+*   App Name: Meowlytics
+    
+*   App Tagline: AI Analytics Platform
+    
+*   App Full Description: Meowlytics is an AI analytics platform built using OpenAI’s GPT‑6 API.
+    
 
-**DON'T** use the blossom with the partnership lock-up
+**Don’t:**
 
-**DON'T** use the partnership lockup over a busy image
+*   App Name: MeOwpenAI
+    
+*   App Tagline: Built using OpenAI API
+    
 
-**DO** use the established spacing rules
+Models
+------
 
-**DO** strive to have the wordmarks be the same height
+Refer to OpenAI models accurately while keeping your own brand distinct. Use the correct name of the specific model your product uses. If needed, identify the version by its release date.
 
-*   [Download](https://cdn.openai.com/brand/OpenAI-Partnership-Templates-2025.zip)
+Don’t include OpenAI model names or “GPT” in your product or app name. Make clear to users that your product is independently developed and is not affiliated with, endorsed by or sponsored by OpenAI. Your branding, descriptions and other product copy should reinforce that distinction.
 
-Typography
-----------
+ChatGPT is proprietary software from OpenAI, not the name of a model available through the API. If your product uses the OpenAI API, refer to the specific model it uses rather than ChatGPT. Don’t describe your product as providing ChatGPT or access to ChatGPT unless separately authorized by OpenAI.
 
-OpenAI Sans blends geometric precision and functionality with a rounded, approachable character. Subtle modifications, such as smoother curves and bespoke letterforms, give it a friendly and circular appearance.  
-  
-The typeface is available in five core weights—Light, Regular, Medium, Semibold and Bold—each paired with a corresponding italic style. OpenAI Sans also features unique alignment and glyph refinements tailored for clarity and versatility in both digital and print applications. Its OpenType features, such as ligatures, tabular figures, and case-sensitive punctuation, provide added functionality for  professional use.  
-  
-Designed to represent OpenAI’s brand ethos, the font strikes a balance between technological precision and humanistic warmth, embodying a future-forward and inclusive tone. The design choices reflect its role in supporting OpenAI’s mission of benefiting all of humanity.
+**Do:**
 
-Get access to OpenAI Sans through our [full design guidelines⁠](http://brand.openai.com/)
+*   Use the correct model name: GPT‑3, GPT‑4, DALL·E 3.
+    
+*   Identify date-based versions of models if needed: GPT‑4, November 6 version.
+    
 
-### Dos and Don'ts: Language
+**Don’t:**
 
-#### GPTs
+*   Include model names or “GPT” in your product name: GPT4Meow, MeowGPT.
+    
+*   Use model names incorrectly: Chat GPT, ChatGPT4, GPTChat.
+    
+*   Use model class names: Ada, Babbage, Davinci.
+    
+*   Use technical model identifiers: gpt-3.5-turbo-0125.
+    
+*   Use “GPT” generically without identifying the specific model, such as “GPT‑powered.”
+    
 
-Read more
+Non-partnerships
+----------------
 
-#### API Developers
+Using our products, APIs or models does not make you an official OpenAI partner. Describe your use of OpenAI technology without implying a partnership. Avoid language that suggests you collaborated directly with OpenAI. Focus on the technology your product uses.
 
-Read more
+**Do:**
 
-#### Models
+*   Pawtopia is building on OpenAI technology.
+    
+*   Pawtopia’s product uses GPT‑4.
+    
 
-Read more
+**Don’t:**
 
-#### Non-partnerships
+*   Pawtopia collaborated with OpenAI.
+    
+*   Pawtopia worked with OpenAI.
+    
+*   Pawtopia partnered with OpenAI.
+    
+*   Pawtopia is building with OpenAI.
+    
+*   Pawtopia is powered by OpenAI.
+    
 
-Read more
+Content attribution
+-------------------
 
-#### Content attribution
+You don’t need to credit OpenAI when publishing text or images generated using our models. If you choose to, we encourage you to use the language below.
 
-Read more
+**Do:**
 
-Contact
--------
+*   Written **with** ChatGPT
+    
+*   Caption written **with** ChatGPT
+    
+*   Image created **with** ChatGPT
+    
 
-For legal inquiries, please contact [legal@openai.com⁠](mailto:legal@openai.com)⁠.  
-  
-For everything else, including permission requests for the use of our logos, questions about these guidelines, or communications that go beyond the cases outlined above, please contact [partnercomms@openai.com⁠⁠](mailto:partnercomms@openai.com).
+**Don’t:**
+
+*   Written **by** ChatGPT
+    
+*   Caption written **by** ChatGPT
+    
+*   Image created **by** ChatGPT
+    
 
 Press releases
 --------------
 
-When mentioning our company in press materials, please identify OpenAl as an Al research and deployment company. OpenAl's mission is to ensure that artificial general intelligence—AI systems that are generally smarter than humans—benefits all of humanity.  
-  
-If announcements, blogs, or other communications go beyond the cases outlined above, or if you have questions about our guidelines, reach out to OpenAI's Partner Communications team at [partnercomms@openai.com⁠](mailto:partnercomms@openai.com)⁠.
+If interested in mentioning our company in press materials, reach out to the OpenAI Partner Communications team at [partnercomms@openai.com⁠](mailto:partnercomms@openai.com).
 
-Usage terms
------------
+If announcements, blogs or other communications go beyond the uses covered by these guidelines, or if you have questions about our guidelines, someone will respond to your inquiry shortly. Please do not publish anything without approval from OpenAI comms.
 
-The term "Marks" includes anything we use to identify our goods or services, including our names, logos, icons, and design elements. By using OpenAl's Marks, you agree that we own them and that any goodwill generated by your use benefits us.
+Plugins
+-------
 
-Permission to use our Marks is limited in the following ways:
+Help people understand what your plugin does and how to use it in ChatGPT. Lead with your own brand and use clear, factual language to describe the experience.
 
-*   Only use our Marks if they adhere to these brand guidelines.
+Use words rather than OpenAI logos or brand assets to explain that your plugin is available in ChatGPT. Don’t use ChatGPT screenshots, recordings or simulated interfaces in promotional materials.
+
+A listing in the plugin directory doesn’t make you an official OpenAI partner. Don’t suggest that OpenAI sponsors, endorses or helped develop your plugin.
+
+**Do:**
+
+*   “The \[Your Brand\] plugin is available in ChatGPT.”
     
-*   ﻿﻿The permission we grant is non-exclusive (we can give it to others) and non-transferrable (you cannot give it to others).
+*   “Use the \[Your Brand\] plugin in ChatGPT to \[specific, supported task\].”
     
-*   ﻿﻿Do not feature our Marks more prominently than your own company's name or marks.
-    
-*   ﻿﻿We may update the guide, and changes must be made in accordance with our updates within a reasonable time.
-    
-*   ﻿﻿We can review the use of our Marks and require changes if needed.
-    
-*   ﻿﻿We may terminate permission to use our Marks at any time, and usage must stop promptly.
+*   Use your own name, logo and visual identity.
     
 
-Please ensure your app follows all OpenAl usage policies. If your project leverages our APIs or models (e.g. GPT‑4 or DALL·E 3), you may choose to reference a specific model but be precise and accurate.
+**Don’t:**
 
-We do not permit model names in app titles because there is concern that it confuses end users. It also triggers our enforcement mechanisms. GPTs are custom versions of ChatGPT, so it’s important not to simply reference GPT in your app descriptions (we do not permit our GPT brand to be used in app, product, developer or company names).
+*   Use OpenAI logos or imitate the ChatGPT visual identity.
+    
+*   Include “ChatGPT,” “GPT” or “OpenAI” in your plugin’s name.
+    
+*   Describe your plugin as “official,” “endorsed by OpenAI” or “developed in partnership with OpenAI” without authorization.
+    
+
+### How to launch and share your plugin
+
+#### Keep your brand distinct
+
+*   **Give your plugin its own name:** Don’t use OpenAI names, including ChatGPT and OpenAI model names, in your plugin, product, developer, or company name. For example, call your plugin “Acme.” Don’t use “Acme on ChatGPT” as a plugin name.
+    
+*   **Be clear about who built your plugin:** A listing in the plugin directory does not imply OpenAI endorsement or make you an official OpenAI partner. Don’t suggest that OpenAI built your plugin or use phrases such as “endorsed by OpenAI,” “certified by OpenAI,” “partnering with OpenAI,” “powered by OpenAI,” or “powered by ChatGPT.”
+    
+*   **Lead with your own identity:** Use your own brand name, logo, colors, and typography. Describe your plugin’s availability in ChatGPT using text only. Don’t imitate OpenAI branding. You need separate permission from OpenAI to use OpenAI or ChatGPT logos, logo combinations, fonts, or other proprietary brand assets, or to show the ChatGPT interface in promotional materials such as screenshots, screen recordings, or demos.
+    
+
+#### How to promote your plugin
+
+Use clear messaging and visuals to announce your plugin’s availability and show people what they can do with it.
+
+*   **Announce availability:** Let your audience know when your plugin is ready to use in ChatGPT.
+    
+    *   “The \[Your Brand\] plugin is now available in ChatGPT.”
+        
+*   **Give people a task to try:** Give people a concrete starting point by describing something specific they can do with your plugin.
+    
+    *   “Try the \[Your Brand\] plugin in ChatGPT to \[specific, supported task\].” For example, a recipe plugin could invite people to find a recipe using ingredients they already have.
+        
+*   **Show the use case in action:** For social posts, consider a short video or static visual that illustrates what people can do with your plugin and the result people can expect, using your own branding.
+    
+
+**Keep your message accurate**:
+
+*   Use “now available” only once your plugin is live for the audience you’re addressing.
+    
+*   Include any requirements for using your plugin: where it’s available, which plans support it, and any account people need to have or connect.
+    
+*   When describing or promoting your plugin, don't guarantee specific outcomes, make unverified claims about privacy or security features, or present your plugin as providing financial, medical, or other regulated advice.
+    
+
+For more information on how to build a plugin, visit our [developer site⁠](https://developers.openai.com/plugins).
+
+Trademark Usage Terms
+---------------------
+
+By using the OpenAI trademarks in these Brand Guidelines, you agree to follow OpenAI’s Trademark Guidelines (the “Guidelines”) as well as our Usage Terms and all other OpenAI rules and policies. OpenAI (“OpenAI”) reserves the right to cancel, modify, or change this policy at any time at its sole discretion without notice.
+
+These Guidelines apply to your use of the OpenAI trademarks. You may use the OpenAI trademarks solely for the purposes expressly authorized by OpenAI. Strict compliance with these Guidelines is required at all times, and any use of the OpenAI trademarks in violation of these Guidelines will automatically terminate any license related to your use of the OpenAI trademarks.
+
+*   You may not alter the OpenAI trademarks in any manner, including, but not limited to, changing the proportion, color or shape of the OpenAI trademarks, or adding or removing any elements from the OpenAI trademarks.
+    
+*   The OpenAI trademarks must appear by themselves, with reasonable spacing between each side of the marks and other visual, graphic or textual elements.
+    
+*   OpenAI trademarks must not be displayed in any manner that interferes with readability, such as partially obscuring them.
+    
+*   You may not use the OpenAI trademarks in any manner that implies sponsorship or endorsement by OpenAI without an express written permission and license from OpenAI.
+    
+*   You may not use the OpenAI trademarks to disparage OpenAI, its products or services, or in a manner which, in OpenAI’s sole discretion, may diminish or tarnish OpenAI’s goodwill in the OpenAI trademarks.
+    
+*   When creating a product, app, website, or other service that uses or interacts with OpenAI, use a unique name, logo and design that cannot be confused with the OpenAI trademarks. You should not apply for any trademarks or domains that include the OpenAI trademarks or any other confusingly similar variations.
+    
+*   You acknowledge that all rights to the OpenAI trademarks are the exclusive property of OpenAI, and all goodwill generated through your use of the OpenAI trademarks will inure to the sole benefit of OpenAI. You will not take any action that is in conflict with OpenAI’s rights in, or ownership of the OpenAI trademarks.
+    
+*   Your app or product must comply with the applicable OpenAI Usage Policies. When describing the OpenAI technology you use, identify it accurately and keep your own brand distinct. See “Products built with the OpenAI API” and “Models” for guidance and examples.
+    
+
+OpenAI reserves the rights, exercisable at its sole discretion, to modify these Guidelines, the Brand Guidelines, and/or the OpenAI trademarks at any time and to take appropriate action against any unauthorized or nonconforming use of the OpenAI trademarks.
+
+Contact
+-------
+
+For permission requests for the use of our logos, questions about these guidelines, or communications that go beyond the uses covered by these guidelines, please contact [partnercomms@openai.com⁠](mailto:partnercomms@openai.com).
