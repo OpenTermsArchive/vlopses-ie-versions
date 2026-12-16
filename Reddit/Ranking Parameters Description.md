@@ -5,6 +5,7 @@ Reddit’s Approach to Content Recommendations
 
 Reddit is a vast network of communities that are created, run, and populated by you, Reddit’s users. Through these communities, you can post, comment, vote, discuss, learn, debate, support, and connect with people who share your interests. To help you find your home on Reddit and to personalize your experience, we recommend content and communities that we think you will enjoy. Those recommendations are based on a variety of factors, including information related to the content, such as a post’s vote count and comment history, your activity on the platform, the communities you've joined, and your account settings.  
   
+ 
 
 ### How Reddit recommends content and personalizes your experience 
 
@@ -23,10 +24,11 @@ The process used to ultimately recommend a piece of content involves multiple st
 
 When you first log in to Reddit, you’ll be taken to the _For You_ feed. If you switch to the _Following_ feed and leave the site, the next time you return you’ll be taken to the _Following_ feed. You’ll be defaulted into the feed you last visited.
 
-Popular highlights the most popular recent posts on Reddit, as determined by net upvotes. For users in certain countries, we may customize the popular feed based on your location (using the preference indicated in your [location setting](https://support.reddithelp.com/hc/articles/360062429491-Managing-your-Country-Setting)).
+Popular highlights the most popular recent posts on Reddit, as determined by net upvotes. We may customize the popular feed based on the location Reddit infers from your IP address.
 
 We also recommend topics and communities that may be of interest to you – such as via our [Explore Communities page](https://support.reddithelp.com/hc/articles/17881389378196-How-do-I-browse-and-find-communities-on-the-Reddit-app) on the Reddit mobile apps, or our search feature, which highlights trending topics. Communities are recommended based on how active they are both in your location and globally, as well as whether they relate to topics that are currently trending. Community recommendations are also based on factors such as how similar a community is to ones you’ve joined or interacted with. We determine trends based on popular discussion topics, including in communities that are particularly active at a given time.  
   
+ 
 
 ### Additional considerations that impact content recommendations 
 
@@ -38,7 +40,7 @@ We aim to recommend content that is suitable for a general audience, and never w
 There are a number of ways to influence the content you discover on Reddit, including:
 
 *   **Feedback buttons:** When personalizing recommendations for you, we want to know what's working and what's not. If you don't like a recommendation on Home, you can let us know by selecting the overflow menu (![](/hc/article_attachments/56423802352404)) and clicking/tapping  _show fewer posts like this_. Once we receive this feedback, we’ll stop showing you recommendations from the community that the post came from and we’ll try to show you fewer posts from similar communities.   
-*   **Personalization settings:** If you don’t want to see content recommendations from communities you are not subscribed to in your home feed, you can [](https://support.reddithelp.com/hc/articles/4402284777364-What-are-home-feed-recommendations-)select the _Following_ feed instead. This will only show communities you’ve joined and users you follow on Reddit. You can also decide how your location is used to recommend content and personalize your experience via the [location setting in your account settings](https://support.reddithelp.com/hc/articles/360062429491-Managing-your-Country-Setting).
+*   **Personalization settings:** If you don’t want to see content recommendations from communities you are not subscribed to in your home feed, you can [](https://support.reddithelp.com/hc/articles/4402284777364-What-are-home-feed-recommendations-)select the _Following_ feed instead. This will only show communities you’ve joined and users you follow on Reddit. You can also decide how your location is used to recommend content and personalize your home feed and recommendations experience via the [location setting in your account settings](https://support.reddithelp.com/hc/articles/360062429491-Managing-your-Country-Setting).
 *   _**Following**_ **feed sorting:** There are other ways to sort your _Following_ feed on Reddit depending on the platform you're on.
     *   On desktop and mobile web: 
         *   **Best** - This sort is a personalized option that takes some elements of your Reddit activity into account such as whether you tend to like new communities or not, how old or new your account is, and what types of posts you’ve upvoted or commented on in the past. 
