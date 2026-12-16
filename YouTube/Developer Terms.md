@@ -1123,6 +1123,10 @@ This page provides a revision history for the following documents:
 
 Note that, in all cases, the legal documents themselves are the authoritative source of information.
 
+### December 15, 2026
+
+Updated the [Branding Guidelines](https://developers.google.com/youtube/terms/branding-guidelines) to add minimum height rules for YouTube Data API implementations (20px for the YouTube logo and 12px for the YouTube Icon), host downloadable small-use YouTube Icon assets, and update links to the YouTube brand site.
+
 ### June 1, 2026
 
 Updated the [Additional policies on derived metrics and data storage](https://developers.google.com/youtube/terms/derived-metrics-policy) to clarify that if your use case is accepted for additional derived metrics, you may store some statistical data for a duration beyond 30 days.
