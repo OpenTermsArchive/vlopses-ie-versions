@@ -871,65 +871,77 @@ Responsible Builder Policy
 
 Looking for the Reddit Ads API? [See our terms](https://ads-api.reddit.com/docs/v3/).
 
-### Introduction
+Introduction
+------------
 
 Thanks for your interest in building or researching with Reddit!
 
-Before you dive in, this policy outlines our expectations for how and what you can do with Reddit’s data which includes public content and platform metadata (collectively, “**Reddit data**”). This policy applies to everyone —whether you're a developer, moderator, researcher, or an app. 
+Before you dive in, this policy outlines our expectations for how and what you can do with Reddit’s data which includes public content and platform metadata (collectively, “**Reddit data**”). This policy applies to everyone — whether you're a developer, moderator, researcher, or an app accessing or interacting with Reddit’s services, whether by automated or other means, and whether acting on your behalf or on behalf of another person or entity.
 
 To start, remember that all access to Reddit data is subject to key restrictions:
 
-*   Approval is required: You must request access and get explicit approval before accessing any Reddit data through our API, and you must agree to comply with all applicable terms.
+*   Approval is required: You must request access and get explicit approval before accessing any Reddit data through our services, and you must agree to comply with all applicable Terms.
 *   Be transparent: You must not misrepresent or mask how or why you are accessing Reddit data. This prohibits registering multiple accounts or submitting multiple requests for the same use case.
-*   Respect the limits: You must not circumvent or exceed access limits or engage in excessive usage that disrupts our APIs or supporting networks.
+*   Respect the limits: You must not circumvent or exceed access limits or engage in excessive usage that disrupts the platform.
 
-This policy, along with our [Public Content Policy](https://support.reddithelp.com/hc/articles/26410290525844-Public-Content-Policy), is in place to foster a trusted and safe ecosystem for all users and developers.  
+This policy, along with our [Public Content Policy](https://support.reddithelp.com/hc/articles/26410290525844-Public-Content-Policy) and [Reddit Rule 8](https://support.reddithelp.com/hc/articles/360043512931-Don-t-break-the-site) (“Don’t break the site”), is in place to foster a trusted and safe ecosystem for all users and developers.  
  
 
-### Developers
+* * *
 
-This section applies if you are developing or creating non-commercial applications, including modtools.
+  
+App developers
+-----------------
 
-Developers should use the [Developer Platform](https://developers.reddit.com/docs/) (“Devvit”) to build apps on Reddit. You can find out more about Devvit [here](https://developers.reddit.com/docs/). All developers must comply with Reddit’s [Developer Terms](https://redditinc.com/policies/developer-terms).
+This section applies to all users and developers who use or develop apps — including bots, AI agents, or non-human operated accounts — with Reddit data.
 
-**Mod Tools**
+All developers must use the [Developer Platform](https://developers.reddit.com/docs/) (“Devvit”) to build apps on Reddit. [Find out more about Devvit](https://developers.reddit.com/docs/). 
+
+All developers and apps, including Mod Tools, must comply with the [Devvit Rules](https://developers.reddit.com/docs/devvit_rules), [Developer Terms](https://redditinc.com/policies/developer-terms), and abide by the [Moderator Code of Conduct](https://redditinc.com/policies/moderator-code-of-conduct).  
+ 
+
+#### App transparency
+
+*   Approved apps must [register](https://developers.reddit.com/app-registration) and create a developer profile to get an App profile label. 
+*   Apps must not circumvent any labeling performed by Reddit.
+*   Apps should have a clearly specified purpose and scope of access, only accessing the subreddits and API actions they need and which are permitted.
+*   Apps must get a user’s explicit consent to engage in private communications.
+*   App accounts should solely be used to perform app functions (no mixed use accounts)  
+     
+
+#### Mod tools
 
 If you are a moderator developing Mod Tools, please note:
 
 *   Your data access is granted solely for the purpose of performing moderation actions on Reddit.
 *   You must not use your moderator status for any application or functionality outside of these moderation purposes.
-*   All moderator tools are also subject to the Devvit App Review process.
+*   All Mod Tools are also subject to the [Devvit Rules](https://developers.reddit.com/docs/devvit_rules).
 
-You can access the Mod Tool Quickstart [here](https://developers.reddit.com/docs/quickstart/quickstart-mod-tool).
+You can access the [mod tool quickstart](https://developers.reddit.com/docs/quickstart/quickstart-mod-tool).
 
-If your use case is not supported by Devvit, file a ticket [here](https://support.reddithelp.com/hc/en-us/requests/new?ticket_form_id=14868593862164&tf_42139884615700=api_request_type_developer_clone). 
-
-If you'd like to use Reddit data for commercial purposes, you’ll need to get explicit written approval. You can contact us [here](https://support.reddithelp.com/hc/en-us/requests/new?ticket_form_id=14868593862164&tf_42139884615700=api_request_type_enterprise_clone) and our team will be in touch if your proposal fits our criteria.  
+If your use case is not supported by Devvit, [contact us](https://reddit.com/message/compose/?to=/r/Devvit) to discuss further.   
  
 
-### Apps and Automated Activity
+#### Approved programmatic activity
 
-This section applies to all users and developers who use or develop apps –including bots, AI agents, or non-human operated accounts– with Reddit data. All apps must also abide by the [Moderator Code of Conduct](https://redditinc.com/policies/moderator-code-of-conduct).
+Programmatic activity outside of Devvit is strictly limited to explicitly approved use cases. Any authorized external app, bot, or automated workflow must comply with the [Reddit Rules](https://redditinc.com/policies/reddit-rules) and is prohibited from:
 
-**App Transparency**
+*   Manipulating Reddit features (e.g., voting, karma) or circumventing safety mechanisms (e.g., user blocking, account bans).
+*   Circumventing safety mechanisms (e.g., user blocking, account bans)
+*   Engaging in spamming activity through automated posts, comments, or direct messages. This includes posting identical or substantially similar content across subreddits.
 
-*   Apps must [register](https://developers.reddit.com/app-registration) and create a developer profile to get an _App_ profile label. 
-*   Apps must not circumvent any labeling performed by Reddit.
-*   Apps should have a clearly specified purpose and scope of access, only accessing the subreddits and API actions they need and which are permitted.
-*   Apps must get a user’s explicit consent to engage in private communications.
-*   App accounts should solely be used to perform app functions (no mixed use accounts).
+If you’d like to use Reddit data for commercial purposes, you’ll need Reddit’s explicit written approval first. [Submit your proposal](https://support.reddithelp.com/hc/en-us/requests/new?ticket_form_id=14868593862164&tf_42139884615700=api_request_type_enterprise_clone). Our team will follow up only if your proposal meets our criteria.  
+ 
+
+* * *
 
   
-**Prohibited App Activities**
-
-*   Apps must not manipulate Reddit's features (e.g., voting, karma) or circumvent safety mechanisms (e.g., user blocking, account bans).
-*   Apps must not engage in spamming activity through automated posts, comments, or direct messages. This includes posting identical or substantially similar content across subreddits.
-
-### Researchers
+Researchers
+--------------
 
 This section applies to approved [Reddit for Researchers Program](https://support.reddithelp.com/hc/articles/49381918834964-Reddit-for-Researchers-Program) (RFR) participants who are granted access solely for non-commercial purposes.
 
-**Data Handling and Retention**
+**Data handling and retention**
 
 *   Researchers must not retain copies of data beyond what is strictly necessary for the immediate research project.
 *   Researchers must re-run queries against the most recent data export to ensure findings are up-to-date with any data removals or deletions.
@@ -937,27 +949,37 @@ This section applies to approved [Reddit for Researchers Program](https://suppor
 
 Any research that uses Reddit data collected outside of the RFR Program is in violation of this policy. 
 
-If you are a researcher and want to apply to the RFR Program, file a ticket [here](https://support.reddithelp.com/hc/en-us/requests/new?ticket_form_id=14868593862164&tf_42139884615700=api_request_type_researcher_clone).  
+If you are a researcher and want to apply to the RFR Program, [file a ticket](https://support.reddithelp.com/hc/en-us/requests/new?ticket_form_id=14868593862164&tf_42139884615700=api_request_type_researcher_clone).
+
+If you are a [vetted researcher](https://digital-strategy.ec.europa.eu/en/policies/dsa-brings-transparency#ecl-inpage-lsets3yr) under the EU Digital Services Act, consult [our data catalog](https://support.reddithelp.com/hc/articles/56342371756308/).   
  
 
-### Other Prohibited Practices
+* * *
+
+  
+Other prohibited practices
+-----------------------------
 
 This section applies to everyone accessing Reddit data or content for non-commercial purposes. Your adherence to these rules and [Reddit’s Data API Terms](https://redditinc.com/policies/data-api-terms) is required to ensure responsible use and to protect both platform integrity and user trust.
 
-**No Unapproved Commercialization or AI Training**  
-You must not sell, license, share, or otherwise commercialize Reddit data without express written approval. This extends to commercial and non-commercial mining, scraping, or using data for purposes like ads targeting or to train machine learning or AI models.
+**No unapproved commercialization or AI training**  
+You must not sell, license, share, or otherwise commercialize Reddit data without express written approval. This extends to accessing or collecting Reddit data without permission by any means (whether automated or otherwise), as well as commercial and non-commercial mining, scraping, or using data for purposes like ads targeting, to train machine learning or AI models, or generate outputs from Reddit data as a substitute to accessing Reddit.
 
-**No Illegal or Malicious Activity**  
+**No illegal or malicious activity**  
 You may not use Reddit data for illegal or malicious purposes. This includes any deceptive, improper use, or actions that encourage illegal activity or violate third-party rights. All content posted through a Reddit Data API must comply with the [Reddit Rules](https://redditinc.com/policies/reddit-rules). 
 
-**Zero Tolerance for Privacy Violations**  
+**Zero tolerance for privacy violations**  
 You are strictly prohibited from processing data to derive or infer potentially sensitive characteristics about Reddit users (e.g., health, political affiliation, sexual orientation). Furthermore, you must never attempt to re-identify, de-anonymize, or reverse engineer data about Reddit users including by matching data with off-platform identifiers.
 
 **Do not disrupt or compromise Reddit’s Data APIs**  
-You must not circumvent or exceed limitations on calls and use of the Data APIs. Excessive or abusive usage or any action that disrupts or unreasonably interferes with the Data APIs or supporting networks is prohibited.   
+You must not attempt to gain access to Reddit’s data APIs without approval nor circumvent or exceed limitations on calls and use of the Data APIs. Excessive or abusive usage or any action that disrupts or unreasonably interferes with the Data APIs or supporting networks is prohibited.  
  
 
-### Enforcement
+* * *
+
+  
+Enforcement
+--------------
 
 We do not tolerate the misuse of Reddit data, and actively work to enforce this policy to prevent abuse. Enforcement actions we can take include, but are not limited to:
 
