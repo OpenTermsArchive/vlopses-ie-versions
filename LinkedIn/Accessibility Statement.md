@@ -1,4 +1,4 @@
-![](https://media.licdn.com/dms/image/v2/C4D08AQHk_6rU0Q14Fw/croft-frontend-shrinkToFit1024/croft-frontend-shrinkToFit1024/0/1603481593730?e=2147483647&v=beta&t=CqB5YIb88fFIkO6RCQHsI-gULK_fi-0EOjrQL4I2la8) 
+![](https://media.licdn.com/dms/image/v2/C4D08AQHk_6rU0Q14Fw/croft-frontend-shrinkToFit767/croft-frontend-shrinkToFit767/0/1603481593730?e=2147483647&v=beta&t=wdjMfOLhUMNlamQiMzTweNOitYAd54OaRYx_f2Vpk1U) 
 
 LinkedIn is a place where every member of the global workforce can find opportunity
 ===================================================================================
