@@ -105,7 +105,7 @@ This information is published pursuant to Article 18(2) of the [European Media F
 | ARD Food | SWR Runfunkrat |
 | Adoptivbrüder - mit Hannes und Jeremy | SWR Rundfunkrat |
 | Aleksi Rantamaa - Yle Kioski | Finnish Transport and Communications Agency (Traficom) and Council for Mass Media in Finland (CMM) |
-| BKTelevizija | Agencija za komunikacijska omrežja in storitve Republike Slovenije ( akos ) |
+| BKTelevizija | Agencija za komunikacijska omrežja in storitve Republike Slovenije (akos) |
 | BussiBlaBla | Kommunikationsbehörde Austria (KommAustria) |
 | C'saint-jo TV | ARCOM |
 | CORDOPOLIS | CNMV |
@@ -154,6 +154,7 @@ This information is published pursuant to Article 18(2) of the [European Media F
 | Mikä keissi? – Yle Kioski | Finnish Transport and Communications Agency (Traficom) and Council for Mass Media in Finland (CMM) |
 | Mosaïk Cristal | ARCOM |
 | NieuwsbladOnline | Vlaamse Regulator voor de Media |
+| NieuwsvandeDag | Commissariaat voor de Media |
 | ORFHallowasmachstDu | Kommunikationsbehörde Austria (KommAustria) |
 | ORFKONTEXT | Kommunikationsbehörde Austria (KommAustria) |
 | ORFPodcast/search | Kommunikationsbehörde Austria (KommAustria) |
@@ -177,6 +178,7 @@ This information is published pursuant to Article 18(2) of the [European Media F
 | ReportFan | Kommunikationsbehörde Austria (KommAustria) |
 | Riojacom-oy6nt | Olivia García Pérez |
 | Robomestarit | Finnish Transport and Communications Agency (Traficom) and Council for Mass Media in Finland (CMM) |
+| SICNotíciasTV | ERC – Entidade Reguladora para a Comunicação Social |
 | SONG TINDERN | SWR Rundfunkrat |
 | SPIT | Conseil Supérieur de l'Audiovisuel |
 | SUN Le Son Unique | ARCOM |
@@ -184,7 +186,11 @@ This information is published pursuant to Article 18(2) of the [European Media F
 | SWR DRM | SWR Rundfunkrat |
 | SWR Wissen | SWR Rundfunkrat |
 | Semaine de l'Allier | ARCOM |
+| SemanarioExpressoJornal | ERC – Entidade Reguladora para a Comunicação Social |
+| Shannonside Northern Sound | Coimisiún na Meán |
+| Shownieuwsnl | Commissariaat voor de Media |
 | Siol.net | AKOS |
+| SunClub Network | Journalism Trust Initiative (JTI), Reporters Without Borders (RSF) |
 | Svenska.yle.fi | Finnish Transport and Communications Agency (Traficom) and Council for Mass Media in Finland (CMM) |
 | TEEN | Finnish Transport and Communications Agency (Traficom) and Council for Mass Media in Finland (CMM) |
 | TV Vendée | Autorité de régulation de la communication audiovisuelle et numérique (Arcom) |
@@ -251,7 +257,9 @@ This information is published pursuant to Article 18(2) of the [European Media F
 | elDiarioesCastillaLaMancha | Comisión Nacional de los Mercados y la Competencia |
 | eldiariocves | CNMC |
 | eldiarioes | CNMC |
+| hartvnl | Commissariaat van de Media |
 | hbvl\_hetbelangvanlimburg | Vlaamse Regulator voor de Media |
+| https\_//www.youtube.com/channel/UCF1lwP4RasX1pbYAlrcycug/streams | Coimisiún na Meán |
 | investigacecz | Asociace Online Vydavatelů z.s. |
 | jornaldenegocios7907 | Entidade Reguladora para a Comunicação Social (ERC) |
 | leeuwardercourant | Commissariaat voor de Media, Raad voor de Journalistiek |
@@ -272,8 +280,10 @@ This information is published pursuant to Article 18(2) of the [European Media F
 | petsandcompanyofficial | Entidade Reguladora para a Comunicação Social (ERC) |
 | radio1slovenia | Agencija za komunikacijska omrežja in storitve Republike Slovenije |
 | radiowienchor2310 | Kommunikationsbehörde Austria (KommAustria) |
+| renascencavmais | ERC - Entidade Reguladora para a Comunicação Social |
 | revistasabado | Entidade Reguladora para a Comunicação Social (ERC) |
 | sag\_mal | Kommunikationsbehörde Austria (KommAustria) |
+| sic.oficial | ERC – Entidade Reguladora para a Comunicação Social |
 | sikkomgroningen2621 | Commissariaat voor de Media, Raad voor de Journalistiek |
 | silviakochtforfans6017/videos | Kommunikationsbehörde Austria (KommAustria) |
 | spilnews | Commissariaat voor de Media, Raad voor de Journalistiek |
@@ -283,6 +293,7 @@ This information is published pursuant to Article 18(2) of the [European Media F
 | tv78 | ARCOM (ex-CSA) |
 | vertelevideo | CNMC |
 | vrouwnlmagazine | Commissariaat voor de Media, Raad voor de Journalistiek |
+| wlrfmwaterford | Coimisiún na Meán |
 | À feu doux | ARCOM |
 | Český rozhlas Plus | Rada pro rozhlasové a televizní vysílání (RRTV) |
 | Český rozhlas Plus - Podcasty | Rada pro rozhlasové a televizní vysílání (RRTV) |
