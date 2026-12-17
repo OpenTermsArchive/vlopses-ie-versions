@@ -39,7 +39,6 @@ These are cookies necessary for the functioning of the Website and cannot be swi
 | aihac | Essential | First Party | 1 year | This cookie saves user's age disclaimer selection. |
 | autoplay | Essential | First Party | 1 day | Controls autoplay functionality, specifically the "Next Video" videoplayer overlay. |
 | avukredirecturl | Essential | First Party | session | Redirects to the original URL after completing age verification in the UK |
-| awc | Essential | First Party | 90 days | Region-specific age verification (USA Age Walls) - DO NOT add to Cookie Notice. This cookie disables the age discalimer if user succesfully logged in |
 | blogUserAvatar | Essential | First Party | 1 day | Are used to update the menu after the user successfully logged in |
 | blogUserName | Essential | First Party | 1 day | Are used to update the menu after the user successfully logged in |
 | comp\_\* | Essential | First Party | 30 days | Provides user with option of essential or nonessential & the option to select via the cookie banner |
@@ -48,14 +47,13 @@ These are cookies necessary for the functioning of the Website and cannot be swi
 | cookieConsent | Essential | First Party | 1 year | Stores user's cookie consent selection. |
 | cookiesBanner | Essential | First Party | 7 days | Shows the cookie banner to the user |
 | cts | Essential | First Party | session | User interface customization cookies retain user preferences to provide personalized content aligned with individual interests |
-| desired\_username | Essential | First Party | 1 day | Are used during signup process |
+| desired\_username | Essential | First Party | 1 day | Is used during signup process |
 | dismissCoPerfAdditionalIdModal | Essential | Third Party | 1 day | Is used to display if main performer requires additional information by Trust & Safety |
-| dm\_bubble\_dismissed | Essential | First Party | 30 days | this cookie has been used for dismissing the direct messaging system bubble. |
-| email2faModal | Essential | First Party | 30 days | Is used for a 2FA process |
-| emailConfirmCookie\_\* | Essential | First Party | 1 day | Is used to display the email confirmation needed modal |
+| dm\_bubble\_dismissed | Essential | First Party | 30 days | This cookie remembers when the direct messaging bubble has been dismissed. |
+| email2faModal | Essential | First Party | 30 days | Used to support the two-factor authentication (2FA) process |
+| emailConfirmCookie\_\* | Essential | First Party | 1 day | Used to display the email confirmation required modal |
 | entryOrigin | Essential | First Party | session | Is used to determine the User’s origin page |
 | flag\_limit\_timeout | Essential | First Party | 3 days | Allows the user to flag content |
-| force\_sfw | Essential | First Party | session | Description coming soon. |
 | from | Essential | First Party | 1 day | Is used during signup process |
 | fr\_unblock | Essential | First Party | session | Description coming soon. |
 | gwavstatus | Essential | First Party | 30 days | This cookie helps us track Google Wallet Age Verification status |
@@ -64,11 +62,11 @@ These are cookies necessary for the functioning of the Website and cannot be swi
 | isSuggestion | Essential | First Party | session | Is used to avoid extra URL parameters when clicking on a suggested search |
 | jp-ud | Essential | First Party | 1 day | Is used during signup process |
 | lang | Essential | First Party | 30 days | Is used for setting the language chosen from languages network bar. |
-| legalTextLangId | Essential | First Party | session | Is used for language selector to work on site |
+| legalTextLangId | Essential | First Party | session | Is required for the language selector to function correctly on the site. |
 | local\_storage | Essential | First Party | 1 year | PHP to unlock all videos from the PHP side |
 | mi\_deterrence | Essential | First Party | 1 year | Redirects to google.com if user was identified as underage by mandatory DOB modal |
 | overwriteCCVal | Essential | First Party | 1 day | Enables the site reloads to the current country code |
-| password\_reset\_hash | Essential | First Party | 10 minutes | om  |
+| password\_reset\_hash | Essential | First Party | 10 minutes | Is used for validation if the user proceeds with password reset |
 | platform | Essential | First Party | 7 days | Is used for website to load the correct template for the user’s device |
 | platform\_cookie\_reset | Essential | First Party | 60 days | Is used to reset the cookies on the platform |
 | platform\_forced | Essential | First Party | 7 days | Is used for website to load the correct template for the user’s device as selected by the user |
@@ -79,27 +77,18 @@ These are cookies necessary for the functioning of the Website and cannot be swi
 | preWallNotice | Essential | First Party | session | Used to show the Pre-Wall AV modal |
 | quality | Essential | First Party | session | Is used for determining video quality on TV |
 | redirect | Essential | First Party | 30 days | Is used for redirecting the user to home page |
-| RNLBSERVERIDPH | Essential | First Party | 1 hour | QA / internal cookie ONLY - DO NOT add to Cookie Notice |
 | rp  | Essential | First Party | 1 year | This required cookie is used for security purposes, including detecting suspicious activity and helping prevent unauthorized or malicious use of our services. |
 | settingsScrollTop | Essential | First Party | 1 day | This cookie is used to scroll the page to topIs used to scroll the page to top after a page refresh after a page refresh |
 | shouldShowModalCppVerificationWindow | Essential | First Party | 30 days | Is used only for Content partners that must sign a digital contract. |
 | showPremiumWelcomeFromPornhub | Essential | First Party | 10 minutes | Is used to display greeting message for the PH Premium Users |
 | signup:from | Essential | First Party | 1 day | Is used during signup process |
 | ss  | Essential | First Party | 1 year | Session id used for unauthenticated users. It’s used for counting views, authentication and counting users online |
-| stage\_sso\_token | Essential | First Party | session | Description coming soon. |
-| STCtestcookie | Essential | First Party | 30 days | test cookie |
-| STCtestcookie3 | Essential | First Party | 30 days | test cookie |
-| STCtestcookie4 | Essential | First Party | 30 days | test cookie |
 | T5J9ufiQa0 | Essential | First Party | 1 day | Storing Google Wallet Age Verification Status for users |
 | temp\_album\_id | Essential | First Party | 1 day | Is used for temporarily storing user's newly created id until user uploads photos to it |
-| TestCookieNecessaryP | Essential | First Party | 30 days | TestCookieNecessaryP |
-| testCookieTubescms | Essential | First Party | 30 days | testCookieTubescms |
 | title\_translation\_\* | Essential | First Party | 1 day | This cookie is used for suggesting translation title for videos |
 | trending\_search | Essential | First Party | 1 day | Is used for trending searches. |
 | views | Essential | First Party | session | Used to limit the rate of advertisements you see during your session. |
 | vk\_try | Essential | First Party | 7 days | Region-specific age verification (Russia) - DO NOT add to Cookie Notice. Save the users' age disclaimer selection for Russia users |
-| \_\_l | Essential | First Party | 1 year | Is used for helping security tracking and preventing fraud. |
-| \_\_s | Essential | First Party | 1 year | Is used for helping security tracking and preventing fraud. |
 
 You can set your browser to block these cookies, but that will cause some parts of the Website to not work.
 
@@ -119,7 +108,7 @@ These cookies are set to implement additional functionalities or to enhance feat
 | contestEntryRated | Functionality | First Party | session | Holds the last 10 contest entries the user rated |
 | cvhc | Functionality | Third Party | 30 days | Stores the model id during the custom video order flow. |
 | fg\_\* | Functionality | First Party | 30 days | It is used for roll out a new feature to users. |
-| flagPhotoModal | Functionality | First Party | 1 day | Triggers flag/reports modal on photo page after user logged-in |
+| flagPhotoModal | Functionality | First Party | 1 day | Triggers the flag/report modal on the photo page after the user logs in |
 | gifFlagged | Functionality | First Party | session | Stores the last 10 gifs flagged by the user |
 | hideHomepageCarousel | Functionality | First Party | session | Cookie which will store status of the homepage content blocks closed by user to avoid displaying them. |
 | hideShortiesHomepage | Functionality | First Party | session | This cookie is used to determine whether to show or hide the Shorties video carousel based on user preferences. |
@@ -131,8 +120,6 @@ These cookies are set to implement additional functionalities or to enhance feat
 | quickiesDDSeed | Functionality | First Party | 1 day | Used for surfacing content in Shorties |
 | referral | Functionality | First Party | 1 day | Stores a referral code |
 | skip\_thumb\_alert | Functionality | First Party | session | It is used to skip thumbnails |
-| STCtestcookie2 | Functionality | First Party | 30 days | test cookie |
-| TestCookieFunctionalityP | Functionality | First Party | 30 days | TestCookieFunctionalityP |
 | vcs | Functionality | First Party | 1 year | Video Category suggestion |
 | videoCategoryRated | Functionality | First Party | session | Remembers category rating |
 | videoPornstarRated | Functionality | First Party | session | Remembers pornstar rating |
@@ -173,12 +160,11 @@ If you choose to disable this type of cookies, you will still see advertisements
 | lvv | Targeting | First Party | 1 year | Log the video views to the recommendation system |
 | pp-sid | Targeting | First Party | 1 day | It is used to display popups to the user |
 | promoTooltip | Targeting | First Party | 1 day | It is used to display promos to the User |
-| recommendationBannerViewCount | Targeting | First Party | 1 year | Used to count video views. After 5 views, a prompt may appear to reset your recommendations. If you close the prompt, the counter resets to 0. |
+| recommendationBannerViewCount | Targeting | First Party | 1 year | Counts video views and may prompt a recommendation refresh after 5 views. Closing the prompt resets the counter |
 | related\_search | Targeting | First Party | 30 days | This cookie is used to track related search criteria for the User. |
 | sessid | Targeting | First Party | 1 year | This cookie send the session id to Traffic Junkie |
 | signupUpgradeViewkey | Targeting | First Party | 1 hour | Utilized to monitor the user's last video viewing page and present a join page including this video. |
 | signupViewkey | Targeting | First Party | 1 hour | Utilized to monitor the user's last video viewing page and present a join page including this video. |
-| TestCookieTargetingP | Targeting | First Party | 30 days | TestCookieTargetingP |
 | tj\_UUID | Targeting | First Party | 30 days | Are used to serve ads to the Users. |
 | tj\_UUID\_v2 | Targeting | First Party | 30 days | Are used to serve ads to the Users. |
 | trial-step1-modal-shown | Targeting | First Party | session | This cookie is used to track user’s interaction with a promo modal. |
@@ -213,13 +199,13 @@ These cookies allow us to recognize and count the number of users and to see how
 | last\_vote\_nominee\_id | Analytics | First Party | 1 minute | Stores the last nominee the user voted for during the PH awards |
 | musent | Analytics | First Party | 1 hour | Is used to track User Agent detection probe requests |
 | pwa | Analytics | First Party | session | Helps us analyze user interactions by distinguishing different access methods, allowing us to enhance the overall experience. |
-| TestCookieAnalyticsP | Analytics | First Party | 30 days | TestCookieAnalyticsP |
 | tj\_ref\_land | Analytics | First Party | 1 year | Cookie for storing the ref and landing page for each user session |
 | \_ga | Analytics | First Party | 2 years | Is set by Google Analytics and is used to distinguish unique users by assigning a randomly generated number as a client identifier. |
 | \_gat | Analytics | First Party | 1 day | Is used to throttle the request rate - limiting the collection of data on high traffic sites. |
 | \_ga\_\* | Analytics | First Party | 14 months | Is a specialized type of tracking software tool created by Google Analytics. It’s designed to help website owners measure and analyze how users interact with their site content |
 | \_gid | Analytics | First Party | 1 day | Is set by Google Analytics and is used to distinguish unique users by assigning a randomly generated number as a client identifier. |
 | \_hjSessionUser\_1180136 | Analytics | First Party | 1 year | Set when a user first lands on a page. Ensures data from subsequent visits to the same site are attributed to the same user ID. |
+| \_\_s | Analytics | First Party | 1 year | Session Random Identifier for Product Analytics and Unique KPI Generation |
 
 ### Third Party Cookies 
 
@@ -266,7 +252,6 @@ To view an overview of your Google Analytics cookie please go here: 
 | notLoggedIn | Essential | First Party | session | Is used to initialize report modal for non-logged in users |
 | playlist\_shuffle\_' + playlistId | Essential | First Party | forever | Is used to store randomized playlist video order when user uses Shuffle function in the playlist carouse |
 | premiumPromoBanner'+promobannerId | Essential | First Party | session | Description coming soon. |
-| promoBannerPersistant | Essential | First Party | session | Description coming soon. |
 | puTargetURL | Essential | First Party | limited | Is used on Modbile Devices to keep previous URL when popunder is opened. |
 | savedData | Essential | First Party | session | Is used to save/restore data and position of the profile page when user navigates using back/forward browser buttons |
 | streamer\_id (unique key per streamer) | Essential | First Party | limited | Is used to cache information about streaming to display stream stats in the header |
@@ -275,6 +260,7 @@ To view an overview of your Google Analytics cookie please go here: 
 | covidPageViewCount | Non-essential | First Party | limited | Description coming soon. |
 | ISP\_INFO\_SEND | Non-essential | First Party | session | Is used to send ISP information to Google Analytics just once per session, not with every request |
 | playlistRated | Non-essential | First Party | forever | Is used to saving data about already rated playlist to give visual responce to the user |
+| promoBannerPersistant | Non-essential | First Party | session | Description coming soon. |
 | search | Non-essential | First Party | forever | Is used to save previous search term/terms to let user select own previous searches |
 | searches | Non-essential | First Party | forever | Is used to save previous search term/terms to let user select own previous searches |
 
