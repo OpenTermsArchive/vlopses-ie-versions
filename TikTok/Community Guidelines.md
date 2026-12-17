@@ -220,7 +220,7 @@ If you ever come across suspected CSAM, [report](https://support.tiktok.com/en/s
 If you or someone you know has experienced abuse:
 
 *   **Call emergency services right away if someone is in immediate danger**
-*   **Reach out to a [helpline or local support service](https://www.tiktok.com/safety/en/community-support/sexual-assault?lang=en)**
+*   **Reach out to a [helpline or local support service](https://www.tiktok.com/safety/en/community-support/sexual-assault-resources?lang=en)**
 *   **If you think your intimate privacy has been violated on TikTok, report it to us [here](https://www.tiktok.com/legal/report/privacy?lang=en)**
 
 We are committed to providing a space that embraces gender equity, supports healthy relationships, and respects intimate privacy. **We don't allow content that shows or promotes the sexual abuse or exploitation of adults.** This includes:
@@ -232,7 +232,7 @@ We are committed to providing a space that embraces gender equity, supports heal
 If you or someone you know has experienced abuse:
 
 *   **Call emergency services if someone is in immediate danger**
-*   **Reach out to a [helpline or local support service](https://www.tiktok.com/safety/en/community-support/sexual-assault?lang=en)**
+*   **Reach out to a [helpline or local support service](https://www.tiktok.com/safety/en/community-support/sexual-assault-resources?lang=en)**
 *   **If you think your intimate privacy has been violated on TikTok, report it to us [here](https://www.tiktok.com/legal/report/privacy?lang=en)**
 
 We respect human dignity and are committed to protecting people from exploitation. That’s why **we don’t allow content that promotes or facilitates human trafficking or smuggling.**
