@@ -318,6 +318,8 @@ The following terms apply to the Navigation Connect API.
 
 13.3 _Caching._ Customer may temporarily cache latitude (lat) and longitude (lng) values from the Navigation SDK for up to 30 consecutive calendar days, after which Customer must delete the cached latitude and longitude values.
 
+13.4 _Navigation SDK Agentic Capabilities._ The Section of these Service Specific Terms applying to Maps Experience Agent Tools (“Maps Experience Agent SSTs”) applies to the use of Navigation SDK Agentic Capabilities, except for the prohibitions on: (a) modifying or interspersing content with the Grounded Output and (b) extracting or otherwise separating Google Maps Content from the Grounded Output. For the purposes of this Section, references in the Maps Experience Agent SSTs to “Maps Experience Agent Tools” mean “Navigation SDK Agentic Capabilities”.
+
 14\. Places Aggregate API
 -------------------------
 
