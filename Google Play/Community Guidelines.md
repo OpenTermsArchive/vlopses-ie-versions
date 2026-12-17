@@ -469,7 +469,7 @@ For the purposes of this policy, we consider financial products and services to 
 
 If your app contains or promotes financial products and services, you must comply with regional and local regulations for any region or country that your app targets—for example, include specific disclosures required by local law.
 
-Any app that contains any financial features must complete the Financial features declaration form within [Play Console](https://play.google.com/console/app/app-content/financial-features).
+Any app that contains any financial features must complete the Financial features declaration form within [Play Console](https://play.google.com/console/developers/app/app-content/finance).
 
 Binary options
 --------------
@@ -551,7 +551,7 @@ We must be able to establish a connection between your developer account and any
 
 #### Country-specific requirements
 
-Personal loan apps targeting the listed countries must comply with additional requirements and provide supplementary documentation as part of the Financial features declaration within [Play Console](https://play.google.com/console/app/app-content/finance-declaration). Apps that provide EWA loans are subject to these requirements to the extent applicable in the relevant jurisdictions. You must, upon Google Play's request, provide additional information or documents relating to your compliance with the applicable regulatory and licensing requirements.
+Personal loan apps targeting the listed countries must comply with additional requirements and provide supplementary documentation as part of the Financial features declaration within [Play Console](https://play.google.com/console/developers/app/app-content/finance). Apps that provide EWA loans are subject to these requirements to the extent applicable in the relevant jurisdictions. You must, upon Google Play's request, provide additional information or documents relating to your compliance with the applicable regulatory and licensing requirements.
 
 1.  **United States**
     1.  In the United States, we do not allow apps for personal loans where the Annual Percentage Rate (APR) is 36% or higher. Apps for personal loans in the United States must display their maximum APR, calculated consistently with the [Truth in Lending Act (TILA)](https://www.ecfr.gov/cgi-bin/text-idx?c=ecfr&tpl=/ecfrbrowse/Title12/12cfr1026_main_02.tpl).
