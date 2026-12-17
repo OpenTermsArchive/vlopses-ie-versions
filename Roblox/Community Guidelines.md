@@ -259,7 +259,9 @@ If paid item trading is available in a game, creators must use the IsPaidItemTra
 
 _Types of Paid Random Items_
 
-Paid random items are purchases made directly with Robux (or indirectly via in-game currencies acquired with Robux) that give the buyer a random outcome with odds defined by the developer. Examples of these include purchases of:
+Paid random items are purchases made directly with Robux (or indirectly via in-game currencies acquired with Robux) that give the buyer a random outcome with odds defined by the developer. 
+
+Examples of these include purchases of:
 
 *   Capsule Type Items that result in one of multiple random outcomes
 *   Enhancement Type Items that apply a random effect to an existing item
