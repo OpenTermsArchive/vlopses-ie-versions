@@ -515,7 +515,7 @@ About reports for infringement for someone else's IP on Facebook
 
 How do I contact Meta's Digital Millennium Copyright Act (DMCA) designated agent?
 
-What information you need to include in a copyright report to Meta
+What to include in a copyright report to Meta
 
 Facebook removed content as a result of my copyright report. What information is sent to the person who posted that content?
 
@@ -775,24 +775,24 @@ Please bear in mind that if you submit a report to our designated agent by any m
 
 - - -
 
-What information you need to include in a copyright report to Meta
-==================================================================
+What to include in a copyright report to Meta
+=============================================
 
-The fastest and easiest way to submit a claim of copyright infringement on Facebook to us is to [report it](https://www.facebook.com/help/325058084212425?helpref=faq_content). Whether you submit your report through our online form or another method, Facebook needs the following information to be able to process your report:
+The fastest way to submit a claim of copyright infringement on Facebook is to [report it](https://www.facebook.com/help/325058084212425?helpref=faq_content). Whether you submit your report through the online form or another method, Facebook needs the following information to process your report:
 
 *   Your complete contact information (full name, postal address and phone number)\*.
 *   A description of the copyrighted work that you claim has been infringed.
-*   A description of the content on our site that you claim infringes your copyright.
-*   Information reasonably sufficient to permit us to locate the material on our site. The easiest way to do this is by providing web addresses (URLs) that lead directly to the allegedly infringing content.
+*   A description of the content on Facebook that you claim infringes your copyright.
+*   Information sufficient to let Facebook locate the material. You can do this by providing web addresses (URLs) that lead directly to the content that you believe infringes your copyright.
 *   A declaration that:
     
-    1.  you have a belief, based on good faith, that use of the copyrighted content described above, in the manner you have complained of, is not authorised by the copyright owner, its agent or the law;
-    2.  The information in your notice is accurate;
+    1.  You have a good faith belief that use of the copyrighted content described above, in the manner that you have complained of, is not authorised by the copyright owner, their agent or the law.
+    2.  The information in your notice is accurate.
     3.  under penalty of perjury, you are the owner or authorised to act on behalf of the owner of an exclusive copyright that has been allegedly infringed.
     
 *   Your electronic signature or physical signature.
 
-\*Please note that we regularly provide your name, contact information and the contents of your report to the person who posted the content you are reporting. If you are an authorised representative submitting a report, we provide the name of the organisation or client that owns the right in question. For this reason, you may wish to provide a professional or business email address.
+**Note:** Facebook regularly shares your name, contact information and the contents of your report with the person who posted the content that you are reporting. If you are an authorised representative submitting a report, Facebook provides the name of the organisation or client that owns the right in question. For this reason, you may want to provide a professional or business email address.
 
 - - -
 
