@@ -16,7 +16,7 @@ For example:
 
 D\*\*\*he
 
-I have ordered my precious baby girl close to 20 outfits and shoes, colurs, hats and I can honestly say so far I am 100% satisfied with everything!!!!! I am so glad I found this app!! everything is cheap priced but great products and not cheap made!!! I was so excited to get her things!!! and I love my things I've purchased for me also!!!!
+I have ordered my precious baby girl close to 20 outfits and shoes, colors, hats and I can honestly say so far I am 100% satisfied with everything!!!!! I am so glad I found this app!! everything is cheap priced but great products and not cheap made!!! I was so excited to get her things!!! and I love my things I've purchased for me also!!!!
 
 How we keep reviews trustworthy and useful?
 
