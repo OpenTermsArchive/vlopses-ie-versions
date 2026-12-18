@@ -671,7 +671,7 @@ The absence of a product or service name or logo from this list does not constit
 | HomeKit® | hardware and software technology |
 | HomePod® | speaker |
 | HomePod mini® | speaker |
-| HomeView™ | smart display |
+| HomeView® | smart display |
 | HyperCard® | application program |
 | HyperTalk™ | application program |
 | iBeacon® | location and proximity detection technology |
@@ -1100,6 +1100,6 @@ QUESTIONS
 
 If you have any questions or comments regarding the list, please contact the [Trademark team](https://www.apple.com/legal/contact/#apple-trademark).
 
-This list includes updates as of November 20, 2026.
+This list includes updates as of December 17, 2026.
 
 \*This is a non-exhaustive list of Apple trademarks and service marks in the United States.
