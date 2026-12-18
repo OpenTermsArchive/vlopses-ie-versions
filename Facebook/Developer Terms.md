@@ -722,7 +722,7 @@ By using Platform, you must comply with these Developer Policies below and all o
     
 7.  Don't participate in any program that promotes or facilitates the purchase, sale, or exchange of “Likes”, “Shares”, “Followers”, “Comments”, “Accounts”, “Pages”, “Profiles”, “Groups”, or any of our products, features, or functionalities.
     
-8.  Apps that use Meta Payments are prohibited from facilitating or promoting online gambling, online real money games of skill, or online lotteries. Apps that do not use Meta Payments may facilitate or promote such activities only (a) with Meta's prior documented approval, which may be granted at Meta's sole discretion, and (b) if you and your App comply with the RMG Apps Addendum.
+8.  Apps that use Meta Payments are prohibited from facilitating or promoting online gambling, online real money games of skill, or online lotteries. Apps that do not use Meta Payments may facilitate or promote such activities only (a) with Meta's prior documented approval, which may be granted at Meta's sole discretion, and (b) if you and your App comply with the [RMG Apps Addendum](https://developers.facebook.com/devpolicy/rmg_apps_addendum/).
     
 
 3\. Things you should know
