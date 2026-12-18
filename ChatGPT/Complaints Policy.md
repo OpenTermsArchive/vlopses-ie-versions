@@ -263,9 +263,9 @@ Web (chat.openai.com)
 
 1.  Click on a GPT from the GPT Store, or from an external link.
     
-2.  Click the GPT’s name at the top left of your screen
+2.  Click the GPT’s name at the top left of your screen.
     
-3.  Click ‘Report GPT’ and follow the prompts
+3.  Click ‘Report GPT’ and follow the prompts.
     
 
 Ads content
