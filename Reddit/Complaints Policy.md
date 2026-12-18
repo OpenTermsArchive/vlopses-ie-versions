@@ -45,6 +45,41 @@ As of July 2026, Reddit (reddit.com and Reddit’s apps) has no more than 57.2 m
 As a provider of intermediary services and in accordance with Article 15’s transparency reporting requirements, we publish annual transparency reports regarding our content moderation efforts in the EU that are regulated by the DSA. Reddit’s annual DSA transparency reports are available in our [Transparency Center](https://www.redditinc.com/transparency).  
  
 
+Reddit and the Digital Services Act: What VLOP designation means
+----------------------------------------------------------------
+
+The European Commission designated Reddit as a Very Large Online Platform (VLOP) under the DSA. As of January 1, 2027, this  designation brings additional requirements on top of our existing DSA obligations. 
+
+We take these obligations seriously and have been working to make changes that support transparency, user choice, and safety on Reddit.  
+ 
+
+### What's changed? 
+
+More transparency about ads: our ads library lets you search for ads that are currently running in the EU or were shown there in the past year. You can search the library through its website or API. It includes information about each ad’s content, advertiser, funding, targeting, dates shown, and impressions.
+
+More choice in your feed: [the _Following_ feed](https://support.reddithelp.com/hc/articles/360043043552-What-s-the-difference-between-r-all-r-popular-news-and-my-home-feed?utm_source=chatgpt.com) shows posts from communities you’ve joined and users you follow. You can switch between feeds whenever you like, and the feed you last visited will be selected when you return to Reddit. Depending on your device, you can also choose how to sort your _Following_ feed. 
+
+Additional protections for minors: Reddit users under 18 in the EU receive a non-personalized feed by default, and notifications are turned off during overnight quiet hours.
+
+A clearer User Agreement: we’ve published an easy-to-read summary of our User Agreement, translated into the official EU languages.
+
+Expanded access for researchers: researchers approved by EU member states can access non-public data to study systemic risks in the EU. We’ve also published a [data catalogue](https://support.reddithelp.com/hc/articles/56342371756308-DSA-Researcher-Data-Access) describing the data available.  
+ 
+
+### Ads library 
+
+The DSA requires platforms that are designated as Very Large Online Platforms to provide a publicly-accessible Ads Library. 
+
+Users may access our [Ads Library](https://ads.reddit.com/ads-library) online, or integrate with the [Reddit Ads Library API](http://ads.reddit.com/ads-library/api). Additional information about the Ads Library can be found in [our FAQ page](https://ads.reddit.com/ads-library/faq).   
+ 
+
+### Our ongoing work
+
+We performed a risk assessment considering many different aspects of our service and our existing mitigations. We’ll continue to assess possible impacts to systemic risks in the EU annually and on a rolling basis as we evolve our service.
+
+We’re also engaging an independent third-party auditor to review our DSA compliance, and we plan to publish a report of the audit results later in 2027. Our internal Independent Compliance Function is staffed and responsible for regularly reviewing and overseeing our DSA compliance work.  
+ 
+
 Other Information
 -----------------
 
