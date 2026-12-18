@@ -71,8 +71,8 @@ This WhatsApp Business Messaging Policy defines what is and isn’t allowed when
 
 This policy, along with the policies and guidelines referenced above, govern your use of the WhatsApp for Business services including those listed below:
 
-*   [**The WhatsApp Business App**](https://whatsappbusiness.com/products/business-app)
-*   [**The WhatsApp Business Platform**](https://whatsappbusiness.com/products/business-platform)
+*   [**The WhatsApp Business App**](https://whatsappbusiness.com/products/business-app/)
+*   [**The WhatsApp Business Platform**](https://whatsappbusiness.com/products/business-platform/)
 *   Other WhatsApp for Business offerings or features that we may provide to you in the future.
 
 ### 1\. Create a Quality Experience
@@ -143,7 +143,7 @@ We allow the use of the WhatsApp Business Platform_,_ for messaging about the R
 
 Additional Requirements for messaging about Regulated Verticals on the WhatsApp Business Platform:
 
-*   You are prohibited from messaging about any Regulated Verticals on the [**WhatsApp Business App**](https://whatsappbusiness.com/products/business-app).
+*   You are prohibited from messaging about any Regulated Verticals on the [**WhatsApp Business App**](https://whatsappbusiness.com/products/business-app/).
 *   You are prohibited from providing any commerce experiences to buy or sell goods or services that are Regulated Verticals (see [**Policy for WhatsApp Commerce Features**](#policy-for-whatsapp-commerce-features-including-offering-goods-or-services-for-sale) below).
 *   You must ensure – through technical and organizational measures – that messages are gated per legal age, geographic requirements, and comply with all applicable local laws, required or established industry codes, guidelines, licenses, age, privacy and safety regulatory requirements.
 *   You must comply with all applicable laws, including but not limited to local laws and industry codes.
