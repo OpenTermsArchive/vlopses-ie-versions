@@ -2104,12 +2104,14 @@ AliExpress "Abuse Report" Rules
 
 Release date: August 25, 2023
 
-Revision date: October 17, 2024
+Revision date: December 18, 2026
 
   
 
-1、Scope of Application
-----------------------
+  
+
+**1\. Scope of Application**
+----------------------------
 
 AliExpress encourages global users to use the reporting function to report illegal behavior. In order to maintain a healthy and orderly marketplace and to uphold the quality of reports, rules have been established to prevent the abuse of the reporting function.
 
@@ -2139,77 +2141,96 @@ When users use the reporting function, the reported behavior includes:
 
 The platform has the right to clarify illegal behavior and add new reportable scenarios, and notify through the platform rules center, in-site messages, etc. before execution. Please pay attention.
 
-2、Definition and Presentation
------------------------------
+2\. Unsubstantiated Reports and Abuse of Reporting
+--------------------------------------------------
 
-### (1) The submitted content is illegal
+### （1）Unsubstantiated Reports
 
-Illegal content refers to information that endangers national and social security according to the laws and regulations of various countries and other illegal speech and illegal content stipulated in the laws and regulations of various countries, including but not limited to:
+The following reports may be deemed unsubstantiated:
 
-1) Oppose the basic principles established by the laws of various countries;
+**1)** **The submitted content has no obvious basis, including but not limited to the following scenarios:**
 
-2) Endanger the unity, sovereignty and territorial integrity of all countries;
+①Incorrect or unrelated links to other products;
 
-3) Leaking state secrets, endangering national security, or damaging national honor and interests;
+② Failure to clearly and accurately express the reasons for the report or the reported reasons clearly do not match the actual situation;
 
-4) Incite ethnic hatred and discrimination, undermine ethnic unity, or infringe on ethnic customs and habits;
+③ Failure to provide valid evidence to support the reported facts;
 
-5) Undermining national religious policies and promoting cults and superstitions;
+④Repeatedly submitting duplicate reports for the same reported content.
 
-6) Spread rumors, disrupt social order, and undermine social stability;
-
-7) Promote gambling, violence, murder, terror, drug abuse, pyramid schemes, self-abuse, or instigate crime;
-
-8) Inciting illegal assembly, association, procession, demonstration, or gathering of people to disrupt social order;
-
-9) Obscene and pornographic information, including but not limited to:
-
-**·** Specific depictions of sexual acts or explicit promotion of pornographic and obscene information;
-
-**·** Exposed pictures and videos, audios and texts with pornographic connotations, hints, provocations and arousing similar feelings in others;
-
-**·** Vulgar information, such as: using only a small covering to cover the hidden parts of the human body, wearing revealing clothing, topless, naked children, breastfeeding performances, etc., except for descriptions, instructions and comments related to product functions.
-
-### (2) The submitted content has no obvious basis, including but not limited to the following scenarios:
-
-1) Incorrect or unrelated links to other products;
-
-2) Failure to clearly and accurately express the reasons for the report or the reported reasons clearly do not match the actual situation;
-
-3) Failure to provide valid evidence to support the reported facts;
-
-4) Repeatedly submitting duplicate reports for the same reported content.
-
-### (3) The submitted content does not comply with platform rules.
+**2）****The submitted content does not comply with platform rules****.**
 
 When your report content is rejected, please prioritize reviewing the rule requirements under the corresponding report category. You can also check the rule details on the report submission page:
 
-1) Intellectual property complaints (limited to rights holders) and intellectual property infringement reports (excluding rights holders): [Update of Enforcement Actions for Intellectual Property Rights (IPR)](https://rule.aliexpress.com/rule-channels/37978936/127561565);
+① Intellectual property complaints (limited to rights holders) and intellectual property infringement reports (excluding rights holders): [Update of Enforcement Actions for Intellectual Property Rights (IPR)](https://rule.aliexpress.com/rule-channels/37978936/127561565);
 
-2) Prohibited or restricted sales: [AliExpress Index of Prohibited and Controlled Items](https://rule.aliexpress.com/rule-channels/37978936/127561551);
+②Prohibited or restricted sales: [AliExpress Index of Prohibited and Controlled Items](https://rule.aliexpress.com/rule-channels/37978936/127561551);
 
-3) Reporting malicious buyers: [AliExpress "Unfair Competition" Rules](https://rule.aliexpress.com/rule-channels/37978936/137340205).
+A single or occasional submission of the aforementioned unsubstantiated reports will, by default, only be subject to routine rejection. It does not constitute "Abuse of Reporting" nor will it trigger a prior warning or any restrictive measures. Only when a submitter frequently submits obviously groundless reports within a 14-day statistical period, and the absolute number and relative proportion of such unsubstantiated reports against the total number of submissions reach the Platform's abuse monitoring threshold, will the behavior be deemed as "Abuse of Reporting" and trigger a prior warning.
 
-3、Violation and Penalties
--------------------------
+### （2）Assessment Principles for Abuse of Reporting
 
-The platform will take measures to warn and restrict the use of the reporting function for users who engage in abusive reporting behavior. The platform has the right to independently determine the severity of the violation based on the frequency of users' reports and impose the following penalties.
+Based on available information, the Platform will comprehensively assess the following factors in a timely, diligent, and objective manner to determine whether the submitter has abused the reporting function, whether to suspend the processing of their reports (i.e., restrict the use of the reporting function), and the specific duration of suspension (3 days, 7 days, or 14 days):
 
-For general violations where the number of abuse reports exceeds that of most platform users within a certain period, the platform will issue a warning to the user. For serious violations where users use scripts and other tools to submit reporting information in batches or submit reports far more than the average user within a certain period, the platform will take measures such as freezing the user's reporting function for 3 days or freezing the user's account. After the penalty period expires, the user's reporting function will be restored.
+1) Absolute quantity and frequency: The absolute number of obviously groundless reports submitted within a 14-day statistical period;  
+2) Relative proportion: Within the same 14-day period, the relative proportion of obviously groundless reports against the total number of reports submitted by the submitter;  
+3) Severity of the abusive behavior: Including the nature of the false reports, as well as the actual or potential negative consequences caused to the Platform's review resources or the reported party;  
+4) Subjective intent: To the extent identifiable based on existing evidence, the subjective malice demonstrated by the submitter (e.g., deliberately exploiting the reporting mechanism to attack competitors, engaging in extortion, or using automated script tools for mass attacks).
+
+3\. Violation Classifications and Penalties
+-------------------------------------------
+
+### （1）Tracking Period and Prior Warning
+
+The Platform will continuously track the reporting behaviors of the submitter over the recent 14 days (the period during which restrictive measures are enforced is excluded from the statistical period). When the submitter's obviously groundless reports within a 14-day period reach the monitoring threshold set by the Platform, the Platform will first send a prior warning to the submitter, explicitly informing them of the relevant misconduct and the risk of having their reporting function suspended if the abuse continues.
+
+_(Note: A prior warning itself serves as an early alert and does not restrict your reporting function.)_
+
+### （2） Penalties
+
+If the submitter continues to abuse the reporting function within the 14-day tracking period after receiving a prior warning, the Platform will impose a penalty of temporarily suspending their reporting function. By default, the case will first be handled as a "General Violation" (suspension for 3 days). The specific penalty escalation ladder is as follows:
+
+|     |     |     |
+| --- | --- | --- |
+| **Penalty Level** | **Violation Behavior** | **Penalty Action** |
+| General Violation | Continuing abusive reporting behavior within 14 days after receiving a prior warning | Suspension of the reporting function for 3 days |
+| Severe Violation | Continuing abusive reporting behavior within 14 days after the end of the General Violation penalty | Suspension of the reporting function for 7 days |
+| Extremely Severe Violation | Continuing abusive reporting behavior within 14 days after the end of the Severe Violation penalty | Suspension of the reporting function for 14 days |
+
+After the violation restriction period expires, the Platform will continue to track the submitter for 14 days. If no further abusive reporting behavior is captured within these consecutive 14 days, the historical violation record will be cleared. If abusive behavior reaching the threshold is captured again thereafter, the process will restart from the issuance of a prior warning.
+
+If, after you receive a prior warning, the Platform finds through case-by-case assessment that your behavior is relatively severe or demonstrates obvious subjective malice, the Platform reserves the right to directly escalate the handling level based on specific circumstances (i.e., directly proceeding to "Severe Violation" or "Extremely Severe Violation" after the warning, applying a 7-day or up to 14-day suspension). Specific circumstances that may trigger escalated handling include, but are not limited to:
+
+1）A high or extremely high relative proportion of obviously groundless reports or appeals, or repeatedly initiating unreasonable and harassing complaints against the same lawful entity, causing significant interference with the Platform's review order or others' normal business operations;
+
+2）Obvious subjective malice or egregious nature, such as suspected use of automated scripts or tools for mass submissions, deliberate fabrication of false materials to maliciously attack competitors, or inclusion of seriously illegal, harassing, or threatening information in the submitted content, resulting in severe consequences.
+
+4\. Appeals and Remedies
+------------------------
+
+The penalty for Abuse of Reporting is based on your cumulative unsubstantiated reports within the statistical period. If you disagree with the Platform's decision to suspend your reporting function, you must file appeals separately against the individual unsubstantiated reports that led to this penalty. If an appeal for an individual report is successful, that record will no longer be counted towards the abuse statistics, thereby reducing your violation quantity and proportion.
+
+Users may submit an appeal within 180 days via the appeal link provided in the notice of the unsubstantiated report. The Platform will handle such appeals free of charge within a reasonable period.
+
+In addition, you may also seek further assistance through an Out-of-court dispute resolution body.
 
 AliExpress
 
-[1、Scope of Application](#udnu9)
+[1\. Scope of Application](#gOnBW)
 
-[2、Definition and Presentation](#QjJJ0)
+[2\. Unsubstantiated Reports and Abuse of Reporting](#ZHmKs)
 
-[(1) The submitted content is illegal](#nhe6r)
+[（1）Unsubstantiated Reports](#I3iIS)
 
-[(2) The submitted content has no obvious basis, including but not limited to the following scenarios:](#vGYUJ)
+[（2）Assessment Principles for Abuse of Reporting](#pDPg9)
 
-[(3) The submitted content does not comply with platform rules.](#lK1Zr)
+[3\. Violation Classifications and Penalties](#Y6HL1)
 
-[3、Violation and Penalties](#hMGIK)
+[（1）Tracking Period and Prior Warning](#rnoNS)
+
+[（2） Penalties](#gdWxX)
+
+[4\. Appeals and Remedies](#JMfKg)
 
 - - -
 
