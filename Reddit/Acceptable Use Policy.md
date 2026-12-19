@@ -302,7 +302,7 @@ What are some things that may violate this policy?
 
 Note: The [Moderator Code of Conduct](https://www.redditinc.com/policies/moderator-code-of-conduct) also prohibits moderators from encouraging or allowing organized community interference. (_See Rule 3: Respect Your Neighbors_).
 
-**Some examples that DO NOT violate this policy**
+Some examples that DO NOT violate this policy
 
 *   Visiting a community you're not a member of to ask for advice or a recommendation.
 *   Downvoting a piece of content that is off topic in a community you are part of.
@@ -341,7 +341,7 @@ What are some things that may violate this policy?
 
 Note: Information being available somewhere else does not automatically make it okay to post on Reddit if doing so could create a safety risk for someone. Limited exceptions may apply to public figures, such as sharing links to official, public-facing professional contact channels for a public official or company CEO. These exceptions do not permit sharing private information about them or their families, such as their minor children’s locations, private medical details, real-time location, or private contact information. Even when discussing public figures, do not invite or encourage harassment, harass anyone, or cheer on or upvote obvious vigilantism.
 
-**Some examples of policy violations**
+Some examples of policy violations
 
 *   Posting a photo of someone else’s passport with personal details visible.
 *   Posting “u/example is my coworker, Jane Smith” without a clear indication of consent from the identified redditor.
@@ -351,7 +351,7 @@ Note: Information being available somewhere else does not automatically make it 
 *   Asking for screenshots of someone’s social media posts after they made their account private.
 *   Posting “this is where she lives” with a link to a page showing someone’s home address.
 
-**Some examples that do NOT violate this policy**
+Some examples that do NOT violate this policy
 
 *   Sharing your own public-facing business contact or personal website.
 *   Broadly discussing someone’s whereabouts (e.g., city, state) without identifying where they could currently be found.
@@ -452,7 +452,7 @@ What are some things that may violate this policy?
 
 Note: We enforce this policy against a range of harmful content and behaviors. Some of our prohibitions go above and beyond legally-defined requirements. However, in some cases, we do rely on contextual information or signals from the community to determine the inappropriate nature of the content or behaviors. We also recognize that child sexual exploitation and related topics may be discussed in the context of preventative education, news stories, or societal concern, and we may allow this discourse to happen as long as it does not violate the letter or spirit of the prohibitions listed above.
 
-**Some examples of policy violations**
+Some examples of policy violations
 
 *   An animation depicting a child in a sexual act.
 *   A comment rating the attractiveness or sexual maturity of a child in a school photo or dance video.
@@ -463,7 +463,7 @@ Note: We enforce this policy against a range of harmful content and behaviors. S
 *   “Grooming” of a minor by an adult, such as through chat messages that may include a combination of flattery, requests for personal information, or to meet in person.
 *   A profile or username advertising access to “young” content, or a megathread of links described as under-18 material.
 
-**Some examples that do NOT violate this policy**
+Some examples that do NOT violate this policy
 
 *   News reporting, court records, or documentary discussion of a child exploitation case, shared without exploitative imagery or sexualizing commentary.
 *   A survivor describing their own experience, or an adult recounting something that happened to them when they were underage.
@@ -506,7 +506,7 @@ Note**:** This Rule does not prohibit conversations about maltreatment in which 
 
 Similarly, if the content is clearly newsworthy or the context of its posting is deemed relevant to the public interest (e.g., a teacher denouncing abuse practices normalized at their school), we may consider that context when evaluating whether the content violates this Rule. However, as a rule of thumb, if the content depicts the abuse of a child without any context – or the context is malicious or insufficient – we will apply a zero tolerance approach. We ask that you bear that in mind when posting.
 
-Some examples of policy violations
+**Some examples of policy violations**
 
 *   A video of a teacher beating a child in class posted without context or posted in a way that justifies the maltreatment.
 *   A video of a coach making a child exercise past the point of collapse as punishment.
@@ -516,7 +516,7 @@ Some examples of policy violations
 *   Encouraging a child to consume alcohol, nicotine, or other drugs, or urging them to attempt a dangerous challenge.
 *   A community that collects videos of children being disciplined violently, even if for the purpose of condemnation.
 
-Some examples that do NOT violate this policy
+**Some examples that do NOT violate this policy**
 
 *   A survivor describing what happened to them in childhood, or asking for support and advice.
 *   A minor who is currently being harmed asking how to get help, or a witness asking how to report what they have seen.
