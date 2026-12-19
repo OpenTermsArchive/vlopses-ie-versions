@@ -21,6 +21,7 @@ Brands Select a brand Google
 *   Gemini Intelligence
 *   Google
 *   Google Assistant
+*   Googlebook
 *   Google Cast
 *   Google Health
 *   Google Home
