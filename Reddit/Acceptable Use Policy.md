@@ -393,7 +393,7 @@ What are some things that may violate this policy?
 
 Note: Context matters. This policy is not intended to prohibit consensual adult sexual expression, media distributed commercially with the consent of those depicted, artistic depictions (e.g., cartoons, anime, etc.), or AI-generated sexual media that depicts fictional people or characters – although keep in mind our rules regarding respecting the [intellectual property of others](https://support.reddithelp.com/hc/sections/360008810152-Intellectual-Property-issues). 
 
-**Some examples of policy violations**
+Some examples of policy violations
 
 *   Posting or resharing an intimate image that a romantic partner shared privately.
 *   Sharing intimate imagery of someone who appears to be sedated or unconscious.
@@ -404,7 +404,7 @@ Note: Context matters. This policy is not intended to prohibit consensual adult 
 *   Threatening to expose someone’s intimate media unless they send you money.
 *   Sharing nude shots of a famous model taken with their consent if they’ve confirmed they no longer want the content to be shared publicly.
 
-**Some examples that do NOT violate this policy**
+Some examples that do NOT violate this policy
 
 *   An adult content creator posting their own consensual content in a community that allows it.
 *   Asking a creator for their official subscription page or profile when they’ve invited those requests, in a community that allows it.
@@ -506,7 +506,7 @@ Note**:** This Rule does not prohibit conversations about maltreatment in which 
 
 Similarly, if the content is clearly newsworthy or the context of its posting is deemed relevant to the public interest (e.g., a teacher denouncing abuse practices normalized at their school), we may consider that context when evaluating whether the content violates this Rule. However, as a rule of thumb, if the content depicts the abuse of a child without any context – or the context is malicious or insufficient – we will apply a zero tolerance approach. We ask that you bear that in mind when posting.
 
-**Some examples of policy violations**
+Some examples of policy violations
 
 *   A video of a teacher beating a child in class posted without context or posted in a way that justifies the maltreatment.
 *   A video of a coach making a child exercise past the point of collapse as punishment.
@@ -516,7 +516,7 @@ Similarly, if the content is clearly newsworthy or the context of its posting is
 *   Encouraging a child to consume alcohol, nicotine, or other drugs, or urging them to attempt a dangerous challenge.
 *   A community that collects videos of children being disciplined violently, even if for the purpose of condemnation.
 
-**Some examples that do NOT violate this policy**
+Some examples that do NOT violate this policy
 
 *   A survivor describing what happened to them in childhood, or asking for support and advice.
 *   A minor who is currently being harmed asking how to get help, or a witness asking how to report what they have seen.
@@ -599,7 +599,7 @@ What are some of the criteria taken into consideration when determining violatio
 
 *   Elements of a user profile or community such as name, description, profile picture, and activity may all be indicators of impersonation.
 
-**Some examples of policy violations**
+Some examples of policy violations
 
 *   Using the name of a business and offering deals to users on its behalf without authorization.
 *   Creating an account with a username almost identical to another account's username to confuse others about which account they are interacting with. 
@@ -608,7 +608,7 @@ What are some of the criteria taken into consideration when determining violatio
 *   Using an account that poses as an official government agency and engages users on public matters.
 *   Misrepresenting yourself as a Reddit admin with an account that uses the Reddit name and branding.
 
-**Some examples that DO NOT violate this policy**
+Some examples that DO NOT violate this policy
 
 *   Using a company's name for the purpose of discussing its products, services, or business practices.
 *   Using the name of a celebrity for a fan account that doesn't assume that identity in interactions with others.
