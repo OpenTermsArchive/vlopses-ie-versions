@@ -79,7 +79,7 @@ It is not allowed to single out an individual or group for harassment. This poli
 
 Note: Public figures may be subject to robust criticism and scrutiny related to their public role or persona, but this does not permit harassment campaigns that directly target their family, compromise their personal safety, or incite serious harm upon them.
 
-**Some examples of policy violations**
+Some examples of policy violations
 
 *   A comment wishing, directly or indirectly, that someone gets cancer and dies.
 *   Directing others to pile negative comments onto someone else's post.
@@ -89,7 +89,7 @@ Note: Public figures may be subject to robust criticism and scrutiny related to 
 *   Creating an account with an abusive username that targets another individual (e.g., u/IHateUserName) and using it to reply to their comments.
 *   Flooding a user's inbox with dozens of messages containing only a greeting or emoji to overwhelm them.
 
-**Some examples that do NOT violate this policy**
+Some examples that do NOT violate this policy
 
 *   A comment in a heated debate calling someone a jerk or an idiot.
 *   A post criticizing a public figure’s voting record or public statements.
@@ -393,7 +393,7 @@ What are some things that may violate this policy?
 
 Note: Context matters. This policy is not intended to prohibit consensual adult sexual expression, media distributed commercially with the consent of those depicted, artistic depictions (e.g., cartoons, anime, etc.), or AI-generated sexual media that depicts fictional people or characters – although keep in mind our rules regarding respecting the [intellectual property of others](https://support.reddithelp.com/hc/sections/360008810152-Intellectual-Property-issues). 
 
-Some examples of policy violations
+**Some examples of policy violations**
 
 *   Posting or resharing an intimate image that a romantic partner shared privately.
 *   Sharing intimate imagery of someone who appears to be sedated or unconscious.
@@ -404,7 +404,7 @@ Some examples of policy violations
 *   Threatening to expose someone’s intimate media unless they send you money.
 *   Sharing nude shots of a famous model taken with their consent if they’ve confirmed they no longer want the content to be shared publicly.
 
-Some examples that do NOT violate this policy
+**Some examples that do NOT violate this policy**
 
 *   An adult content creator posting their own consensual content in a community that allows it.
 *   Asking a creator for their official subscription page or profile when they’ve invited those requests, in a community that allows it.
@@ -452,7 +452,7 @@ What are some things that may violate this policy?
 
 Note: We enforce this policy against a range of harmful content and behaviors. Some of our prohibitions go above and beyond legally-defined requirements. However, in some cases, we do rely on contextual information or signals from the community to determine the inappropriate nature of the content or behaviors. We also recognize that child sexual exploitation and related topics may be discussed in the context of preventative education, news stories, or societal concern, and we may allow this discourse to happen as long as it does not violate the letter or spirit of the prohibitions listed above.
 
-**Some examples of policy violations**
+Some examples of policy violations
 
 *   An animation depicting a child in a sexual act.
 *   A comment rating the attractiveness or sexual maturity of a child in a school photo or dance video.
@@ -463,7 +463,7 @@ Note: We enforce this policy against a range of harmful content and behaviors. S
 *   “Grooming” of a minor by an adult, such as through chat messages that may include a combination of flattery, requests for personal information, or to meet in person.
 *   A profile or username advertising access to “young” content, or a megathread of links described as under-18 material.
 
-**Some examples that do NOT violate this policy**
+Some examples that do NOT violate this policy
 
 *   News reporting, court records, or documentary discussion of a child exploitation case, shared without exploitative imagery or sexualizing commentary.
 *   A survivor describing their own experience, or an adult recounting something that happened to them when they were underage.
@@ -506,7 +506,7 @@ Note**:** This Rule does not prohibit conversations about maltreatment in which 
 
 Similarly, if the content is clearly newsworthy or the context of its posting is deemed relevant to the public interest (e.g., a teacher denouncing abuse practices normalized at their school), we may consider that context when evaluating whether the content violates this Rule. However, as a rule of thumb, if the content depicts the abuse of a child without any context – or the context is malicious or insufficient – we will apply a zero tolerance approach. We ask that you bear that in mind when posting.
 
-Some examples of policy violations
+**Some examples of policy violations**
 
 *   A video of a teacher beating a child in class posted without context or posted in a way that justifies the maltreatment.
 *   A video of a coach making a child exercise past the point of collapse as punishment.
@@ -516,7 +516,7 @@ Some examples of policy violations
 *   Encouraging a child to consume alcohol, nicotine, or other drugs, or urging them to attempt a dangerous challenge.
 *   A community that collects videos of children being disciplined violently, even if for the purpose of condemnation.
 
-Some examples that do NOT violate this policy
+**Some examples that do NOT violate this policy**
 
 *   A survivor describing what happened to them in childhood, or asking for support and advice.
 *   A minor who is currently being harmed asking how to get help, or a witness asking how to report what they have seen.
@@ -599,7 +599,7 @@ What are some of the criteria taken into consideration when determining violatio
 
 *   Elements of a user profile or community such as name, description, profile picture, and activity may all be indicators of impersonation.
 
-Some examples of policy violations
+**Some examples of policy violations**
 
 *   Using the name of a business and offering deals to users on its behalf without authorization.
 *   Creating an account with a username almost identical to another account's username to confuse others about which account they are interacting with. 
@@ -608,7 +608,7 @@ Some examples of policy violations
 *   Using an account that poses as an official government agency and engages users on public matters.
 *   Misrepresenting yourself as a Reddit admin with an account that uses the Reddit name and branding.
 
-Some examples that DO NOT violate this policy
+**Some examples that DO NOT violate this policy**
 
 *   Using a company's name for the purpose of discussing its products, services, or business practices.
 *   Using the name of a celebrity for a fan account that doesn't assume that identity in interactions with others.
