@@ -58,6 +58,8 @@ OpenAI is committed to safety, transparency, accountability, and the protection 
   
 We aim to balance delivering helpful and accessible information to users while using a range of procedures and tools to protect users from illegal and harmful content, including illegal content reporting, moderation decisions and appeals, and transparency reporting. See our [Transparency & Content Moderation page](https://openai.com/transparency-and-content-moderation/) and [DSA Transparency reporting](https://openai.com/trust-and-transparency/) for more details.
 
+For an overview of your rights and responsibilities, see: [Summary of OpenAI’s terms and policies](https://help.openai.com/articles/6837156).
+
 DSA designated point of contact for authorities in the European Union
 =====================================================================
 
