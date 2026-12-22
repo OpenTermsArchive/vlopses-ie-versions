@@ -702,6 +702,7 @@ _For the full log (including, for example, alternate accounts also locked under 
 *   [LucaLindholm](https://meta.wikimedia.org/wiki/Special:CentralAuth/LucaLindholm "m:Special:CentralAuth/LucaLindholm"), since 2 November 2026
 *   [Tyciol](https://meta.wikimedia.org/wiki/Special:CentralAuth/Tyciol "m:Special:CentralAuth/Tyciol"), since 4 November 2026
 *   [Thef0rest 2](https://meta.wikimedia.org/wiki/Special:CentralAuth/Thef0rest_2 "m:Special:CentralAuth/Thef0rest 2"), since 14 December 2026
+*   [Assifbus](https://meta.wikimedia.org/wiki/Special:CentralAuth/Assifbus "m:Special:CentralAuth/Assifbus"), since 21 December 2026
 
 ![](https://meta.wikimedia.org/wiki/Special:CentralAutoLogin/start?useformat=desktop&type=1x1&usesul3=1)
 
