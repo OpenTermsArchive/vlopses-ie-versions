@@ -317,21 +317,21 @@ Note: While mods are generally allowed to recommend things, mods are not allowed
 ###   
 FAQs
 
-What if I see someone trying to sell their community or a mod position on a platform that isn’t Reddit? 
+**What if I see someone trying to sell their community or a mod position on a platform that isn’t Reddit?** 
 
 While we won’t be able to take action based on off-platform evidence, your report can help us conduct an investigation for potentially violating activity on Reddit. 
 
-Why can’t you take action on suspicious activity that happens on a different platform? 
+**Why can’t you take action on suspicious activity that happens on a different platform?** 
 
 We will take action through conducting an investigation on Reddit if appropriate. However, we cannot confirm the authenticity of activity that happens on a different platform; we do not have access to investigation tools on different platforms.
 
-As a mod, what should I do if a user asks me to do something that would be a Rule 5 violation?
+**As a mod, what should I do if a user asks me to do something that would be a Rule 5 violation?**
 
 1.  You are encouraged not to reply.
 2.  If you wish to reply, feel free to use this standard response below:
     *   Hi - Thanks for reaching out. This would likely be a violation of [Rule 5 of the Mod Code of Conduct](https://www.redditinc.com/policies/moderator-code-of-conduct) for mods. If you are interested in advertising, please visit [Reddit Ads](https://ads.reddit.com/).
 3.  You are also encouraged to report the user by writing in to the [Mod Code of Conduct report form](https://support.reddithelp.com/hc/en-us/requests/new?ticket_form_id=19300233728916).
 
-Myself and/or my mod team have an idea we are considering, but we are worried it will violate Rule 5.
+**Myself and/or my mod team have an idea we are considering, but we are worried it will violate Rule 5.**
 
 If you or your mod team are considering an idea but are worried it will violate this rule, you are welcome to write in to the [Mod Code of Conduct report form](https://support.reddithelp.com/hc/en-us/requests/new?ticket_form_id=19300233728916) with details. Alternatively, you should consider applying for [Community Funds](https://support.reddithelp.com/hc/articles/15484345935508-Community-Funds) if your idea is a project that would encourage participation and involvement between your community’s members.
