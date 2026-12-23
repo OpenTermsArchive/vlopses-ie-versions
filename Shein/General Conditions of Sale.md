@@ -233,7 +233,7 @@ When a returned item arrives at our warehouse, we will inspect and/or test it. I
 
 ● The refund will be issued to your SHEIN Wallet or the original payment account, as per your request.
 
-● To ensure a smooth and timely refund process, please make sure that the item you are returning matches the details listed on your return request. Any discrepancies may cause delays or prevent us from being able to process your refund.
+● To ensure a smooth and timely refund process, please make sure that the item(s) you are returning match(es) the details listed on your SHEIN return request and are shipped using the correct Return Label or QR Code. Any discrepancies may cause delays or prevent us from being able to process your return. If the item(s) received by our warehouse do not match your return request, we may adjust your refund amount accordingly.
 
 ● Please be sure to double check your returns before shipping them out. We will not be held responsible for the return of non-SHEIN products.
 
