@@ -393,7 +393,7 @@ What are some things that may violate this policy?
 
 Note: Context matters. This policy is not intended to prohibit consensual adult sexual expression, media distributed commercially with the consent of those depicted, artistic depictions (e.g., cartoons, anime, etc.), or AI-generated sexual media that depicts fictional people or characters – although keep in mind our rules regarding respecting the [intellectual property of others](https://support.reddithelp.com/hc/sections/360008810152-Intellectual-Property-issues). 
 
-Some examples of policy violations
+**Some examples of policy violations**
 
 *   Posting or resharing an intimate image that a romantic partner shared privately.
 *   Sharing intimate imagery of someone who appears to be sedated or unconscious.
@@ -404,7 +404,7 @@ Some examples of policy violations
 *   Threatening to expose someone’s intimate media unless they send you money.
 *   Sharing nude shots of a famous model taken with their consent if they’ve confirmed they no longer want the content to be shared publicly.
 
-Some examples that do NOT violate this policy
+**Some examples that do NOT violate this policy**
 
 *   An adult content creator posting their own consensual content in a community that allows it.
 *   Asking a creator for their official subscription page or profile when they’ve invited those requests, in a community that allows it.
@@ -452,7 +452,7 @@ What are some things that may violate this policy?
 
 Note: We enforce this policy against a range of harmful content and behaviors. Some of our prohibitions go above and beyond legally-defined requirements. However, in some cases, we do rely on contextual information or signals from the community to determine the inappropriate nature of the content or behaviors. We also recognize that child sexual exploitation and related topics may be discussed in the context of preventative education, news stories, or societal concern, and we may allow this discourse to happen as long as it does not violate the letter or spirit of the prohibitions listed above.
 
-Some examples of policy violations
+**Some examples of policy violations**
 
 *   An animation depicting a child in a sexual act.
 *   A comment rating the attractiveness or sexual maturity of a child in a school photo or dance video.
@@ -463,7 +463,7 @@ Some examples of policy violations
 *   “Grooming” of a minor by an adult, such as through chat messages that may include a combination of flattery, requests for personal information, or to meet in person.
 *   A profile or username advertising access to “young” content, or a megathread of links described as under-18 material.
 
-Some examples that do NOT violate this policy
+**Some examples that do NOT violate this policy**
 
 *   News reporting, court records, or documentary discussion of a child exploitation case, shared without exploitative imagery or sexualizing commentary.
 *   A survivor describing their own experience, or an adult recounting something that happened to them when they were underage.
@@ -553,7 +553,7 @@ What are some things that may violate this policy?
 *   Sharing a website or domain that is deliberately altered or disguised to mimic another.
 *   Altered or fabricated content presented to mislead, or falsely attributed to an individual or entity to cause harm.
 
-**Some examples that violate this policy**
+Some examples that violate this policy
 
 *   An organization using multiple, seemingly unconnected accounts across several local communities in order to influence a specific political outcome.
 *   An undisclosed, coordinated influence campaign by (but not limited to) foreign actors to sow discord across communities.
@@ -561,7 +561,7 @@ What are some things that may violate this policy?
 *   Promoting a video edited to make it appear like a well-known person made statements and took actions they had not on a topic of public interest.
 *   Sharing forged government records or other authoritative documents to mislead others.
 
-**Some examples that DO NOT violate this policy**
+Some examples that DO NOT violate this policy
 
 *   Criticizing civic or electoral processes and discussing proposed improvements.
 *   Resharing altered or fabricated content to explicitly call out or condemn content manipulation.
