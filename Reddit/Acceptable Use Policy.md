@@ -79,7 +79,7 @@ It is not allowed to single out an individual or group for harassment. This poli
 
 Note: Public figures may be subject to robust criticism and scrutiny related to their public role or persona, but this does not permit harassment campaigns that directly target their family, compromise their personal safety, or incite serious harm upon them.
 
-Some examples of policy violations
+**Some examples of policy violations**
 
 *   A comment wishing, directly or indirectly, that someone gets cancer and dies.
 *   Directing others to pile negative comments onto someone else's post.
@@ -89,7 +89,7 @@ Some examples of policy violations
 *   Creating an account with an abusive username that targets another individual (e.g., u/IHateUserName) and using it to reply to their comments.
 *   Flooding a user's inbox with dozens of messages containing only a greeting or emoji to overwhelm them.
 
-Some examples that do NOT violate this policy
+**Some examples that do NOT violate this policy**
 
 *   A comment in a heated debate calling someone a jerk or an idiot.
 *   A post criticizing a public figure’s voting record or public statements.
@@ -199,7 +199,7 @@ The following are some examples of violations that apply under this policy when 
 
 Note: Context is critical. When evaluating a report, we assess the activity of a community or an individual user, their pattern of behavior, and the content itself. This allows us to distinguish genuine hateful attacks, bad faith “humor,” or coded language from content shared for purposes like social or political commentary, educational uses, or condemnation of hate.
 
-Some examples of policy violations
+**Some examples of policy violations**
 
 *   A comment alleging that an ethnic group is disgusting and shouldn't exist.
 *   Posting an image of a hateful symbol (e.g., swastika) without context.
@@ -211,7 +211,7 @@ Some examples of policy violations
 *   A comment stating that a specific individual is too stupid to lead a country because of their gender or racial identity.
 *   Creating an account with a hateful username that targets a protected group (e.g., u/KillAll\[EthnicGroup\]).
 
-Some examples that do NOT violate this policy
+**Some examples that do NOT violate this policy**
 
 *   A comment in a heated debate insulting one's political party.
 *   Reposting (fka crossposting) a news article to a relevant community to discuss a statement made by a public official.
@@ -247,7 +247,7 @@ What are some things that may violate this policy?
 *   Link-masking or redirecting to harmful domains.
 *   Leveraging multiple accounts to artificially inflate the subscriber count of a subreddit. 
 
-Some examples of policy violations
+**Some examples of policy violations**
 
 *   Programming a bot that continuously promotes specific products or services within a community or across many communities.
 *   Sending large amounts of unsolicited private messages to expose others to harmful links, such as malware, phishing, deceptive pop-ups, etc.
@@ -302,7 +302,7 @@ What are some things that may violate this policy?
 
 Note: The [Moderator Code of Conduct](https://www.redditinc.com/policies/moderator-code-of-conduct) also prohibits moderators from encouraging or allowing organized community interference. (_See Rule 3: Respect Your Neighbors_).
 
-Some examples that DO NOT violate this policy
+**Some examples that DO NOT violate this policy**
 
 *   Visiting a community you're not a member of to ask for advice or a recommendation.
 *   Downvoting a piece of content that is off topic in a community you are part of.
@@ -341,7 +341,7 @@ What are some things that may violate this policy?
 
 Note: Information being available somewhere else does not automatically make it okay to post on Reddit if doing so could create a safety risk for someone. Limited exceptions may apply to public figures, such as sharing links to official, public-facing professional contact channels for a public official or company CEO. These exceptions do not permit sharing private information about them or their families, such as their minor children’s locations, private medical details, real-time location, or private contact information. Even when discussing public figures, do not invite or encourage harassment, harass anyone, or cheer on or upvote obvious vigilantism.
 
-Some examples of policy violations
+**Some examples of policy violations**
 
 *   Posting a photo of someone else’s passport with personal details visible.
 *   Posting “u/example is my coworker, Jane Smith” without a clear indication of consent from the identified redditor.
@@ -351,7 +351,7 @@ Some examples of policy violations
 *   Asking for screenshots of someone’s social media posts after they made their account private.
 *   Posting “this is where she lives” with a link to a page showing someone’s home address.
 
-Some examples that do NOT violate this policy
+**Some examples that do NOT violate this policy**
 
 *   Sharing your own public-facing business contact or personal website.
 *   Broadly discussing someone’s whereabouts (e.g., city, state) without identifying where they could currently be found.
@@ -506,7 +506,7 @@ Note**:** This Rule does not prohibit conversations about maltreatment in which 
 
 Similarly, if the content is clearly newsworthy or the context of its posting is deemed relevant to the public interest (e.g., a teacher denouncing abuse practices normalized at their school), we may consider that context when evaluating whether the content violates this Rule. However, as a rule of thumb, if the content depicts the abuse of a child without any context – or the context is malicious or insufficient – we will apply a zero tolerance approach. We ask that you bear that in mind when posting.
 
-Some examples of policy violations
+**Some examples of policy violations**
 
 *   A video of a teacher beating a child in class posted without context or posted in a way that justifies the maltreatment.
 *   A video of a coach making a child exercise past the point of collapse as punishment.
@@ -516,7 +516,7 @@ Some examples of policy violations
 *   Encouraging a child to consume alcohol, nicotine, or other drugs, or urging them to attempt a dangerous challenge.
 *   A community that collects videos of children being disciplined violently, even if for the purpose of condemnation.
 
-Some examples that do NOT violate this policy
+**Some examples that do NOT violate this policy**
 
 *   A survivor describing what happened to them in childhood, or asking for support and advice.
 *   A minor who is currently being harmed asking how to get help, or a witness asking how to report what they have seen.
@@ -553,7 +553,7 @@ What are some things that may violate this policy?
 *   Sharing a website or domain that is deliberately altered or disguised to mimic another.
 *   Altered or fabricated content presented to mislead, or falsely attributed to an individual or entity to cause harm.
 
-Some examples that violate this policy
+**Some examples that violate this policy**
 
 *   An organization using multiple, seemingly unconnected accounts across several local communities in order to influence a specific political outcome.
 *   An undisclosed, coordinated influence campaign by (but not limited to) foreign actors to sow discord across communities.
@@ -561,7 +561,7 @@ Some examples that violate this policy
 *   Promoting a video edited to make it appear like a well-known person made statements and took actions they had not on a topic of public interest.
 *   Sharing forged government records or other authoritative documents to mislead others.
 
-Some examples that DO NOT violate this policy
+**Some examples that DO NOT violate this policy**
 
 *   Criticizing civic or electoral processes and discussing proposed improvements.
 *   Resharing altered or fabricated content to explicitly call out or condemn content manipulation.
@@ -650,7 +650,7 @@ It is not allowed to buy, sell, gift, or encourage the transaction of the follow
 
 Note: **Discussing how to legally access controlled goods or sharing external links to appropriately licensed vendors of legal goods and services are allowed**. This includes, for example, licensed pharmacies filling valid prescriptions, licensed vendors of controlled substances, online or offline firearm dealers  holding the necessary government-issued license, or licensed animal welfare organizations providing adoption services. If you decide to arrange non-prohibited transactions (e.g., selling camping gear, photography shoot, etc.) with other users, please understand that you're doing so at your own risk.
 
-Some examples of policy violations
+**Some examples of policy violations**
 
 *   Suggesting to move to private messaging methods with an implication to transact drugs. 
 *   A post depicting controlled substances and providing contact information or other implicit indication that they are for sale.
@@ -662,7 +662,7 @@ Some examples of policy violations
 *   Promoting a website that offers to fabricate school transcripts or degrees.
 *   A comment offering hacking services or the sale of hacked materials.
 
-Some examples that do NOT violate this policy
+**Some examples that do NOT violate this policy**
 
 *   A scientific discussion about compounds used in specific drugs in a chemistry subreddit. 
 *   A comment asking for or offering health resources, including the location of licensed pharmacies where prescribed medications can be legally obtained.
