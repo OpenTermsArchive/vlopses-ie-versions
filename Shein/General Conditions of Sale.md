@@ -188,7 +188,19 @@ NOTE:
 
   
 
-**Return from Bulgaria, Croatia, Cyprus, Slovenia**
+**Return from Croatia**
+
+| Return Method | Return Documentation | Printer Required | Return Fees |
+| --- | --- | --- | --- |
+| Boxnow  <br>Parcel Locker | PIN Code | Yes | The cost of each return label is **4.5 EUR** and will be deducted from your refund. |
+| GLS  <br>Store drop-off | QR Code | No  |
+| Self-Return | Depends on your logistics provider |     | You need to pay the return fee directly to your logistics provider, and we Do Not reimburse the costs. |
+
+  
+
+  
+
+**Return from Bulgaria, Cyprus, Slovenia**
 
 | Return Method | Return Documentation | Printer Required | Return Fees |
 | --- | --- | --- | --- |
