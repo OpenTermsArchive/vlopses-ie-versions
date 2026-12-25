@@ -199,7 +199,7 @@ The following are some examples of violations that apply under this policy when 
 
 Note: Context is critical. When evaluating a report, we assess the activity of a community or an individual user, their pattern of behavior, and the content itself. This allows us to distinguish genuine hateful attacks, bad faith “humor,” or coded language from content shared for purposes like social or political commentary, educational uses, or condemnation of hate.
 
-Some examples of policy violations
+**Some examples of policy violations**
 
 *   A comment alleging that an ethnic group is disgusting and shouldn't exist.
 *   Posting an image of a hateful symbol (e.g., swastika) without context.
@@ -211,7 +211,7 @@ Some examples of policy violations
 *   A comment stating that a specific individual is too stupid to lead a country because of their gender or racial identity.
 *   Creating an account with a hateful username that targets a protected group (e.g., u/KillAll\[EthnicGroup\]).
 
-Some examples that do NOT violate this policy
+**Some examples that do NOT violate this policy**
 
 *   A comment in a heated debate insulting one's political party.
 *   Reposting (fka crossposting) a news article to a relevant community to discuss a statement made by a public official.
@@ -393,7 +393,7 @@ What are some things that may violate this policy?
 
 Note: Context matters. This policy is not intended to prohibit consensual adult sexual expression, media distributed commercially with the consent of those depicted, artistic depictions (e.g., cartoons, anime, etc.), or AI-generated sexual media that depicts fictional people or characters – although keep in mind our rules regarding respecting the [intellectual property of others](https://support.reddithelp.com/hc/sections/360008810152-Intellectual-Property-issues). 
 
-Some examples of policy violations
+**Some examples of policy violations**
 
 *   Posting or resharing an intimate image that a romantic partner shared privately.
 *   Sharing intimate imagery of someone who appears to be sedated or unconscious.
@@ -404,7 +404,7 @@ Some examples of policy violations
 *   Threatening to expose someone’s intimate media unless they send you money.
 *   Sharing nude shots of a famous model taken with their consent if they’ve confirmed they no longer want the content to be shared publicly.
 
-Some examples that do NOT violate this policy
+**Some examples that do NOT violate this policy**
 
 *   An adult content creator posting their own consensual content in a community that allows it.
 *   Asking a creator for their official subscription page or profile when they’ve invited those requests, in a community that allows it.
@@ -599,7 +599,7 @@ What are some of the criteria taken into consideration when determining violatio
 
 *   Elements of a user profile or community such as name, description, profile picture, and activity may all be indicators of impersonation.
 
-Some examples of policy violations
+**Some examples of policy violations**
 
 *   Using the name of a business and offering deals to users on its behalf without authorization.
 *   Creating an account with a username almost identical to another account's username to confuse others about which account they are interacting with. 
@@ -608,7 +608,7 @@ Some examples of policy violations
 *   Using an account that poses as an official government agency and engages users on public matters.
 *   Misrepresenting yourself as a Reddit admin with an account that uses the Reddit name and branding.
 
-Some examples that DO NOT violate this policy
+**Some examples that DO NOT violate this policy**
 
 *   Using a company's name for the purpose of discussing its products, services, or business practices.
 *   Using the name of a celebrity for a fan account that doesn't assume that identity in interactions with others.
@@ -650,7 +650,7 @@ It is not allowed to buy, sell, gift, or encourage the transaction of the follow
 
 Note: **Discussing how to legally access controlled goods or sharing external links to appropriately licensed vendors of legal goods and services are allowed**. This includes, for example, licensed pharmacies filling valid prescriptions, licensed vendors of controlled substances, online or offline firearm dealers  holding the necessary government-issued license, or licensed animal welfare organizations providing adoption services. If you decide to arrange non-prohibited transactions (e.g., selling camping gear, photography shoot, etc.) with other users, please understand that you're doing so at your own risk.
 
-Some examples of policy violations
+**Some examples of policy violations**
 
 *   Suggesting to move to private messaging methods with an implication to transact drugs. 
 *   A post depicting controlled substances and providing contact information or other implicit indication that they are for sale.
@@ -662,7 +662,7 @@ Some examples of policy violations
 *   Promoting a website that offers to fabricate school transcripts or degrees.
 *   A comment offering hacking services or the sale of hacked materials.
 
-Some examples that do NOT violate this policy
+**Some examples that do NOT violate this policy**
 
 *   A scientific discussion about compounds used in specific drugs in a chemistry subreddit. 
 *   A comment asking for or offering health resources, including the location of licensed pharmacies where prescribed medications can be legally obtained.
