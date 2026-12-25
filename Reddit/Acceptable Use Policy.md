@@ -79,7 +79,7 @@ It is not allowed to single out an individual or group for harassment. This poli
 
 Note: Public figures may be subject to robust criticism and scrutiny related to their public role or persona, but this does not permit harassment campaigns that directly target their family, compromise their personal safety, or incite serious harm upon them.
 
-**Some examples of policy violations**
+Some examples of policy violations
 
 *   A comment wishing, directly or indirectly, that someone gets cancer and dies.
 *   Directing others to pile negative comments onto someone else's post.
@@ -89,7 +89,7 @@ Note: Public figures may be subject to robust criticism and scrutiny related to 
 *   Creating an account with an abusive username that targets another individual (e.g., u/IHateUserName) and using it to reply to their comments.
 *   Flooding a user's inbox with dozens of messages containing only a greeting or emoji to overwhelm them.
 
-**Some examples that do NOT violate this policy**
+Some examples that do NOT violate this policy
 
 *   A comment in a heated debate calling someone a jerk or an idiot.
 *   A post criticizing a public figure’s voting record or public statements.
@@ -341,7 +341,7 @@ What are some things that may violate this policy?
 
 Note: Information being available somewhere else does not automatically make it okay to post on Reddit if doing so could create a safety risk for someone. Limited exceptions may apply to public figures, such as sharing links to official, public-facing professional contact channels for a public official or company CEO. These exceptions do not permit sharing private information about them or their families, such as their minor children’s locations, private medical details, real-time location, or private contact information. Even when discussing public figures, do not invite or encourage harassment, harass anyone, or cheer on or upvote obvious vigilantism.
 
-**Some examples of policy violations**
+Some examples of policy violations
 
 *   Posting a photo of someone else’s passport with personal details visible.
 *   Posting “u/example is my coworker, Jane Smith” without a clear indication of consent from the identified redditor.
@@ -351,7 +351,7 @@ Note: Information being available somewhere else does not automatically make it 
 *   Asking for screenshots of someone’s social media posts after they made their account private.
 *   Posting “this is where she lives” with a link to a page showing someone’s home address.
 
-**Some examples that do NOT violate this policy**
+Some examples that do NOT violate this policy
 
 *   Sharing your own public-facing business contact or personal website.
 *   Broadly discussing someone’s whereabouts (e.g., city, state) without identifying where they could currently be found.
@@ -599,7 +599,7 @@ What are some of the criteria taken into consideration when determining violatio
 
 *   Elements of a user profile or community such as name, description, profile picture, and activity may all be indicators of impersonation.
 
-**Some examples of policy violations**
+Some examples of policy violations
 
 *   Using the name of a business and offering deals to users on its behalf without authorization.
 *   Creating an account with a username almost identical to another account's username to confuse others about which account they are interacting with. 
@@ -608,7 +608,7 @@ What are some of the criteria taken into consideration when determining violatio
 *   Using an account that poses as an official government agency and engages users on public matters.
 *   Misrepresenting yourself as a Reddit admin with an account that uses the Reddit name and branding.
 
-**Some examples that DO NOT violate this policy**
+Some examples that DO NOT violate this policy
 
 *   Using a company's name for the purpose of discussing its products, services, or business practices.
 *   Using the name of a celebrity for a fan account that doesn't assume that identity in interactions with others.
@@ -650,7 +650,7 @@ It is not allowed to buy, sell, gift, or encourage the transaction of the follow
 
 Note: **Discussing how to legally access controlled goods or sharing external links to appropriately licensed vendors of legal goods and services are allowed**. This includes, for example, licensed pharmacies filling valid prescriptions, licensed vendors of controlled substances, online or offline firearm dealers  holding the necessary government-issued license, or licensed animal welfare organizations providing adoption services. If you decide to arrange non-prohibited transactions (e.g., selling camping gear, photography shoot, etc.) with other users, please understand that you're doing so at your own risk.
 
-**Some examples of policy violations**
+Some examples of policy violations
 
 *   Suggesting to move to private messaging methods with an implication to transact drugs. 
 *   A post depicting controlled substances and providing contact information or other implicit indication that they are for sale.
@@ -662,7 +662,7 @@ Note: **Discussing how to legally access controlled goods or sharing external li
 *   Promoting a website that offers to fabricate school transcripts or degrees.
 *   A comment offering hacking services or the sale of hacked materials.
 
-**Some examples that do NOT violate this policy**
+Some examples that do NOT violate this policy
 
 *   A scientific discussion about compounds used in specific drugs in a chemistry subreddit. 
 *   A comment asking for or offering health resources, including the location of licensed pharmacies where prescribed medications can be legally obtained.
