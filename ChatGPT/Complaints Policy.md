@@ -169,9 +169,9 @@ For information about scheduled task links, see: [Scheduled tasks in ChatGPT](ht
 iOS (App)
 ---------
 
-1.  Tap the three-dot menu (...) at the top-left of the screen.
+1.  Select the more options menu (•••) at the top-left of the screen.
     
-2.  Tap Report.
+2.  Tap **Report**.
     
 3.  Follow the prompts to submit your report.
     
@@ -206,7 +206,7 @@ iOS (App)
     
 2.  Tap ‘GPT Name’ on the top-middle of the screen.
     
-3.  Tap Report.
+3.  Tap **Report**.
     
 4.  Tap 'Report conversation' and follow the prompts.
     
@@ -216,7 +216,7 @@ Android (App)
 
 1.  Click on a GPT and start a conversation.
     
-2.  Tap the three-dot menu (⋮) at the top-right.
+2.  Select the more options menu (•••) at the top-right.
     
 3.  Select ‘Report’ then ‘Conversation’ and follow the prompts.
     
@@ -226,9 +226,9 @@ Web (chat.openai.com)
 
 1.  Start a conversation with a GPT.
     
-2.  Click on the (...) button at the top right of your screen.
+2.  Select the more options menu (•••) at the top right of your screen.
     
-3.  Click Report and follow the prompts.
+3.  Click **Report** and follow the prompts.
     
 
 GPTs
@@ -241,7 +241,7 @@ iOS (App)
     
 2.  Tap ‘GPT Name’ on the top-middle of the screen.
     
-3.  Tap Report.
+3.  Tap **Report**.
     
 4.  Follow the prompts to submit your report.
     
@@ -253,7 +253,7 @@ Android (App)
     
 2.  Tap ‘GPT Name’ on the top-middle of the screen.
     
-3.  Tap Report.
+3.  Tap **Report**.
     
 4.  Follow the prompts to submit your report.
     
@@ -277,7 +277,7 @@ Ads content
 
 To report an ad in ChatGPT:
 
-1.  On the ad, click **⋯** (top right).
+1.  On the ad, select the more options menu (•••).
     
 2.  Select **Report this ad**.
     
