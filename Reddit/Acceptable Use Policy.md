@@ -128,7 +128,7 @@ What are some things that may violate this policy?
 
 Note: Content that depicts violence but doesn't violate this policy (as described above) should be labeled Not Safe for Work (“NSFW”). Additionally, we may allow appropriately labelled graphic content that has public interest value, such as legitimate news reporting, historical documentation, or citizen journalism, provided it is not used to mock victims, celebrate violence, or promote a perpetrator’s message or ideology.
 
-**Some examples of policy violations**
+Some examples of policy violations
 
 *   A post including violent imagery that encourages others to take action against an individual or a group.
 *   Creating a community that praises a mass shooter as a hero.
@@ -140,7 +140,7 @@ Note: Content that depicts violence but doesn't violate this policy (as describe
 *   A post sharing a meme or image meant to celebrate a known killer. 
 *   A community dedicated to so-called consensual non-consent ("CNC") sexual interactions.
 
-**Some examples that do NOT violate this policy**
+Some examples that do NOT violate this policy
 
 *   A post discussing a war, with graphic images from the event correctly labeled as NSFW.
 *   A user expressing thoughts of self-harm in the context of seeking help in a support community.
@@ -199,7 +199,7 @@ The following are some examples of violations that apply under this policy when 
 
 Note: Context is critical. When evaluating a report, we assess the activity of a community or an individual user, their pattern of behavior, and the content itself. This allows us to distinguish genuine hateful attacks, bad faith “humor,” or coded language from content shared for purposes like social or political commentary, educational uses, or condemnation of hate.
 
-**Some examples of policy violations**
+Some examples of policy violations
 
 *   A comment alleging that an ethnic group is disgusting and shouldn't exist.
 *   Posting an image of a hateful symbol (e.g., swastika) without context.
@@ -211,7 +211,7 @@ Note: Context is critical. When evaluating a report, we assess the activity of a
 *   A comment stating that a specific individual is too stupid to lead a country because of their gender or racial identity.
 *   Creating an account with a hateful username that targets a protected group (e.g., u/KillAll\[EthnicGroup\]).
 
-**Some examples that do NOT violate this policy**
+Some examples that do NOT violate this policy
 
 *   A comment in a heated debate insulting one's political party.
 *   Reposting (fka crossposting) a news article to a relevant community to discuss a statement made by a public official.
@@ -247,7 +247,7 @@ What are some things that may violate this policy?
 *   Link-masking or redirecting to harmful domains.
 *   Leveraging multiple accounts to artificially inflate the subscriber count of a subreddit. 
 
-**Some examples of policy violations**
+Some examples of policy violations
 
 *   Programming a bot that continuously promotes specific products or services within a community or across many communities.
 *   Sending large amounts of unsolicited private messages to expose others to harmful links, such as malware, phishing, deceptive pop-ups, etc.
@@ -302,7 +302,7 @@ What are some things that may violate this policy?
 
 Note: The [Moderator Code of Conduct](https://www.redditinc.com/policies/moderator-code-of-conduct) also prohibits moderators from encouraging or allowing organized community interference. (_See Rule 3: Respect Your Neighbors_).
 
-**Some examples that DO NOT violate this policy**
+Some examples that DO NOT violate this policy
 
 *   Visiting a community you're not a member of to ask for advice or a recommendation.
 *   Downvoting a piece of content that is off topic in a community you are part of.
@@ -393,7 +393,7 @@ What are some things that may violate this policy?
 
 Note: Context matters. This policy is not intended to prohibit consensual adult sexual expression, media distributed commercially with the consent of those depicted, artistic depictions (e.g., cartoons, anime, etc.), or AI-generated sexual media that depicts fictional people or characters – although keep in mind our rules regarding respecting the [intellectual property of others](https://support.reddithelp.com/hc/sections/360008810152-Intellectual-Property-issues). 
 
-**Some examples of policy violations**
+Some examples of policy violations
 
 *   Posting or resharing an intimate image that a romantic partner shared privately.
 *   Sharing intimate imagery of someone who appears to be sedated or unconscious.
@@ -404,7 +404,7 @@ Note: Context matters. This policy is not intended to prohibit consensual adult 
 *   Threatening to expose someone’s intimate media unless they send you money.
 *   Sharing nude shots of a famous model taken with their consent if they’ve confirmed they no longer want the content to be shared publicly.
 
-**Some examples that do NOT violate this policy**
+Some examples that do NOT violate this policy
 
 *   An adult content creator posting their own consensual content in a community that allows it.
 *   Asking a creator for their official subscription page or profile when they’ve invited those requests, in a community that allows it.
@@ -506,7 +506,7 @@ Note**:** This Rule does not prohibit conversations about maltreatment in which 
 
 Similarly, if the content is clearly newsworthy or the context of its posting is deemed relevant to the public interest (e.g., a teacher denouncing abuse practices normalized at their school), we may consider that context when evaluating whether the content violates this Rule. However, as a rule of thumb, if the content depicts the abuse of a child without any context – or the context is malicious or insufficient – we will apply a zero tolerance approach. We ask that you bear that in mind when posting.
 
-**Some examples of policy violations**
+Some examples of policy violations
 
 *   A video of a teacher beating a child in class posted without context or posted in a way that justifies the maltreatment.
 *   A video of a coach making a child exercise past the point of collapse as punishment.
@@ -516,7 +516,7 @@ Similarly, if the content is clearly newsworthy or the context of its posting is
 *   Encouraging a child to consume alcohol, nicotine, or other drugs, or urging them to attempt a dangerous challenge.
 *   A community that collects videos of children being disciplined violently, even if for the purpose of condemnation.
 
-**Some examples that do NOT violate this policy**
+Some examples that do NOT violate this policy
 
 *   A survivor describing what happened to them in childhood, or asking for support and advice.
 *   A minor who is currently being harmed asking how to get help, or a witness asking how to report what they have seen.
