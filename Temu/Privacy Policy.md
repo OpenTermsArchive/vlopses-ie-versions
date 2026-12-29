@@ -842,9 +842,9 @@ We reserve the right to modify this Cookie Policy at any time. If we make materi
 Your privacy choices
 ====================
 
-Cookie preference
+Cookies preferences
 
-You can change your cookie settings to accept or refuse certain cookies and similar technologies below. Remember, you can customise your cookie settings at any time in your privacy settings. To learn more about the cookies we use, see our Cookie and Similar Technologies Policy.
+You can change your cookie settings to accept or refuse certain cookies and similar technologies below. Remember, you can customise your cookie settings or withdraw your consent at any time in your privacy settings. To learn more about the cookies we use, see our Cookies and Similar Technologies Policy.
 
 Reject All
 
