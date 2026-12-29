@@ -81,4 +81,4 @@ All information and records from Temu are self-authenticating, and Temu reserves
 Cost Reimbursement
 ------------------
 
-Temu may seek reimbursement for to cost of responding to information requests from law enforcement and legal entities, especially where the requests are burdensome.
+Temu may seek reimbursement for the cost of responding to information requests from law enforcement and legal entities, especially where the requests are burdensome.
