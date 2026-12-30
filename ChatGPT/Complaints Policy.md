@@ -138,7 +138,7 @@ Conversations with ChatGPT
 
 You can report a ChatGPT conversation directly from the message in question on both mobile (iOS and Android) and web (chatgpt.com).
 
-1.  Tap thumbs down (👎) under a ChatGPT message.
+1.  Select thumbs down (👎) under a ChatGPT message.
     
 2.  Tap Select an issue.
     
@@ -166,24 +166,24 @@ If **Report** is not available, submit the link using the [OpenAI content report
   
 For information about scheduled task links, see: [Scheduled tasks in ChatGPT](https://help.openai.com/articles/10291617).
 
-iOS (App)
+iOS (app)
 ---------
 
 1.  Select the more options menu (•••) at the top-left of the screen.
     
-2.  Tap **Report**.
+2.  Select **Report**.
     
 3.  Follow the prompts to submit your report.
     
 
-Android (App)
+Android (app)
 -------------
 
 1.  Open a Shared Link. Scroll to the bottom of the shared link page.
     
 2.  Scroll to the top of the conversation.
     
-3.  Click 'Report conversation' and follow the prompts.
+3.  Select 'Report conversation' and follow the prompts.
     
 
 Web (chatgpt.com/share/...)
@@ -193,28 +193,28 @@ Web (chatgpt.com/share/...)
     
 2.  Scroll to the top of the conversation.
     
-3.  Click ‘Report conversation’ and follow the prompts.
+3.  Select ‘Report conversation’ and follow the prompts.
     
 
 Conversations with GPTs
 =======================
 
-iOS (App)
+iOS (app)
 ---------
 
-1.  Click on a GPT and start a conversation.
+1.  Select a GPT and start a conversation.
     
-2.  Tap ‘GPT Name’ on the top-middle of the screen.
+2.  Select ‘GPT Name’ on the top-middle of the screen.
     
-3.  Tap **Report**.
+3.  Select **Report**.
     
-4.  Tap 'Report conversation' and follow the prompts.
+4.  Select 'Report conversation' and follow the prompts.
     
 
-Android (App)
+Android (app)
 -------------
 
-1.  Click on a GPT and start a conversation.
+1.  Select a GPT and start a conversation.
     
 2.  Select the more options menu (•••) at the top-right.
     
@@ -228,32 +228,32 @@ Web (chat.openai.com)
     
 2.  Select the more options menu (•••) at the top right of your screen.
     
-3.  Click **Report** and follow the prompts.
+3.  Select **Report** and follow the prompts.
     
 
 GPTs
 ====
 
-iOS (App)
+iOS (app)
 ---------
 
-1.  Click on a GPT.
+1.  Select a GPT.
     
-2.  Tap ‘GPT Name’ on the top-middle of the screen.
+2.  Select ‘GPT Name’ on the top-middle of the screen.
     
-3.  Tap **Report**.
+3.  Select **Report**.
     
 4.  Follow the prompts to submit your report.
     
 
-Android (App)
+Android (app)
 -------------
 
-1.  Click on a GPT.
+1.  Select a GPT.
     
-2.  Tap ‘GPT Name’ on the top-middle of the screen.
+2.  Select ‘GPT Name’ on the top-middle of the screen.
     
-3.  Tap **Report**.
+3.  Select **Report**.
     
 4.  Follow the prompts to submit your report.
     
@@ -263,11 +263,11 @@ _(Note: if you’ve already started a conversation with the GPT, you’ll click 
 Web (chat.openai.com)
 ---------------------
 
-1.  Click on a GPT from the GPT Store, or from an external link.
+1.  Select a GPT from the GPT Store, or from an external link.
     
-2.  Click the GPT’s name at the top left of your screen.
+2.  Select the GPT’s name at the top left of your screen.
     
-3.  Click ‘Report GPT’ and follow the prompts.
+3.  Select ‘Report GPT’ and follow the prompts.
     
 
 Ads content
@@ -285,10 +285,10 @@ To report an ad in ChatGPT:
     
 4.  (Optional) Provide additional details in the text box.
     
-5.  Click **Submit**. You can submit without entering any additional details.
+5.  Select **Submit**. You can submit without entering any additional details.
     
 
-![Ad options menu with Report this ad action visible](https://images.ctfassets.net/j22is2dtoxu1/4bKIXCkV26zGtn4tKzkrjY/324b0582d35ce90359ce4a1c17a2385f/Screenshot_2026-02-04_at_12.17.02_PM.png?q=80&fm=webp&w=390)
+![In the ad menu, a flag marks the option to report the ad.](https://images.ctfassets.net/j22is2dtoxu1/4bKIXCkV26zGtn4tKzkrjY/04776615f9bcb6d1433290ce46420eb9/hc-report-ad-en-US.png?q=80&fm=webp&w=390)
 
 ChatGPT Sites
 =============
@@ -311,10 +311,10 @@ OpenAI Community Forum
 OpenAI Developer Forum
 ----------------------
 
-1.  Navigate to [openai.com/form/report-content](https://openai.com/form/report-content/), or click **“Report illegal content”** from the **footer** of any thread.
+1.  Go to [openai.com/form/report-content](https://openai.com/form/report-content/), or select **“Report illegal content”** from the **footer** of any thread.
     
 2.  To report a specific comment:
     
-    1.  Click the **link icon (🔗)** on the bottom-right of the post or comment.
+    1.  Select the **link icon (🔗)** on the bottom-right of the post or comment.
         
     2.  Copy that URL and paste it in the report form.
