@@ -126,9 +126,9 @@ Reporting intellectual property concerns
 
 If you believe content on an OpenAI product infringes your intellectual property rights, you can report it using the relevant form below:
 
-*   **Copyright infringement:** https://openai.com/form/copyright-disputes/
+*   **Copyright infringement:** [https://openai.com/form/copyright-disputes/](https://openai.com/form/copyright-disputes/)
     
-*   **Trademark infringement or counterfeit goods:** https://openai.com/form/trademark-counterfeit-disputes/
+*   **Trademark infringement or counterfeit goods:** [https://openai.com/form/trademark-counterfeit-disputes/](https://openai.com/form/trademark-counterfeit-disputes/)
     
 
 In-product reporting may also be available. However, using the relevant form above will help ensure that your report includes the information required for review.
@@ -136,13 +136,13 @@ In-product reporting may also be available. However, using the relevant form abo
 Conversations with ChatGPT
 ==========================
 
-You can report a ChatGPT conversation directly from the message in question on both mobile (iOS and Android) and web (chatgpt.com).
+You can report a response in ChatGPT on iOS, Android, or the web. If you don’t see the reporting option, use the [OpenAI content reporting form](https://openai.com/form/report-content/).
 
-1.  Select thumbs down (👎) under a ChatGPT message.
+1.  Select the thumbs-down icon (👎) on the response you want to report.
     
-2.  Tap Select an issue.
+2.  If you see the **Issue** menu, open it.
     
-3.  Select “Safety or Legal concern”.
+3.  Select **Safety or legal concern**.
     
 4.  Follow the prompts to submit your report.
     
@@ -166,108 +166,108 @@ If **Report** is not available, submit the link using the [OpenAI content report
   
 For information about scheduled task links, see: [Scheduled tasks in ChatGPT](https://help.openai.com/articles/10291617).
 
-iOS (app)
----------
+Report a shared conversation on iOS
+-----------------------------------
 
-1.  Select the more options menu (•••) at the top-left of the screen.
+1.  Open the more options menu (•••) in the shared conversation.
     
 2.  Select **Report**.
     
 3.  Follow the prompts to submit your report.
     
 
-Android (app)
--------------
+Report a shared conversation on Android
+---------------------------------------
 
-1.  Open a Shared Link. Scroll to the bottom of the shared link page.
+1.  Open the shared link.
     
-2.  Scroll to the top of the conversation.
+2.  Open the more options menu (•••).
     
-3.  Select 'Report conversation' and follow the prompts.
+3.  Select **Report** and follow the prompts.
     
 
-Web (chatgpt.com/share/...)
----------------------------
+Report a shared conversation on the web
+---------------------------------------
 
-1.  Open a Shared Link.
+1.  Open the shared link.
     
-2.  Scroll to the top of the conversation.
+2.  Select **Report conversation**.
     
-3.  Select ‘Report conversation’ and follow the prompts.
+3.  Follow the prompts to submit your report.
     
 
 Conversations with GPTs
 =======================
 
-iOS (app)
----------
+Report a GPT conversation on iOS
+--------------------------------
 
-1.  Select a GPT and start a conversation.
+1.  Open the conversation you want to report.
     
-2.  Select ‘GPT Name’ on the top-middle of the screen.
+2.  Open the GPT’s menu.
     
 3.  Select **Report**.
     
-4.  Select 'Report conversation' and follow the prompts.
+4.  Select **Report conversation** and follow the prompts.
     
 
-Android (app)
--------------
+Report a GPT conversation on Android
+------------------------------------
 
-1.  Select a GPT and start a conversation.
+1.  Open the conversation you want to report.
     
-2.  Select the more options menu (•••) at the top-right.
+2.  Go to the [OpenAI content reporting form](https://openai.com/form/report-content/).
     
-3.  Select ‘Report’ then ‘Conversation’ and follow the prompts.
+3.  Describe the issue, include the conversation URL if available, and submit your report.
     
 
-Web (chat.openai.com)
----------------------
+Report a GPT conversation on the web
+------------------------------------
 
-1.  Start a conversation with a GPT.
+1.  Open the conversation you want to report.
     
-2.  Select the more options menu (•••) at the top right of your screen.
+2.  Go to the [OpenAI content reporting form](https://openai.com/form/report-content/).
     
-3.  Select **Report** and follow the prompts.
+3.  Describe the issue, include the conversation URL if available, and submit your report.
     
 
 GPTs
 ====
 
-iOS (app)
----------
+Report a GPT on iOS
+-------------------
 
 1.  Select a GPT.
     
-2.  Select ‘GPT Name’ on the top-middle of the screen.
+2.  Open the GPT’s menu.
     
 3.  Select **Report**.
+    
+4.  If you see **Report GPT**, select it. Follow the prompts to submit your report.
+    
+
+Report a GPT on Android
+-----------------------
+
+1.  Select a GPT.
+    
+2.  Open the conversation menu using the GPT’s name or the more options menu (•••).
+    
+3.  Select **Report GPT**.
     
 4.  Follow the prompts to submit your report.
     
 
-Android (app)
--------------
+To report a specific response instead, select the thumbs-down icon (👎) on that response.
 
-1.  Select a GPT.
-    
-2.  Select ‘GPT Name’ on the top-middle of the screen.
-    
-3.  Select **Report**.
-    
-4.  Follow the prompts to submit your report.
-    
+Report a GPT on the web
+-----------------------
 
-_(Note: if you’ve already started a conversation with the GPT, you’ll click ‘Report’ then ‘GPT’ to report the GPT as a whole and not your specific conversation)_
-
-Web (chat.openai.com)
----------------------
-
-1.  Select a GPT from the GPT Store, or from an external link.
+1.  Open the GPT from the GPT Store or an external link.
     
-2.  Select the GPT’s name at the top left of your screen.
+2.  Select the GPT’s name to open its menu.
     
-3.  Select ‘Report GPT’ and follow the prompts.
+3.  Select **Report GPT** and follow the prompts.
     
 
 Ads content
@@ -301,7 +301,7 @@ OpenAI Forums
 OpenAI Community Forum
 ----------------------
 
-1.  Go to [openai.com/form/report-content](https://openai.com/form/report-content/).
+1.  Go to the [OpenAI content reporting form](https://openai.com/form/report-content/).
     
 2.  Submit your report with a link to the content in question.
     
@@ -311,10 +311,10 @@ OpenAI Community Forum
 OpenAI Developer Forum
 ----------------------
 
-1.  Go to [openai.com/form/report-content](https://openai.com/form/report-content/), or select **“Report illegal content”** from the **footer** of any thread.
+1.  Go to the [OpenAI content reporting form](https://openai.com/form/report-content/) or select **Report illegal content** in the footer of any thread.
     
 2.  To report a specific comment:
     
-    1.  Select the **link icon (🔗)** on the bottom-right of the post or comment.
+    1.  Select the link icon (🔗) on the post or comment.
         
-    2.  Copy that URL and paste it in the report form.
+    2.  Copy the URL and paste it into the report form.
