@@ -1039,94 +1039,91 @@ Legal
 
 - - -
 
-Company
+My Selfie Terms
 
-*   [Snap Inc.](https://www.snap.com/)
-*   [Careers](https://careers.snap.com/?utm_source=snap_com&utm_medium=referral&utm_campaign=universal_navigation&utm_content=footer_item_link&lang=en-US)
-*   [News](https://newsroom.snap.com/?utm_source=snap_com&utm_medium=referral&utm_campaign=universal_navigation&utm_content=footer_item_link&lang=en-US)
-*   [Privacy and Safety](https://values.snap.com/?utm_source=snap_com&utm_medium=referral&utm_campaign=universal_navigation&utm_content=footer_item_link&lang=en-US)
 
-Community
+-------------------
 
-*   [Snapchat Support](https://help.snapchat.com/hc?utm_source=snap_com&utm_medium=referral&utm_campaign=universal_navigation&utm_content=footer_item_link&lang=en-US)
-*   [Spectacles Support](https://support.spectacles.com/?utm_source=snap_com&utm_medium=referral&utm_campaign=universal_navigation&utm_content=footer_item_link&lang=en-US)
-*   [Community Guidelines](https://values.snap.com/privacy/transparency/community-guidelines?utm_source=snap_com&utm_medium=referral&utm_campaign=universal_navigation&utm_content=footer_item_link&lang=en-US)
+Effective: April 29, 2024
 
-Advertising
+ARBITRATION NOTICE: IF YOU LIVE IN THE UNITED STATES OR IF YOUR PRINCIPAL PLACE OF BUSINESS IS IN THE UNITED STATES YOU ARE BOUND BY THE [ARBITRATION](https://www.snap.com/terms#arbitration) PROVISION SET FORTH IN THE [SNAP INC. TERMS OF SERVICE](https://www.snap.com/terms#inc-terms): EXCEPT FOR CERTAIN TYPES OF DISPUTES MENTIONED IN THAT ARBITRATION CLAUSE, YOU AND SNAP INC. AGREE THAT DISPUTES BETWEEN US WILL BE RESOLVED BY MANDATORY BINDING ARBITRATION AS SET FORTH IN THE [SNAP INC. TERMS OF SERVICE](https://www.snap.com/terms#inc-terms), AND YOU AND SNAP INC. WAIVE ANY RIGHT TO PARTICIPATE IN A CLASS ACTION LAWSUIT OR CLASS-WIDE ARBITRATION.
 
-*   [Snapchat Ads](https://forbusiness.snapchat.com/?utm_source=snap_com&utm_medium=referral&utm_campaign=universal_navigation&utm_content=footer_item_link&lang=en-US)
-*   [Advertising Policies](https://www.snap.com/ad-policies)
-*   [Political Ads Library](https://www.snap.com/political-ads)
-*   [Brand Guidelines](https://www.snap.com/brand-guidelines)
-*   [Promotions Rules](https://help.snapchat.com/hc/articles/7047502545044?utm_source=snap_com&utm_medium=referral&utm_campaign=universal_navigation&utm_content=footer_item_link&lang=en-US)
+**1\. Introduction**
 
-Legal
+Please read these My Selfie terms ("My Selfie Terms") carefully. These My Selfie Terms form a legally binding contract between you and Snap and govern your use of My Selfie and related features on Snapchat, such as AI Snaps, Dreams, Cameos features, and other generative AI features using your image or likeness (collectively, “My Selfie Features”). These My Selfie Terms incorporate by reference the [Snap Terms of Service](https://www.snap.com/terms), [Privacy Policy](https://values.snap.com/privacy/privacy-policy?lang=en-US), and any other applicable terms, guidelines, and policies. To the extent these My Selfie Terms conflict with any of the other terms, these My Selfie Terms will govern. My Selfie is part of Snap's "Services" as defined in the [Snap Terms of Service](https://www.snap.com/terms).
 
-*   [Other Terms & Policies](https://www.snap.com/policies)
-*   [Law Enforcement](https://values.snap.com/safety/safety-enforcement?utm_source=snap_com&utm_medium=referral&utm_campaign=universal_navigation&utm_content=footer_item_link&lang=en-US)
-*   [Cookie Policy](https://www.snap.com/cookie-policy)
-*   [Cookie Settings](https://www.snap.com/cookie-settings)
-*   [Report Infringement](https://help.snapchat.com/hc/articles/7012332110996?utm_source=snap_com&utm_medium=referral&utm_campaign=universal_navigation&utm_content=footer_item_link&lang=en-US)
+_In summary: These My Selfie Terms, along with other terms and policies referenced in these My Selfie Terms, form a legally binding contract and govern any use of My Selfie and My Selfie Features._
 
-*   [](https://www.snap.com/)
-*   [CitizenSnap](https://citizen.snap.com/?utm_source=snap_com&utm_medium=referral&utm_campaign=universal_navigation&utm_content=footer_item_link&lang=en-US)
-*   [Other Terms & Policies](https://www.snap.com/policies)
-*   [Privacy Policy](https://values.snap.com/privacy/privacy-policy?utm_source=snap_com&utm_medium=referral&utm_campaign=universal_navigation&utm_content=footer_item_link&lang=en-US)
-*   [Terms of Service](https://www.snap.com/terms)
+**2\. The Basics**
 
-*   Language
+a. My Selfie is the one-stop shop for photos of yourself that you submit on Snapchat to power generative AI features, including the My Selfie Features. My Selfie is processed and used together with other information we know about you to provide generative AI features, including My Selfie Features that generate stylized portraits that feature you (or your likeness). My Selfie will also be used to develop and improve machine learning models for use throughout the Services and for research purposes. You, Snap, and your Snapchat friends may also independently create and share images generated from My Selfie, in which case you (or your likeness) may appear in images generated by your Snapchat friends or Snap without any notice to you. You also acknowledge and agree that by using My Selfie, you (or your likeness) may also appear in personalized sponsored content and ads that will be visible only to you and that includes branding or other advertising content of Snap or its business partners without compensation to you. 
+
+b. By using My Selfie, you grant Snap, our affiliates, other users of the Services, and our business partners an unrestricted, worldwide, royalty-free, irrevocable and perpetual right and license to use, create derivative works from, promote, exhibit, broadcast, syndicate, reproduce, distribute, synchronize, overlay graphics on, overlay auditory effects on, publicly perform, and publicly display all or any portion of generated images of you and your likeness derived from your My Selfie, in any form and in any and all media or distribution methods, now known or later developed, for commercial and non-commercial purposes.
+
+c. You cannot create My Selfie for anyone else's Snapchat account, but you can share your AI Snaps, Dreams, Cameos, and other My Selfie Features using your My Selfie on Snapchat and off Snapchat. If you decide to share off Snapchat, you cannot remove Snap watermarks, metadata, or any other features or logos, and doing so is a violation of these My Selfie Terms.
+
+d. You are not permitted to submit photos of anyone other than yourself to My Selfie, or to generate any deepfakes, and doing so is a violation of these My Selfie Terms.
+
+e. If you violate these My Selfie Terms, Snap may, in its sole discretion and in addition to any remedy that we may have at law or in equity, immediately terminate permission for you to use My Selfie and revoke any My Selfie Features in your Snapchat account, without any liability to you.
+
+_In summary: My Selfie can only be used on Snapchat. If you submit images to My Selfie, you allow Snap and others to use the image and your likeness in order to make and distribute generated images with you, such as for AI Snaps, Dreams, Cameos, and other My Selfie Features, which can be used by your friends, in personalized ads delivered to you on Snapchat, and in other ways. Images generated by My Selfie Features can be shared on and off Snapchat. If you violate these My Selfie Terms, we may revoke your right to use My Selfie and My Selfie Features_.
+
+**3\. Purchase and Payment**
+
+Without limiting these My Selfie Terms, if any My Selfie Features are made available for Snapchat+ subscribers, or offered as a paid feature on Snapchat, the [Snap Paid Features Terms](https://www.snap.com/terms/paid-features) will govern your purchase, including any refund and cancellation rights you may have (if any). Any purchased digital content or digital services will be considered a “Paid Feature” under the Snap Paid Features Terms.
+
+_In summary: If you purchase or use any paid My Selfie Features, the_ [_Snap Paid Features Terms_](https://www.snap.com/terms/paid-features) _will govern your purchase and use in addition to these My Selfie Terms._
+
+**4\. Disclaimer; Service Description and Availability; Errors**
+
+a. My Selfie Features that generate images that include your image or likeness are generated by AI based on the images and information that you provide (including any text, images, or other inputs). My Selfie Features, and any other generative AI-powered features on Snapchat, can create outputs that cannot be predicted in advance. 
+
+b. My Selfie Features and any other generative AI-powered features on Snapchat might generate content that you consider offensive or objectionable, and by agreeing to these My Selfie Terms and using My Selfie, My Selfie Features, or any other generative AI-powered features, you acknowledge and assume that risk. You also acknowledge and agree that you are responsible for your use of, and any actions you take in relation to, any content generated by AI through the My Selfie Features. In addition to the disclaimers in the [Snap Terms of Service](https://www.snap.com/terms), Snap makes no representations or warranties with respect to the My Selfie Features or other generative AI-powered features or content, and Snap is not responsible for any use of, or actions in relation to, the My Selfie Features or other generative AI-powered features or content.
+
+c. Snap does not guarantee that My Selfie, My Selfie Features, or any other generative AI-powered features will be available at all times or at any given time, or that we will continue to offer them for any particular length of time. Snap reserves the right to immediately modify, cancel, suspend, discontinue, or terminate My Selfie, My Selfie Features, or any generative AI-powered features at any time and for any reason, at our sole discretion, without prior notice or liability to you. Moreover, while we do our best to describe the features as accurately as possible, we do not warrant that the specifications (or any output the features generate) are complete, accurate, reliable, current, or error-free.
+
+_In summary: Snap makes no representations or warranties with respect to the My Selfie Features or other generative AI-powered features or content, and you are responsible for your use of the My Selfie Features. Snap is not responsible for any outputs created by the My Selfie Features or any generative AI-powered features. Snap can modify, discontinue, or terminate My Selfie, My Selfie Features, or any generative AI-powered features at any time, and we provide no assurances regarding feature specifications._
+
+**5\. Changes to These My Selfie Terms**
+
+From time to time, we may revise these My Selfie Terms in accordance with [Section 14 of the Snap Terms of Service](https://www.snap.com/terms). You can determine when these My Selfie Terms were last revised by referring to the "Effective" date at the top. If at any time you don't agree to any portion of these My Selfie Terms, you can delete your images and opt out of My Selfie in your settings in Snapchat.
+
+_In summary: We might update these My Selfie Terms over time. If there are changes which you don’t agree with, you can opt out of My Selfie in your settings in Snapchat._
+
+**6\. Communications from us**
+
+a. We may send you electronic notifications about My Selfie and these My Selfie Terms, including about new features of, and other changes to, My Selfie, at the email or phone number used to sign up for your account, through in-app notifications, Team Snapchat notifications, or by other electronic means. By using My Selfie, you consent to receive from Snap and our affiliates the electronic communications described in these My Selfie Terms.
+
+b. You agree that all agreements, notices, disclosures and other communications that we provide to you electronically satisfy any legal requirement that such communications be in writing.
+
+_In summary: Look out for messages about your My Selfie and these My Selfie Terms._
+
+**7\. Final Terms**
+
+a. These My Selfie Terms do not create or confer any third-party beneficiary rights. We reserve all rights not expressly granted to you.
+
+b. These My Selfie Terms were written in English and to the extent the translated version of these My Selfie Terms conflicts with the English version, the English version will control.
+
+c. Sections 2-6 of these My Selfie Terms will survive any expiration or termination of these My Selfie Terms.
+
+_In summary: These My SelfieTerms do not create any third-party rights and some provisions of these My Selfie Terms will survive termination._
+
+**8\. Contact Us**
+
+Snap welcomes comments, questions, concerns or suggestions. You can reach out to us with any complaints or feedback at the following points of contact:
+
+*   If you live in the United States, our mailing address is 3000 31st St., Santa Monica, CA 90405.
     
-    English (US)
-
-- - -
-
-Public Content Display Terms
-
-
---------------------------------
-
-In these Public Content Display Terms, “Snap”, “we” and “us” means either Snap Inc. (if you live in the United States or if you are using the Services on behalf of a business located in the United States) or Snap Group Limited (if you live or are using the Services on behalf of a business located elsewhere). By embedding Snap’s audiovisual player or other product(s) that we make available to you (the “**Embed**”), you agree to these Public Content Display Terms, which incorporate by reference our [Terms of Service](https://www.snap.com/terms), [Privacy Policy](https://www.snap.com/privacy/privacy-policy), [Community Guidelines](https://www.snap.com/community-guidelines), and [Advertising Policies](https://www.snap.com/ad-policies) (collectively, and together with these Public Content Display Terms, the “**Terms**”). The Embed is one of our Services, as that term is defined in our Terms of Service and used throughout the Terms. Please read the Terms carefully. We may update or change the Terms at any time without notice, so please also read them regularly. By continuing to use the Service, you accept any updates to the Terms. To the extent these Public Content Display Terms conflict with other terms governing the Service, these Public Content Display Terms will apply.
-
-**TERMS OF SERVICE REMINDER AND ARBITRATION NOTICE**: AS A REMINDER TO OUR USERS THAT LIVE IN THE UNITED STATES AND BUSINESSES LOCATED IN THE UNITED STATES, OUR TERMS OF SERVICE, WHICH INCLUDES THE FOLLOWING SECTIONS: INDEMNITY, DISCLAIMERS, LIMITATION OF LIABILITY, AND ARBITRATION, CLASS-ACTION, AND JURY WAIVER, APPLY TO AND ARE INCORPORATED INTO THESE PUBLIC CONTENT DISPLAY TERMS. THIS MEANS THAT, AMONG OTHER THINGS, EXCEPT FOR CERTAIN TYPES OF DISPUTES MENTIONED IN OUR TERMS OF SERVICE, YOU AND SNAP AGREE THAT DISPUTES BETWEEN US WILL BE RESOLVED BY MANDATORY BINDING ARBITRATION, AND YOU AND SNAP WAIVE ANY RIGHT TO PARTICIPATE IN A CLASS-ACTION LAWSUIT OR CLASS-WIDE ARBITRATION.
-
-1\. License
-
-Snap grants you a personal, worldwide, non-exclusive, royalty-free, non-transferable, non-sublicensable, revocable license to (a) use the Embed on a website or mobile application in order to distribute Public Content (which is defined in our Terms of Service) and (b) display the Snapchat name and logo, solely to attribute the Snapchat application as the source of the Embed.
-
-All rights not expressly granted to you in this section are reserved by Snap. Nothing in these Terms grants you an implied license of any kind.
-
-2\. General Terms
-
-By using the Embed, you will be able to display Public Content outside of the Snapchat application. While we provide this feature so that members of our community (including you) can share Public Content to a broader audience, you must comply with the following while using it:
-
-*   Always use the Embed and display Public Content in compliance with any branding or attribution requirements that we provide, including the [Snapchat Brand Guidelines](https://www.snap.com/brand-guidelines).
+*   If you live in a country within the Asia-Pacific region, then our mailing address is Singapore at Marina One West Tower, 018937, Singapore with a UEN of T20FC0031F.
     
-*   As a reminder, your use of the Embed is still a use of Snapchat and must comply with our [Community Guidelines](https://www.snap.com/community-guidelines).
-    
-*   The license we’ve granted you in these Public Content Display Terms does not include a license to the third party intellectual property or other proprietary rights that may be included in Public Content. You agree to obtain all necessary rights, permissions, and licenses before you use and distribute the Public Content on a website, or mobile application using the Embed.
-    
-*   Always comply with any requirements or restrictions imposed on the use of Public Content by us or any other owner of the Public Content.
-    
-*   Promptly remove any Public Content and the related Embed that we — or the owner of the Public Content, if that isn’t us — ask you to remove.
-    
-*   Don’t use Public Content in any advertisement or advertising product without the explicit permission from the owner of the Public Content.
-    
-*   Don’t use the Embed or Public Content to imply sponsorship by, endorsement from, or a false association with Snap, any of its users, or third party content providers.
-    
-*   Don’t collect data related to the Embed or Public Content or the Snapchat application in a manner that violates the Terms.
-    
-*   Always use the Embed and display Public Content in compliance with all applicable laws, rules, and regulations.
-    
-*   Don’t use the Embed or Public Content on a website, or mobile application with terms that conflict with the Terms.
-    
-*   Don’t use the Embed or Public Content in a way that indicates it is from a social platform or medium other than the Snapchat application.
-    
-*   Don’t use the Embed or Public Content to replicate or compete with the Snapchat application.
+*   If you live in any country other than the United States or the Asia-Pacific region, our mailing address is: Snap Group Limited, a company registered in England and located at 50 Cowcross Street, Floor 2, London, EC1M 6AL, United Kingdom, with company number 09763672. Authorized representative: Ronan Harris, Director. VAT ID: GB 237218316.
     
 
-3\. Content Appropriateness
+[My Selfie Support](https://help.snapchat.com/hc/articles/25312335775380/?utm_source=sc&utm_medium=lm&utm_campaign=my_selfie&lang=en-US)
 
-In addition to the disclaimers included in any of our other Terms, by displaying Public Content on a website, or mobile application, you understand that Public Content is created by our users and may not be appropriate for all audiences or ages. As such, you agree that Snap is not liable for any claims based on or arising from Public Content.
+For general questions: [Snapchat Support](https://help.snapchat.com/hc/requests/new?lang=en-US)
+
+We always love to hear from our users. But if you volunteer feedback or suggestions, just know that we can use your ideas without compensating you.
 
 Société
 
@@ -1166,6 +1163,52 @@ Juridique
 *   Langue
     
     Français (France)
+
+- - -
+
+Public Content Display Terms
+
+
+--------------------------------
+
+Company
+
+*   [Snap Inc.](https://www.snap.com/)
+*   [Careers](https://careers.snap.com/?utm_source=snap_com&utm_medium=referral&utm_campaign=universal_navigation&utm_content=footer_item_link&lang=en-US)
+*   [News](https://newsroom.snap.com/?utm_source=snap_com&utm_medium=referral&utm_campaign=universal_navigation&utm_content=footer_item_link&lang=en-US)
+*   [Privacy and Safety](https://values.snap.com/?utm_source=snap_com&utm_medium=referral&utm_campaign=universal_navigation&utm_content=footer_item_link&lang=en-US)
+
+Community
+
+*   [Snapchat Support](https://help.snapchat.com/hc?utm_source=snap_com&utm_medium=referral&utm_campaign=universal_navigation&utm_content=footer_item_link&lang=en-US)
+*   [Spectacles Support](https://support.spectacles.com/?utm_source=snap_com&utm_medium=referral&utm_campaign=universal_navigation&utm_content=footer_item_link&lang=en-US)
+*   [Community Guidelines](https://values.snap.com/privacy/transparency/community-guidelines?utm_source=snap_com&utm_medium=referral&utm_campaign=universal_navigation&utm_content=footer_item_link&lang=en-US)
+
+Advertising
+
+*   [Snapchat Ads](https://forbusiness.snapchat.com/?utm_source=snap_com&utm_medium=referral&utm_campaign=universal_navigation&utm_content=footer_item_link&lang=en-US)
+*   [Advertising Policies](https://www.snap.com/ad-policies)
+*   [Political Ads Library](https://www.snap.com/political-ads)
+*   [Brand Guidelines](https://www.snap.com/brand-guidelines)
+*   [Promotions Rules](https://help.snapchat.com/hc/articles/7047502545044?utm_source=snap_com&utm_medium=referral&utm_campaign=universal_navigation&utm_content=footer_item_link&lang=en-US)
+
+Legal
+
+*   [Other Terms & Policies](https://www.snap.com/policies)
+*   [Law Enforcement](https://values.snap.com/safety/safety-enforcement?utm_source=snap_com&utm_medium=referral&utm_campaign=universal_navigation&utm_content=footer_item_link&lang=en-US)
+*   [Cookie Policy](https://www.snap.com/cookie-policy)
+*   [Cookie Settings](https://www.snap.com/cookie-settings)
+*   [Report Infringement](https://help.snapchat.com/hc/articles/7012332110996?utm_source=snap_com&utm_medium=referral&utm_campaign=universal_navigation&utm_content=footer_item_link&lang=en-US)
+
+*   [](https://www.snap.com/)
+*   [CitizenSnap](https://citizen.snap.com/?utm_source=snap_com&utm_medium=referral&utm_campaign=universal_navigation&utm_content=footer_item_link&lang=en-US)
+*   [Other Terms & Policies](https://www.snap.com/policies)
+*   [Privacy Policy](https://values.snap.com/privacy/privacy-policy?utm_source=snap_com&utm_medium=referral&utm_campaign=universal_navigation&utm_content=footer_item_link&lang=en-US)
+*   [Terms of Service](https://www.snap.com/terms)
+
+*   Language
+    
+    English (US)
 
 - - -
 
@@ -1582,44 +1625,44 @@ Snap welcomes comments, questions, concerns, or suggestions. Please send feedbac
 
 We always love to hear from our users. But if you volunteer feedback or suggestions, just know that we can use your ideas without compensating you.
 
-الشركة
+Şirket
 
-*   [شركة سناب](https://www.snap.com/)
-*   [الوظائف](https://careers.snap.com/?utm_source=snap_com&utm_medium=referral&utm_campaign=universal_navigation&utm_content=footer_item_link&lang=en-US)
-*   [الأخبار](https://newsroom.snap.com/?utm_source=snap_com&utm_medium=referral&utm_campaign=universal_navigation&utm_content=footer_item_link&lang=en-US)
-*   [الخصوصية والسلامة](https://values.snap.com/?utm_source=snap_com&utm_medium=referral&utm_campaign=universal_navigation&utm_content=footer_item_link&lang=en-US)
+*   [Snap Inc.](https://www.snap.com/)
+*   [Kariyer](https://careers.snap.com/?utm_source=snap_com&utm_medium=referral&utm_campaign=universal_navigation&utm_content=footer_item_link&lang=en-US)
+*   [Haberler](https://newsroom.snap.com/?utm_source=snap_com&utm_medium=referral&utm_campaign=universal_navigation&utm_content=footer_item_link&lang=en-US)
+*   [Gizlilik ve Güvenlik](https://values.snap.com/?utm_source=snap_com&utm_medium=referral&utm_campaign=universal_navigation&utm_content=footer_item_link&lang=en-US)
 
-المجتمع
+Topluluk
 
-*   [دعم سناب شات](https://help.snapchat.com/hc?utm_source=snap_com&utm_medium=referral&utm_campaign=universal_navigation&utm_content=footer_item_link&lang=en-US)
-*   [دعم Spectacles](https://support.spectacles.com/?utm_source=snap_com&utm_medium=referral&utm_campaign=universal_navigation&utm_content=footer_item_link&lang=en-US)
-*   [تعليمات التواصل الاجتماعي](https://values.snap.com/privacy/transparency/community-guidelines?utm_source=snap_com&utm_medium=referral&utm_campaign=universal_navigation&utm_content=footer_item_link&lang=en-US)
+*   [Snapchat Destek](https://help.snapchat.com/hc?utm_source=snap_com&utm_medium=referral&utm_campaign=universal_navigation&utm_content=footer_item_link&lang=en-US)
+*   [Spectacles Destek](https://support.spectacles.com/?utm_source=snap_com&utm_medium=referral&utm_campaign=universal_navigation&utm_content=footer_item_link&lang=en-US)
+*   [Topluluk İlkeleri](https://values.snap.com/privacy/transparency/community-guidelines?utm_source=snap_com&utm_medium=referral&utm_campaign=universal_navigation&utm_content=footer_item_link&lang=en-US)
 
-الإعلانات
+Reklam
 
-*   [إعلانات سناب شات](https://forbusiness.snapchat.com/?utm_source=snap_com&utm_medium=referral&utm_campaign=universal_navigation&utm_content=footer_item_link&lang=en-US)
-*   [سياسات الإعلان](https://www.snap.com/ad-policies)
-*   [مكتبة الإعلانات السياسية](https://www.snap.com/political-ads)
-*   [إرشادات العلامة التجارية](https://www.snap.com/brand-guidelines)
-*   [قواعد الترويج](https://help.snapchat.com/hc/articles/7047502545044?utm_source=snap_com&utm_medium=referral&utm_campaign=universal_navigation&utm_content=footer_item_link&lang=en-US)
+*   [Snapchat Reklamları](https://forbusiness.snapchat.com/?utm_source=snap_com&utm_medium=referral&utm_campaign=universal_navigation&utm_content=footer_item_link&lang=en-US)
+*   [Reklam Politikası](https://www.snap.com/ad-policies)
+*   [Politik Reklamlar Kütüphanesi](https://www.snap.com/political-ads)
+*   [Marka Kuralları](https://www.snap.com/brand-guidelines)
+*   [Promosyon Kuralları](https://help.snapchat.com/hc/articles/7047502545044?utm_source=snap_com&utm_medium=referral&utm_campaign=universal_navigation&utm_content=footer_item_link&lang=en-US)
 
-الركن القانوني
+Yasal
 
-*   [شروط وسياسات أخرى](https://www.snap.com/policies)
-*   [إنفاذ القانون](https://values.snap.com/safety/safety-enforcement?utm_source=snap_com&utm_medium=referral&utm_campaign=universal_navigation&utm_content=footer_item_link&lang=en-US)
-*   [(سياسة ملفات تعريف الارتباط (كوكيز](https://www.snap.com/cookie-policy)
-*   [إعدادات ملفات تعريف الارتباط](https://www.snap.com/cookie-settings)
-*   [إبلاغ عن انتهاك حقوق](https://help.snapchat.com/hc/articles/7012332110996?utm_source=snap_com&utm_medium=referral&utm_campaign=universal_navigation&utm_content=footer_item_link&lang=en-US)
+*   [Diğer Şartlar ve Politikalar](https://www.snap.com/policies)
+*   [Yasaların Uygulanması](https://values.snap.com/safety/safety-enforcement?utm_source=snap_com&utm_medium=referral&utm_campaign=universal_navigation&utm_content=footer_item_link&lang=en-US)
+*   [Çerez Politikası](https://www.snap.com/cookie-policy)
+*   [Çerez Ayarları](https://www.snap.com/cookie-settings)
+*   [Hak İhlali Bildir](https://help.snapchat.com/hc/articles/7012332110996?utm_source=snap_com&utm_medium=referral&utm_campaign=universal_navigation&utm_content=footer_item_link&lang=en-US)
 
 *   [](https://www.snap.com/)
 *   [CitizenSnap](https://citizen.snap.com/?utm_source=snap_com&utm_medium=referral&utm_campaign=universal_navigation&utm_content=footer_item_link&lang=en-US)
 *   [Other Terms & Policies](https://www.snap.com/policies)
-*   [سياسة الخصوصية](https://values.snap.com/privacy/privacy-policy?utm_source=snap_com&utm_medium=referral&utm_campaign=universal_navigation&utm_content=footer_item_link&lang=en-US)
-*   [شروط الخدمة](https://www.snap.com/terms)
+*   [Gizlilik Politikası](https://values.snap.com/privacy/privacy-policy?utm_source=snap_com&utm_medium=referral&utm_campaign=universal_navigation&utm_content=footer_item_link&lang=en-US)
+*   [Kullanım Şartları](https://www.snap.com/terms)
 
-*   اللغة
+*   Dil
     
-    العربية
+    Türkçe
 
 - - -
 
