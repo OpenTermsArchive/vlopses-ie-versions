@@ -94,6 +94,11 @@ Please see: [Reporting content](https://help.openai.com/articles/10245791) for d
   
 Reports submitted through this process are reviewed in accordance with applicable law and our policies, and may result in content removal, restriction, or other appropriate action.
 
+OpenAI Researcher API
+=====================
+
+Pursuant to Article 40(12) of the DSA, we provide external researchers access to public web URL data returned by ChatGPT search. See [this page](https://openai.com/researcher-program/) for details on the API, eligibility criteria and how to apply for access.
+
 European Union monthly active recipients for ChatGPT search
 ===========================================================
 
